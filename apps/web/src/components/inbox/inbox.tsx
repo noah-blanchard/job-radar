@@ -461,7 +461,13 @@ export function Inbox({
 
   return (
     <div className="flex min-h-0 flex-1 flex-col">
-      <FilterBar filters={filters} options={options} counts={counts} navigate={navigate} />
+      <FilterBar
+        filters={filters}
+        options={options}
+        counts={counts}
+        dayThreshold={minScore}
+        navigate={navigate}
+      />
       <div
         ref={gridRef}
         className="grid min-h-0 flex-1 md:grid-rows-[minmax(0,1fr)] lg:grid-cols-[minmax(0,1fr)_1px_var(--pane-w,520px)]"

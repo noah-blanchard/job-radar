@@ -1,10 +1,11 @@
+import { loadSourcesConfig } from "@jobradar/core/config";
 import type { Metadata } from "next";
 import { getT } from "@/i18n/server";
 import { Inbox } from "@/components/inbox/inbox";
 import { TodayStrip } from "@/components/inbox/today-strip";
 import { currentUser } from "@/lib/auth";
 import { DEFAULT_FILTERS, inboxHref, parseFilters } from "@/lib/filters";
-import { loadFilterOptions, loadInbox } from "@/lib/jobs";
+import { loadFilterOptions, loadInbox, type SourceGroup } from "@/lib/jobs";
 import { profileDomains } from "@/lib/profile";
 import { loadToday } from "@/lib/today";
 
@@ -22,11 +23,10 @@ export default async function InboxPage({
   const filters = parseFilters(sp);
   const job = Number(Array.isArray(sp.job) ? sp.job[0] : sp.job);
   const user = await currentUser();
-  const [{ rows, total }, options, today, domains] = await Promise.all([
+  const [{ rows, total }, options, today] = await Promise.all([
     loadInbox(user.id, filters),
-    loadFilterOptions(),
+    profileDomains(user.id).then((domains) => loadFilterOptions(user.id, domains, sourceGroups())),
     loadToday(),
-    profileDomains(user.id),
   ]);
   return (
     <div className="flex min-h-0 flex-1 flex-col">
@@ -38,11 +38,25 @@ export default async function InboxPage({
         rows={rows}
         total={total}
         filters={filters}
-        options={{ ...options, domains }}
+        options={options}
         counts={{}}
         minScore={today.minScore}
         initialJob={Number.isSafeInteger(job) && job > 0 ? job : null}
       />
     </div>
   );
+}
+
+/** Source -> its schedule in sources.yaml (the source filter's groups). */
+function sourceGroups(): (source: string) => SourceGroup {
+  let schedules = new Map<string, string>();
+  try {
+    schedules = new Map(loadSourcesConfig().map((s) => [s.id, s.schedule]));
+  } catch {
+    // sources.yaml unreadable: /sources shows it, the filter lists the sources ungrouped.
+  }
+  return (source) => {
+    const g = schedules.get(source);
+    return g === "ats" || g === "aggregators" || g === "feeds" ? g : "misc";
+  };
 }

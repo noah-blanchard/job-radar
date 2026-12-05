@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   activeFilterCount,
   applyView,
+  clearFilters,
   currentView,
   DEFAULT_FILTERS,
   inboxHref,
@@ -25,10 +26,25 @@ describe("Inbox views", () => {
   });
 
   it("switches view without dropping the other filters", () => {
-    const f = { ...DEFAULT_FILTERS, country: "CA", page: 4 };
+    const f = { ...DEFAULT_FILTERS, country: ["CA"], page: 4 };
     const saved = applyView(f, "saved");
-    expect(saved).toMatchObject({ status: "saved", since: "all", country: "CA", page: 1 });
+    expect(saved).toMatchObject({ status: "saved", since: "all", country: ["CA"], page: 1 });
     expect(currentView(applyView(saved, "all"))).toBe("all");
+  });
+
+  it("counts a filter once, whatever its number of values", () => {
+    const f = { ...DEFAULT_FILTERS, country: ["CA", "FR"], city: ["Paris"], closed: true };
+    expect(activeFilterCount(f)).toBe(3);
+  });
+
+  it("clears the filters but keeps the view and the sort", () => {
+    const f = {
+      ...DEFAULT_FILTERS,
+      status: "saved" as const,
+      sort: "recent" as const,
+      domain: ["x"],
+    };
+    expect(clearFilters(f)).toEqual({ ...DEFAULT_FILTERS, status: "saved", sort: "recent" });
   });
 });
 

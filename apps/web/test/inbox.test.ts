@@ -2,35 +2,62 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 import { SafeHtml } from "../src/components/safe-html";
-import { DEFAULT_FILTERS, filtersToParams, inboxHref, parseFilters } from "../src/lib/filters";
+import {
+  DEFAULT_FILTERS,
+  domainLabel,
+  filtersToParams,
+  fold,
+  inboxHref,
+  MAX_VALUES,
+  parseFilters,
+  type InboxFilters,
+} from "../src/lib/filters";
 
 describe("Inbox filters in the URL", () => {
-  it("round-trips every filter", () => {
-    const f = {
+  it("round-trips every filter, multi-value ones included", () => {
+    const f: InboxFilters = {
       ...DEFAULT_FILTERS,
       q: "react native",
-      country: "CA",
-      city: "Montréal",
-      remote: "hybrid" as const,
-      newGrad: "yes" as const,
-      domain: "fullstack",
-      source: "greenhouse",
-      company: "Stripe",
+      country: ["CA", "FR"],
+      city: ["Montréal", "Paris"],
+      remote: ["remote", "hybrid"],
+      newGrad: ["yes", "unknown"],
+      domain: ["fullstack_web", "audio_dsp"],
+      source: ["greenhouse"],
+      company: ["Stripe", "Shopify"],
       minScore: 50,
-      since: "24h" as const,
-      status: "saved" as const,
+      since: "24h",
+      status: "saved",
       closed: true,
-      sort: "recent" as const,
+      sort: "recent",
       page: 3,
     };
     expect(parseFilters(filtersToParams(f))).toEqual(f);
   });
 
-  it("keeps default values out of the URL", () => {
+  it("keeps default values out of the URL and repeats multi-value params", () => {
     expect(inboxHref(DEFAULT_FILTERS)).toBe("/");
-    expect(inboxHref({ ...DEFAULT_FILTERS, country: "CA", minScore: 50, since: "24h" })).toBe(
-      "/?country=CA&min=50&since=24h",
+    expect(
+      inboxHref({ ...DEFAULT_FILTERS, country: ["CA", "US"], minScore: 50, since: "24h" }),
+    ).toBe("/?country=CA&country=US&min=50&since=24h");
+  });
+
+  it("reads the single-value links of earlier versions", () => {
+    const f = parseFilters(
+      new URLSearchParams("country=ca&city=Montr%C3%A9al&ng=yes&remote=remote"),
     );
+    expect(f).toMatchObject({
+      country: ["CA"],
+      city: ["Montréal"],
+      newGrad: ["yes"],
+      remote: ["remote"],
+    });
+  });
+
+  it("parses the server page's search params (arrays for repeated keys)", () => {
+    const f = parseFilters({ country: ["CA", "FR", "CA"], company: ["  Stripe ", ""] });
+    expect(f.country).toEqual(["CA", "FR"]);
+    expect(f.company).toEqual(["Stripe"]);
   });
 
   it("rejects invalid values", () => {
@@ -39,17 +66,41 @@ describe("Inbox filters in the URL", () => {
       page: "-2",
       since: "1y",
       status: "drop table",
-      ng: "maybe",
-      country: "canada",
+      ng: ["maybe", "no"],
+      remote: "moon",
+      country: ["canada", "fr", "C4"],
     });
     expect(f).toMatchObject({
       minScore: 100,
       page: 1,
       since: "all",
       status: "todo",
-      newGrad: "",
-      country: "CA",
+      newGrad: ["no"],
+      remote: [],
+      country: ["CA", "FR"],
     });
+  });
+
+  it("bounds the number of values per filter", () => {
+    const sp = new URLSearchParams();
+    for (let i = 0; i < 50; i++) sp.append("company", `c${i}`);
+    expect(parseFilters(sp).company).toHaveLength(MAX_VALUES);
+  });
+});
+
+describe("Filter labels", () => {
+  it("turns profile domain keys into labels", () => {
+    expect(domainLabel("audio_dsp")).toBe("Audio DSP");
+    expect(domainLabel("backend_dotnet")).toBe("Backend .NET");
+    expect(domainLabel("ml_recsys")).toBe("ML RecSys");
+    expect(domainLabel("fullstack_web")).toBe("Full stack web");
+    expect(domainLabel("cpp_systems")).toBe("C++ systems");
+    expect(domainLabel("gamedev")).toBe("Gamedev");
+  });
+
+  it("matches typed text without case or accents", () => {
+    expect(fold("Montréal")).toBe("montreal");
+    expect(fold("ZÜRICH")).toBe("zurich");
   });
 });
 

@@ -479,7 +479,13 @@ Quiet and compact, never louder than the record.
 ### Chips / Badges
 - **Badge:** a flat tag with a tinted ground (status hue at 16%) and same-hue text, 11px medium, 4px radius. It is one shape for every status-like label.
 - **StatusPill:** no ground at all, just the status colour and a 6px dot. "New" renders nothing.
-- **Filter trigger:** an outlined 32px control. Its active count appears in the accent.
+- **Filter trigger:** an outlined 32px control with a chevron and its `⇧F` key. Its active count appears in the accent; unfolded, it takes the raised ground.
+- **Filter chips (folded summary):** one 28px outlined pill per active filter on its own row under the bar, values joined (two, then "+n"). The label reopens the panel on that field; the ✕ removes the filter.
+- **Toggle chip:** a 28px outlined button for multi-value choices that all stay visible (work mode, domains, new grad, status). Pressed: raised ground, record text, a 60% accent border (like the chosen ink), and its count in the accent. Status chips carry their 6px status dot.
+- **Token field:** a field-styled box holding the chosen values as 24px tokens on the control ground, each with a ✕, then the input. Typing opens a listbox on the reading surface (9px corners, control-stroke border): a check in the accent marks chosen options, counts and hints in metadata text, group heads in the label style. The list folds after each pick so it never hides the next field.
+
+### Filter Panel
+The Trier filters unfold under the search bar instead of floating: a four-column record (Lieu, Profil, Provenance, Suivi) on the page ground, columns separated by 1px soft-hairline gaps and headed by label-style column heads. The fit column is the widest (domain chips). A 44px footer under it carries the active-filter count, "Tout effacer" and "Fermer (Esc)". Minimum score is a range on the ledger's 100-point scale: a 5px ledger track, the kept range (score ≥ value) in `ledger-3`, and the threshold as a 3px accent needle. From md the panel is two columns, on phones one.
 
 ### Segmented Control
 A bordered group of toggle buttons with internal hairline dividers. The pressed segment takes the raised ground and record text, and its count turns to the accent. Use it for views, priority, status, sort and mode: a handful of exclusive values that all stay visible.

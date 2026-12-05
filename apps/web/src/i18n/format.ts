@@ -39,6 +39,7 @@ export function createFormat(locale: Locale, t: T) {
   const dayFmt = new Intl.DateTimeFormat(tag, { timeZone: "UTC", day: "numeric", month: "short" });
   const numberFmt = new Intl.NumberFormat(tag);
   const percentFmt = new Intl.NumberFormat(tag, { style: "percent" });
+  const regionFmt = new Intl.DisplayNames(tag, { type: "region", fallback: "code" });
   const remote: Record<string, string> = {
     remote: t("format.remote.remote"),
     hybrid: t("format.remote.hybrid"),
@@ -48,6 +49,15 @@ export function createFormat(locale: Locale, t: T) {
   return {
     locale,
     number: (n: number) => numberFmt.format(n),
+
+    /** An ISO 3166 country code as its name in the interface language: "CA" -> "Canada". */
+    region(code: string): string {
+      try {
+        return regionFmt.of(code) ?? code;
+      } catch {
+        return code;
+      }
+    },
 
     /** 0.42 -> "42 %" (fr) or "42%" (en). */
     percent: (ratio: number) => percentFmt.format(ratio),

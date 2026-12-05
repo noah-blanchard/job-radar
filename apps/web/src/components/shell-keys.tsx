@@ -24,6 +24,7 @@ const GROUPS: { id: string; title: MessageKey; keys: [string, MessageKey][] }[] 
       ["e", "keys.note"],
       ["f", "keys.followUp"],
       ["/", "keys.search"],
+      ["⇧ F", "keys.filters"],
     ],
   },
   {
