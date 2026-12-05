@@ -3,7 +3,8 @@
 # Les entreprises extraites des repos new grad GitHub arrivent automatiquement en M2 (origin = discovered).
 #
 # Formats d'ats_key : greenhouse/ashby/lever/smartrecruiters = slug du board ;
-# lever EU = "eu:<slug>" ; workday = "<tenant>/<wdN>/<site>" ; amazon = pays ISO3 ("CAN,FRA").
+# lever EU = "eu:<slug>" ; workday = "<tenant>/<wdN>/<site>" ; amazon = pays ISO3 ("CAN,FRA") ;
+# gem = slug de jobs.gem.com/<slug>.
 
 companies:
   # --- ATS détecté et vérifié ---
@@ -109,3 +110,676 @@ companies:
   - { name: Thinkific, priority: high, ats: ashby, ats_key: thinkific }
   - { name: Faire, priority: high, ats: greenhouse, ats_key: faire }
   - { name: Wattpad, priority: high, ats: lever, ats_key: wattpad }
+
+  # --- Panel élargi (2026-12-05) : tech, marketing, data, BI, conseil ---
+  # ~2 400 noms candidats (Montréal, Toronto, Vancouver, Ottawa, Paris, Europe, SaaS, adtech,
+  # martech, data/BI, agences, conseil, + entreprises canadiennes ou remote des listes Jobright)
+  # sondés sur les API publiques Greenhouse, Lever (dont EU), Ashby, SmartRecruiters, Gem et
+  # Workable. Gardés : board avec offres ET nom vérifié (nom renvoyé par l'API pour
+  # Greenhouse/SmartRecruiters/Workable ; pour Lever/Ashby/Gem, nom exact au moins deux fois dans
+  # les descriptions), puis revue manuelle des cas ambigus. Exclus : boards de moins de 10 offres
+  # sans aucun poste au Canada, en Europe ou en remote. Priorité = ordre du balayage seulement.
+
+  # Postes au Canada (priority: high) : 249 boards
+  - { name: "1Password", priority: high, ats: ashby, ats_key: "1password" }
+  - { name: "360Learning", priority: high, ats: lever, ats_key: "360learning" }
+  - { name: "Achievers", priority: high, ats: lever, ats_key: "achievers" }
+  - { name: "Advantage Solutions", priority: high, ats: smartrecruiters, ats_key: "advantagesolutions" }
+  - { name: "Adyen", priority: high, ats: greenhouse, ats_key: "adyen" }
+  - { name: "Affirm", priority: high, ats: greenhouse, ats_key: "affirm" }
+  - { name: "Airbnb", priority: high, ats: greenhouse, ats_key: "airbnb" }
+  - { name: "Airbyte", priority: high, ats: ashby, ats_key: "airbyte" }
+  - { name: "Alan", priority: high, ats: ashby, ats_key: "alan" }
+  - { name: "AlayaCare", priority: high, ats: greenhouse, ats_key: "alayacare" }
+  - { name: "Amplitude", priority: high, ats: ashby, ats_key: "amplitude" }
+  - { name: "Angus Reid", priority: high, ats: greenhouse, ats_key: "angusreid" }
+  - { name: "Anthropic", priority: high, ats: greenhouse, ats_key: "anthropic" }
+  - { name: "Apollo.io", priority: high, ats: ashby, ats_key: "apollo" }
+  - { name: "AppLovin", priority: high, ats: greenhouse, ats_key: "applovin" }
+  - { name: "Artefact", priority: high, ats: greenhouse, ats_key: "artefact" }
+  - { name: "Asana", priority: high, ats: greenhouse, ats_key: "asana" }
+  - { name: "Assent", priority: high, ats: smartrecruiters, ats_key: "assent" }
+  - { name: "Auvik", priority: high, ats: greenhouse, ats_key: "auviknetworks" }
+  - { name: "Ayming", priority: high, ats: smartrecruiters, ats_key: "ayming" }
+  - { name: "Beamery", priority: high, ats: smartrecruiters, ats_key: "beamery" }
+  - { name: "Behavox", priority: high, ats: greenhouse, ats_key: "behavox" }
+  - { name: "Benevity", priority: high, ats: ashby, ats_key: "benevity" }
+  - { name: "Block", priority: high, ats: greenhouse, ats_key: "block" }
+  - { name: "Botpress", priority: high, ats: workable, ats_key: "botpress" }
+  - { name: "Braze", priority: high, ats: greenhouse, ats_key: "braze" }
+  - { name: "Brex", priority: high, ats: greenhouse, ats_key: "brex" }
+  - { name: "Broadsign", priority: high, ats: greenhouse, ats_key: "broadsign" }
+  - { name: "Canonical", priority: high, ats: greenhouse, ats_key: "canonical" }
+  - { name: "Carta", priority: high, ats: greenhouse, ats_key: "carta" }
+  - { name: "Cato Networks", priority: high, ats: greenhouse, ats_key: "catonetworks" }
+  - { name: "Celonis", priority: high, ats: greenhouse, ats_key: "celonis" }
+  - { name: "Chainguard", priority: high, ats: greenhouse, ats_key: "chainguard" }
+  - { name: "ChargePoint", priority: high, ats: greenhouse, ats_key: "chargepoint" }
+  - { name: "Cision", priority: high, ats: greenhouse, ats_key: "cision" }
+  - { name: "Clearco", priority: high, ats: ashby, ats_key: "clearco" }
+  - { name: "ClearGov", priority: high, ats: greenhouse, ats_key: "cleargov" }
+  - { name: "ClickHouse", priority: high, ats: ashby, ats_key: "clickhouse" }
+  - { name: "ClickUp", priority: high, ats: ashby, ats_key: "clickup" }
+  - { name: "Clutch", priority: high, ats: greenhouse, ats_key: "clutch" }
+  - { name: "Coalition", priority: high, ats: greenhouse, ats_key: "coalition" }
+  - { name: "Cockroach Labs", priority: high, ats: greenhouse, ats_key: "cockroachlabs" }
+  - { name: "Coconut Software", priority: high, ats: greenhouse, ats_key: "coconutsoftware" }
+  - { name: "Coinbase", priority: high, ats: greenhouse, ats_key: "coinbase" }
+  - { name: "Collectively", priority: high, ats: greenhouse, ats_key: "collectively" }
+  - { name: "Connecteam", priority: high, ats: greenhouse, ats_key: "connecteam" }
+  - { name: "Consensys (MetaMask)", priority: high, ats: greenhouse, ats_key: "consensys" }
+  - { name: "Constant Contact", priority: high, ats: greenhouse, ats_key: "constantcontact" }
+  - { name: "Constructor", priority: high, ats: ashby, ats_key: "constructor" }
+  - { name: "CoreWeave", priority: high, ats: greenhouse, ats_key: "coreweave" }
+  - { name: "Coursera", priority: high, ats: greenhouse, ats_key: "coursera" }
+  - { name: "CreatorIQ", priority: high, ats: ashby, ats_key: "creatoriq" }
+  - { name: "Cribl", priority: high, ats: greenhouse, ats_key: "cribl" }
+  - { name: "Cube", priority: high, ats: ashby, ats_key: "cube" }
+  - { name: "Curri", priority: high, ats: ashby, ats_key: "curri" }
+  - { name: "D2L", priority: high, ats: greenhouse, ats_key: "d2l" }
+  - { name: "Dept Agency", priority: high, ats: greenhouse, ats_key: "dept" }
+  - { name: "Dialpad", priority: high, ats: greenhouse, ats_key: "dialpad" }
+  - { name: "Directive", priority: high, ats: ashby, ats_key: "directive" }
+  - { name: "Docebo", priority: high, ats: ashby, ats_key: "docebo" }
+  - { name: "Dropbox", priority: high, ats: greenhouse, ats_key: "dropbox" }
+  - { name: "E Source", priority: high, ats: ashby, ats_key: "e-source" }
+  - { name: "Elastic", priority: high, ats: greenhouse, ats_key: "elastic" }
+  - { name: "ElevenLabs", priority: high, ats: ashby, ats_key: "elevenlabs" }
+  - { name: "EliseAI", priority: high, ats: ashby, ats_key: "eliseai" }
+  - { name: "Emco Corporation", priority: high, ats: smartrecruiters, ats_key: "emcocorporation" }
+  - { name: "Emplifi", priority: high, ats: greenhouse, ats_key: "emplifi" }
+  - { name: "Epic Games", priority: high, ats: greenhouse, ats_key: "epicgames" }
+  - { name: "FanDuel", priority: high, ats: greenhouse, ats_key: "fanduel" }
+  - { name: "Finni Health (YC W23)", priority: high, ats: ashby, ats_key: "finni-health" }
+  - { name: "Fivetran", priority: high, ats: greenhouse, ats_key: "fivetran" }
+  - { name: "Flexport", priority: high, ats: greenhouse, ats_key: "flexport" }
+  - { name: "Float", priority: high, ats: ashby, ats_key: "float" }
+  - { name: "Frank & Oak", priority: high, ats: smartrecruiters, ats_key: "frankoak" }
+  - { name: "FreshBooks", priority: high, ats: gem, ats_key: "freshbooks" }
+  - { name: "Freshworks", priority: high, ats: smartrecruiters, ats_key: "freshworks" }
+  - { name: "Fullscript", priority: high, ats: lever, ats_key: "fullscript" }
+  - { name: "Gameloft", priority: high, ats: smartrecruiters, ats_key: "gameloft" }
+  - { name: "Genius Sports", priority: high, ats: greenhouse, ats_key: "geniussports" }
+  - { name: "GitLab", priority: high, ats: greenhouse, ats_key: "gitlab" }
+  - { name: "Glean", priority: high, ats: greenhouse, ats_key: "gleanwork" }
+  - { name: "Global Relay", priority: high, ats: greenhouse, ats_key: "globalrelay" }
+  - { name: "GoDaddy", priority: high, ats: greenhouse, ats_key: "godaddy" }
+  - { name: "Gopuff", priority: high, ats: lever, ats_key: "gopuff" }
+  - { name: "Gorgias", priority: high, ats: ashby, ats_key: "gorgias" }
+  - { name: "Grafana Labs", priority: high, ats: greenhouse, ats_key: "grafanalabs" }
+  - { name: "Granum", priority: high, ats: greenhouse, ats_key: "granum" }
+  - { name: "Grow Therapy", priority: high, ats: ashby, ats_key: "grow-therapy" }
+  - { name: "Gusto", priority: high, ats: greenhouse, ats_key: "gusto" }
+  - { name: "Hankook Tire America", priority: high, ats: greenhouse, ats_key: "hankooktireamericacorp" }
+  - { name: "Harvey", priority: high, ats: ashby, ats_key: "harvey" }
+  - { name: "Havas Canada", priority: high, ats: smartrecruiters, ats_key: "havascanada" }
+  - { name: "HelloFresh", priority: high, ats: greenhouse, ats_key: "hellofresh" }
+  - { name: "impact.com", priority: high, ats: greenhouse, ats_key: "impact" }
+  - { name: "Innodata", priority: high, ats: greenhouse, ats_key: "innodatainc" }
+  - { name: "Instacart", priority: high, ats: greenhouse, ats_key: "instacart" }
+  - { name: "Instructure", priority: high, ats: ashby, ats_key: "instructure" }
+  - { name: "Intelerad", priority: high, ats: smartrecruiters, ats_key: "intelerad" }
+  - { name: "Ivalua", priority: high, ats: greenhouse, ats_key: "ivalua" }
+  - { name: "Jane App", priority: high, ats: ashby, ats_key: "jane" }
+  - { name: "Jobber", priority: high, ats: ashby, ats_key: "jobber" }
+  - { name: "Justworks", priority: high, ats: greenhouse, ats_key: "justworks" }
+  - { name: "Kabam", priority: high, ats: lever, ats_key: "kabam" }
+  - { name: "Kepler Communications", priority: high, ats: lever, ats_key: "kepler" }
+  - { name: "Khan Academy", priority: high, ats: greenhouse, ats_key: "khanacademy" }
+  - { name: "Kindred", priority: high, ats: ashby, ats_key: "kindred" }
+  - { name: "Klue", priority: high, ats: ashby, ats_key: "klue" }
+  - { name: "Kong", priority: high, ats: ashby, ats_key: "kong" }
+  - { name: "La Senza", priority: high, ats: greenhouse, ats_key: "lasenza" }
+  - { name: "Later", priority: high, ats: greenhouse, ats_key: "later" }
+  - { name: "Lattice", priority: high, ats: greenhouse, ats_key: "lattice" }
+  - { name: "League", priority: high, ats: greenhouse, ats_key: "leagueinc" }
+  - { name: "Levio", priority: high, ats: greenhouse, ats_key: "levio" }
+  - { name: "Levitate", priority: high, ats: greenhouse, ats_key: "levitate" }
+  - { name: "Liftoff", priority: high, ats: greenhouse, ats_key: "liftoff" }
+  - { name: "LiveKit", priority: high, ats: ashby, ats_key: "livekit" }
+  - { name: "Logient", priority: high, ats: smartrecruiters, ats_key: "logient" }
+  - { name: "Loopio", priority: high, ats: ashby, ats_key: "loopio" }
+  - { name: "Lyft", priority: high, ats: greenhouse, ats_key: "lyft" }
+  - { name: "Lyra Health", priority: high, ats: lever, ats_key: "lyrahealth" }
+  - { name: "Magnet Forensics", priority: high, ats: lever, ats_key: "magnetforensics" }
+  - { name: "MaintainX", priority: high, ats: ashby, ats_key: "maintainx" }
+  - { name: "Maple", priority: high, ats: lever, ats_key: "getmaple" }
+  - { name: "Media.Monks", priority: high, ats: greenhouse, ats_key: "monks" }
+  - { name: "Mentimeter", priority: high, ats: greenhouse, ats_key: "mentimeter" }
+  - { name: "Mercury", priority: high, ats: greenhouse, ats_key: "mercury" }
+  - { name: "Metabase", priority: high, ats: lever, ats_key: "metabase" }
+  - { name: "Miovision", priority: high, ats: ashby, ats_key: "miovision" }
+  - { name: "Mirego", priority: high, ats: lever, ats_key: "mirego" }
+  - { name: "Mitratech", priority: high, ats: greenhouse, ats_key: "mitratech" }
+  - { name: "Money Mart", priority: high, ats: greenhouse, ats_key: "moneymart" }
+  - { name: "MongoDB", priority: high, ats: greenhouse, ats_key: "mongodb" }
+  - { name: "Motive", priority: high, ats: greenhouse, ats_key: "gomotive" }
+  - { name: "Mozilla", priority: high, ats: greenhouse, ats_key: "mozilla" }
+  - { name: "Mural", priority: high, ats: ashby, ats_key: "mural" }
+  - { name: "Narvar", priority: high, ats: greenhouse, ats_key: "narvar" }
+  - { name: "National Public Relations", priority: high, ats: greenhouse, ats_key: "national" }
+  - { name: "NexHealth", priority: high, ats: greenhouse, ats_key: "nexhealth" }
+  - { name: "NielsenIQ", priority: high, ats: smartrecruiters, ats_key: "nielseniq" }
+  - { name: "Northbeam", priority: high, ats: greenhouse, ats_key: "northbeam" }
+  - { name: "Ogilvy", priority: high, ats: greenhouse, ats_key: "ogilvy" }
+  - { name: "Ogilvy Canada", priority: high, ats: greenhouse, ats_key: "ogilvycanada" }
+  - { name: "Okta", priority: high, ats: greenhouse, ats_key: "okta" }
+  - { name: "OpenAI", priority: high, ats: ashby, ats_key: "openai" }
+  - { name: "Osedea", priority: high, ats: lever, ats_key: "osedea" }
+  - { name: "Outschool", priority: high, ats: ashby, ats_key: "outschool" }
+  - { name: "Oxygen8", priority: high, ats: greenhouse, ats_key: "oxygen8" }
+  - { name: "Oyster", priority: high, ats: ashby, ats_key: "oyster" }
+  - { name: "Paddle", priority: high, ats: ashby, ats_key: "paddle" }
+  - { name: "Pairs", priority: high, ats: ashby, ats_key: "pairs" }
+  - { name: "Pariveda", priority: high, ats: ashby, ats_key: "pariveda" }
+  - { name: "Pennylane", priority: high, ats: ashby, ats_key: "pennylane" }
+  - { name: "PERGOLUX", priority: high, ats: ashby, ats_key: "pergolux" }
+  - { name: "Perplexity", priority: high, ats: ashby, ats_key: "perplexity" }
+  - { name: "Pigment", priority: high, ats: lever, ats_key: "pigment" }
+  - { name: "Ping Identity", priority: high, ats: greenhouse, ats_key: "pingidentity" }
+  - { name: "Pinterest", priority: high, ats: greenhouse, ats_key: "pinterest" }
+  - { name: "Planhat", priority: high, ats: ashby, ats_key: "planhat" }
+  - { name: "Plooto", priority: high, ats: lever, ats_key: "plooto" }
+  - { name: "PointClickCare", priority: high, ats: lever, ats_key: "pointclickcare" }
+  - { name: "Poka", priority: high, ats: greenhouse, ats_key: "poka" }
+  - { name: "PolicyMe", priority: high, ats: lever, ats_key: "policyme" }
+  - { name: "Power Digital", priority: high, ats: greenhouse, ats_key: "powerdigitalmarketing" }
+  - { name: "Precision Medicine Group", priority: high, ats: greenhouse, ats_key: "precisionmedicinegroup" }
+  - { name: "Procurify", priority: high, ats: ashby, ats_key: "procurify" }
+  - { name: "PubMatic", priority: high, ats: greenhouse, ats_key: "pubmatic" }
+  - { name: "Qualtrics", priority: high, ats: greenhouse, ats_key: "qualtrics" }
+  - { name: "Quantcast", priority: high, ats: ashby, ats_key: "quantcast" }
+  - { name: "Quora", priority: high, ats: ashby, ats_key: "quora" }
+  - { name: "Ramp", priority: high, ats: ashby, ats_key: "ramp" }
+  - { name: "Real Chemistry", priority: high, ats: greenhouse, ats_key: "realchemistry" }
+  - { name: "Recharge", priority: high, ats: ashby, ats_key: "recharge" }
+  - { name: "Reddit", priority: high, ats: greenhouse, ats_key: "reddit" }
+  - { name: "Redis", priority: high, ats: ashby, ats_key: "redis" }
+  - { name: "Render", priority: high, ats: ashby, ats_key: "render" }
+  - { name: "Renuity", priority: high, ats: ashby, ats_key: "renuity" }
+  - { name: "Ripple", priority: high, ats: greenhouse, ats_key: "ripple" }
+  - { name: "Robinhood", priority: high, ats: greenhouse, ats_key: "robinhood" }
+  - { name: "Roblox", priority: high, ats: greenhouse, ats_key: "roblox" }
+  - { name: "RWS", priority: high, ats: lever, ats_key: "rws" }
+  - { name: "Samsara", priority: high, ats: greenhouse, ats_key: "samsara" }
+  - { name: "Sanity", priority: high, ats: ashby, ats_key: "sanity" }
+  - { name: "Scale AI", priority: high, ats: greenhouse, ats_key: "scaleai" }
+  - { name: "Scopely", priority: high, ats: greenhouse, ats_key: "scopely" }
+  - { name: "Seesaw", priority: high, ats: greenhouse, ats_key: "seesaw" }
+  - { name: "SGS", priority: high, ats: smartrecruiters, ats_key: "sgs" }
+  - { name: "Shakepay", priority: high, ats: greenhouse, ats_key: "shakepay" }
+  - { name: "Sharegate", priority: high, ats: greenhouse, ats_key: "sharegate" }
+  - { name: "Shift Technology", priority: high, ats: greenhouse, ats_key: "shifttechnology" }
+  - { name: "Sierra", priority: high, ats: ashby, ats_key: "sierra" }
+  - { name: "Snowflake", priority: high, ats: ashby, ats_key: "snowflake" }
+  - { name: "Snyk", priority: high, ats: ashby, ats_key: "snyk" }
+  - { name: "Socket", priority: high, ats: ashby, ats_key: "socket" }
+  - { name: "Sonatus", priority: high, ats: greenhouse, ats_key: "sonatus" }
+  - { name: "Sophos", priority: high, ats: ashby, ats_key: "sophos" }
+  - { name: "Spade", priority: high, ats: ashby, ats_key: "spade" }
+  - { name: "Spiria", priority: high, ats: lever, ats_key: "spiria" }
+  - { name: "Sprout Social", priority: high, ats: greenhouse, ats_key: "sproutsocial" }
+  - { name: "Squarepoint", priority: high, ats: greenhouse, ats_key: "squarepointcapital" }
+  - { name: "StackAdapt", priority: high, ats: greenhouse, ats_key: "stackadapt" }
+  - { name: "StockX", priority: high, ats: greenhouse, ats_key: "stockx" }
+  - { name: "Stream", priority: high, ats: ashby, ats_key: "stream" }
+  - { name: "Substack", priority: high, ats: ashby, ats_key: "substack" }
+  - { name: "Superside", priority: high, ats: lever, ats_key: "superside" }
+  - { name: "SurveyMonkey", priority: high, ats: ashby, ats_key: "surveymonkey" }
+  - { name: "Sword Health", priority: high, ats: greenhouse, ats_key: "swordhealth" }
+  - { name: "Tailscale", priority: high, ats: greenhouse, ats_key: "tailscale" }
+  - { name: "Talan", priority: high, ats: smartrecruiters, ats_key: "talan" }
+  - { name: "Talsom", priority: high, ats: smartrecruiters, ats_key: "talsom" }
+  - { name: "Tehora", priority: high, ats: workable, ats_key: "tehora" }
+  - { name: "Tekion", priority: high, ats: ashby, ats_key: "tekion" }
+  - { name: "Temporal", priority: high, ats: ashby, ats_key: "temporal" }
+  - { name: "Teneo", priority: high, ats: greenhouse, ats_key: "teneo" }
+  - { name: "Tenstorrent", priority: high, ats: greenhouse, ats_key: "tenstorrent" }
+  - { name: "The Trade Desk", priority: high, ats: greenhouse, ats_key: "thetradedesk" }
+  - { name: "Tines", priority: high, ats: greenhouse, ats_key: "tines" }
+  - { name: "Toast", priority: high, ats: greenhouse, ats_key: "toast" }
+  - { name: "TOMRA", priority: high, ats: smartrecruiters, ats_key: "tomra" }
+  - { name: "Tonal", priority: high, ats: ashby, ats_key: "tonal" }
+  - { name: "Too Good To Go", priority: high, ats: ashby, ats_key: "toogoodtogo" }
+  - { name: "Toptal", priority: high, ats: lever, ats_key: "toptal" }
+  - { name: "Torstar", priority: high, ats: smartrecruiters, ats_key: "torstar" }
+  - { name: "Trulioo", priority: high, ats: ashby, ats_key: "trulioo" }
+  - { name: "Twilio", priority: high, ats: greenhouse, ats_key: "twilio" }
+  - { name: "U-Haul", priority: high, ats: smartrecruiters, ats_key: "u-haul" }
+  - { name: "UAP", priority: high, ats: smartrecruiters, ats_key: "uapinc" }
+  - { name: "Unbounce", priority: high, ats: greenhouse, ats_key: "unbounce" }
+  - { name: "University Health Network", priority: high, ats: smartrecruiters, ats_key: "universityhealthnetwork" }
+  - { name: "Urban Systems", priority: high, ats: greenhouse, ats_key: "urbansystems" }
+  - { name: "Vanta", priority: high, ats: ashby, ats_key: "vanta" }
+  - { name: "VaynerMedia", priority: high, ats: greenhouse, ats_key: "vaynermedia" }
+  - { name: "Veeva", priority: high, ats: lever, ats_key: "veeva" }
+  - { name: "Venn", priority: high, ats: ashby, ats_key: "venn" }
+  - { name: "Visier", priority: high, ats: ashby, ats_key: "visier" }
+  - { name: "VML", priority: high, ats: greenhouse, ats_key: "wundermanthompson" }
+  - { name: "Waabi", priority: high, ats: lever, ats_key: "waabi" }
+  - { name: "Webflow", priority: high, ats: ashby, ats_key: "webflow" }
+  - { name: "WildBrain", priority: high, ats: smartrecruiters, ats_key: "wildbrain" }
+  - { name: "Wise", priority: high, ats: smartrecruiters, ats_key: "wise" }
+  - { name: "Wonderly", priority: high, ats: ashby, ats_key: "wonderly" }
+  - { name: "Workleap", priority: high, ats: greenhouse, ats_key: "workleap" }
+  - { name: "WorkOS", priority: high, ats: ashby, ats_key: "workos" }
+  - { name: "Yotpo", priority: high, ats: greenhouse, ats_key: "yotpo" }
+  - { name: "Zen Educate", priority: high, ats: lever, ats_key: "zeneducate" }
+  - { name: "Zenika", priority: high, ats: smartrecruiters, ats_key: "zenika" }
+  - { name: "Zeta Global", priority: high, ats: greenhouse, ats_key: "zetaglobal" }
+  - { name: "ZoomInfo", priority: high, ats: greenhouse, ats_key: "zoominfo" }
+  - { name: "Zulu Alpha Kilo", priority: high, ats: greenhouse, ats_key: "zulualphakilo" }
+
+  # Europe et remote (priority: normal) : 391 boards
+  - { name: "10a Labs", priority: normal, ats: greenhouse, ats_key: "10alabs" }
+  - { name: "6sense", priority: normal, ats: greenhouse, ats_key: "6sense" }
+  - { name: "Abridge", priority: normal, ats: ashby, ats_key: "abridge" }
+  - { name: "Absorb Software", priority: normal, ats: ashby, ats_key: "absorblms" }
+  - { name: "ActiveCampaign", priority: normal, ats: lever, ats_key: "activecampaign" }
+  - { name: "AG1", priority: normal, ats: greenhouse, ats_key: "ag1" }
+  - { name: "Agicap", priority: normal, ats: lever, ats_key: "agicap" }
+  - { name: "Airship", priority: normal, ats: greenhouse, ats_key: "airship" }
+  - { name: "Airtable", priority: normal, ats: greenhouse, ats_key: "airtable" }
+  - { name: "Alchemy", priority: normal, ats: ashby, ats_key: "alchemy" }
+  - { name: "Aleph", priority: normal, ats: lever, ats_key: "aleph" }
+  - { name: "Algolia", priority: normal, ats: greenhouse, ats_key: "algolia" }
+  - { name: "Alma", priority: normal, ats: ashby, ats_key: "alma" }
+  - { name: "ALTEN Technology USA", priority: normal, ats: greenhouse, ats_key: "altentechnologyusa" }
+  - { name: "Amperity", priority: normal, ats: greenhouse, ats_key: "amperity" }
+  - { name: "Anchorage Digital", priority: normal, ats: lever, ats_key: "anchorage" }
+  - { name: "Anomalo", priority: normal, ats: ashby, ats_key: "anomalo" }
+  - { name: "Anyscale", priority: normal, ats: ashby, ats_key: "anyscale" }
+  - { name: "Appcues", priority: normal, ats: ashby, ats_key: "appcues" }
+  - { name: "AppsFlyer", priority: normal, ats: greenhouse, ats_key: "appsflyer" }
+  - { name: "Arcadia", priority: normal, ats: lever, ats_key: "arcadia" }
+  - { name: "Arlo Technologies", priority: normal, ats: gem, ats_key: "arlo" }
+  - { name: "Asset Living", priority: normal, ats: greenhouse, ats_key: "assetliving" }
+  - { name: "Astronomer", priority: normal, ats: ashby, ats_key: "astronomer" }
+  - { name: "Atlan", priority: normal, ats: ashby, ats_key: "atlan" }
+  - { name: "Awin", priority: normal, ats: greenhouse, ats_key: "awin" }
+  - { name: "Babbel", priority: normal, ats: ashby, ats_key: "babbel" }
+  - { name: "Back Market", priority: normal, ats: ashby, ats_key: "backmarket" }
+  - { name: "Bazaarvoice", priority: normal, ats: lever, ats_key: "bazaarvoice" }
+  - { name: "Believe", priority: normal, ats: smartrecruiters, ats_key: "believe" }
+  - { name: "Benchling", priority: normal, ats: ashby, ats_key: "benchling" }
+  - { name: "BetterUp", priority: normal, ats: ashby, ats_key: "betterup" }
+  - { name: "Beyond Finance", priority: normal, ats: greenhouse, ats_key: "beyondfinance" }
+  - { name: "Bird", priority: normal, ats: greenhouse, ats_key: "bird" }
+  - { name: "Bitpanda", priority: normal, ats: greenhouse, ats_key: "bitpanda" }
+  - { name: "Bitwarden", priority: normal, ats: greenhouse, ats_key: "bitwarden" }
+  - { name: "BlaBlaCar", priority: normal, ats: lever, ats_key: "blablacar" }
+  - { name: "Blockchain.com", priority: normal, ats: greenhouse, ats_key: "blockchain" }
+  - { name: "Bloomerang", priority: normal, ats: greenhouse, ats_key: "bloomerang" }
+  - { name: "Bloomreach", priority: normal, ats: greenhouse, ats_key: "bloomreach" }
+  - { name: "Blytheco", priority: normal, ats: greenhouse, ats_key: "blytheco" }
+  - { name: "Brainlabs", priority: normal, ats: greenhouse, ats_key: "brainlabs" }
+  - { name: "Branch", priority: normal, ats: greenhouse, ats_key: "branch" }
+  - { name: "Brandwatch", priority: normal, ats: greenhouse, ats_key: "brandwatch" }
+  - { name: "Brevo", priority: normal, ats: lever, ats_key: "brevo" }
+  - { name: "BrightEdge", priority: normal, ats: lever, ats_key: "brightedge" }
+  - { name: "Brilliant", priority: normal, ats: lever, ats_key: "brilliant" }
+  - { name: "Brunswick", priority: normal, ats: greenhouse, ats_key: "brunswickgroup" }
+  - { name: "Buffer", priority: normal, ats: ashby, ats_key: "buffer" }
+  - { name: "Buynomics", priority: normal, ats: greenhouse, ats_key: "buynomics" }
+  - { name: "Calendly", priority: normal, ats: greenhouse, ats_key: "calendly" }
+  - { name: "Calm", priority: normal, ats: greenhouse, ats_key: "calm" }
+  - { name: "Canva", priority: normal, ats: smartrecruiters, ats_key: "canva" }
+  - { name: "Catawiki", priority: normal, ats: greenhouse, ats_key: "catawiki" }
+  - { name: "Ceros", priority: normal, ats: greenhouse, ats_key: "ceros" }
+  - { name: "Checkr", priority: normal, ats: greenhouse, ats_key: "checkr" }
+  - { name: "Chicory", priority: normal, ats: greenhouse, ats_key: "chicory" }
+  - { name: "Chime", priority: normal, ats: greenhouse, ats_key: "chime" }
+  - { name: "Circle", priority: normal, ats: ashby, ats_key: "circle" }
+  - { name: "ClassDojo", priority: normal, ats: ashby, ats_key: "classdojo" }
+  - { name: "ClassPass", priority: normal, ats: ashby, ats_key: "classpass" }
+  - { name: "Clay", priority: normal, ats: ashby, ats_key: "claylabs" }
+  - { name: "Cleo", priority: normal, ats: greenhouse, ats_key: "cleo" }
+  - { name: "Clerk", priority: normal, ats: ashby, ats_key: "clerk" }
+  - { name: "Clever", priority: normal, ats: greenhouse, ats_key: "clever" }
+  - { name: "Cloudflare", priority: normal, ats: greenhouse, ats_key: "cloudflare" }
+  - { name: "Cloudinary", priority: normal, ats: lever, ats_key: "cloudinary" }
+  - { name: "Coalesce", priority: normal, ats: ashby, ats_key: "coalesce" }
+  - { name: "Code and Theory", priority: normal, ats: greenhouse, ats_key: "codeandtheory" }
+  - { name: "Code3", priority: normal, ats: greenhouse, ats_key: "code3" }
+  - { name: "Collibra", priority: normal, ats: greenhouse, ats_key: "collibra" }
+  - { name: "commercetools", priority: normal, ats: greenhouse, ats_key: "commercetools" }
+  - { name: "Compass", priority: normal, ats: greenhouse, ats_key: "urbancompass" }
+  - { name: "Consensys", priority: normal, ats: ashby, ats_key: "consensys" }
+  - { name: "Contentful", priority: normal, ats: greenhouse, ats_key: "contentful" }
+  - { name: "Contentsquare", priority: normal, ats: lever, ats_key: "contentsquare" }
+  - { name: "Corvus Robotics", priority: normal, ats: greenhouse, ats_key: "corvusrobotics" }
+  - { name: "Customer.io", priority: normal, ats: greenhouse, ats_key: "customerio" }
+  - { name: "Dashlane", priority: normal, ats: greenhouse, ats_key: "dashlane" }
+  - { name: "Datadog", priority: normal, ats: greenhouse, ats_key: "datadog" }
+  - { name: "Datafold", priority: normal, ats: ashby, ats_key: "datafold" }
+  - { name: "Dataiku", priority: normal, ats: greenhouse, ats_key: "dataiku" }
+  - { name: "Decagon", priority: normal, ats: ashby, ats_key: "decagon" }
+  - { name: "Deliveroo", priority: normal, ats: greenhouse, ats_key: "deliveroo" }
+  - { name: "Delivery Hero", priority: normal, ats: smartrecruiters, ats_key: "deliveryhero" }
+  - { name: "Demandbase", priority: normal, ats: ashby, ats_key: "demandbase" }
+  - { name: "Descript", priority: normal, ats: greenhouse, ats_key: "descript" }
+  - { name: "Develop Health", priority: normal, ats: ashby, ats_key: "develop-health" }
+  - { name: "Devoteam", priority: normal, ats: smartrecruiters, ats_key: "devoteam" }
+  - { name: "Devoted Health", priority: normal, ats: smartrecruiters, ats_key: "devotedhealth" }
+  - { name: "Didomi", priority: normal, ats: lever, ats_key: "didomi" }
+  - { name: "Discord", priority: normal, ats: greenhouse, ats_key: "discord" }
+  - { name: "DistroKid", priority: normal, ats: greenhouse, ats_key: "distrokid" }
+  - { name: "Doctolib", priority: normal, ats: ashby, ats_key: "doctolib" }
+  - { name: "Dovetail", priority: normal, ats: ashby, ats_key: "dovetail" }
+  - { name: "Drata", priority: normal, ats: ashby, ats_key: "drata" }
+  - { name: "Dremio", priority: normal, ats: greenhouse, ats_key: "dremio" }
+  - { name: "Dune", priority: normal, ats: ashby, ats_key: "dune" }
+  - { name: "Duolingo", priority: normal, ats: greenhouse, ats_key: "duolingo" }
+  - { name: "EdSights", priority: normal, ats: ashby, ats_key: "edsights" }
+  - { name: "Ekimetrics", priority: normal, ats: lever, ats_key: "ekimetrics" }
+  - { name: "EOS IT Solutions", priority: normal, ats: greenhouse, ats_key: "eositsolutions" }
+  - { name: "Equip", priority: normal, ats: ashby, ats_key: "equip" }
+  - { name: "Evernest", priority: normal, ats: greenhouse, ats_key: "evernest" }
+  - { name: "Evio", priority: normal, ats: greenhouse, ats_key: "evio" }
+  - { name: "Experian", priority: normal, ats: smartrecruiters, ats_key: "experian" }
+  - { name: "Fable", priority: normal, ats: ashby, ats_key: "fable" }
+  - { name: "Fastly", priority: normal, ats: greenhouse, ats_key: "fastly" }
+  - { name: "FGS Global", priority: normal, ats: greenhouse, ats_key: "fgsglobal" }
+  - { name: "Figma", priority: normal, ats: greenhouse, ats_key: "figma" }
+  - { name: "Fireblocks", priority: normal, ats: greenhouse, ats_key: "fireblocks" }
+  - { name: "Five9", priority: normal, ats: greenhouse, ats_key: "five9" }
+  - { name: "Flatiron Health", priority: normal, ats: greenhouse, ats_key: "flatironhealth" }
+  - { name: "Fleetio", priority: normal, ats: greenhouse, ats_key: "fleetio" }
+  - { name: "FleishmanHillard", priority: normal, ats: greenhouse, ats_key: "fleishmanhillard" }
+  - { name: "FloQast", priority: normal, ats: lever, ats_key: "floqast" }
+  - { name: "Focus Financial Partners", priority: normal, ats: greenhouse, ats_key: "focusfinancialpartners" }
+  - { name: "Forto", priority: normal, ats: ashby, ats_key: "forto" }
+  - { name: "FourKites", priority: normal, ats: greenhouse, ats_key: "fourkites" }
+  - { name: "G2", priority: normal, ats: ashby, ats_key: "g2" }
+  - { name: "Gainsight", priority: normal, ats: ashby, ats_key: "gainsight" }
+  - { name: "Gamma", priority: normal, ats: ashby, ats_key: "gamma" }
+  - { name: "Garner Health", priority: normal, ats: greenhouse, ats_key: "garnerhealth" }
+  - { name: "Gemini", priority: normal, ats: greenhouse, ats_key: "gemini" }
+  - { name: "GeneDx", priority: normal, ats: greenhouse, ats_key: "genedx" }
+  - { name: "Getty Images", priority: normal, ats: lever, ats_key: "gettyimages" }
+  - { name: "GetYourGuide", priority: normal, ats: ashby, ats_key: "getyourguide" }
+  - { name: "Glossier", priority: normal, ats: greenhouse, ats_key: "glossier" }
+  - { name: "GOAT", priority: normal, ats: greenhouse, ats_key: "goatgroup" }
+  - { name: "GoCardless", priority: normal, ats: greenhouse, ats_key: "gocardless" }
+  - { name: "Gong", priority: normal, ats: greenhouse, ats_key: "gongio" }
+  - { name: "GoStudent", priority: normal, ats: greenhouse, ats_key: "gostudent" }
+  - { name: "Grin", priority: normal, ats: greenhouse, ats_key: "grin" }
+  - { name: "GrowthBook", priority: normal, ats: gem, ats_key: "growthbook" }
+  - { name: "Handshake", priority: normal, ats: ashby, ats_key: "handshake" }
+  - { name: "Hattori Hanzo Shears", priority: normal, ats: smartrecruiters, ats_key: "hattorihanzoshears" }
+  - { name: "Haus", priority: normal, ats: ashby, ats_key: "haus" }
+  - { name: "Heetch", priority: normal, ats: lever, ats_key: "heetch" }
+  - { name: "Helium 10", priority: normal, ats: greenhouse, ats_key: "helium10" }
+  - { name: "Help Scout", priority: normal, ats: ashby, ats_key: "helpscout" }
+  - { name: "Hevo Data", priority: normal, ats: lever, ats_key: "hevodata" }
+  - { name: "Hex", priority: normal, ats: ashby, ats_key: "hex" }
+  - { name: "Hexa", priority: normal, ats: ashby, ats_key: "hexa" }
+  - { name: "Hightouch", priority: normal, ats: ashby, ats_key: "hightouch" }
+  - { name: "Hooli Software", priority: normal, ats: smartrecruiters, ats_key: "hoolisoftware" }
+  - { name: "HUD", priority: normal, ats: ashby, ats_key: "hud" }
+  - { name: "Hudl", priority: normal, ats: greenhouse, ats_key: "hudl" }
+  - { name: "Hungryroot", priority: normal, ats: greenhouse, ats_key: "hungryroot" }
+  - { name: "Huntress", priority: normal, ats: greenhouse, ats_key: "huntress" }
+  - { name: "Improvado", priority: normal, ats: smartrecruiters, ats_key: "improvado" }
+  - { name: "Included Health", priority: normal, ats: lever, ats_key: "includedhealth" }
+  - { name: "InMarket", priority: normal, ats: greenhouse, ats_key: "inmarket" }
+  - { name: "Inngest", priority: normal, ats: ashby, ats_key: "inngest" }
+  - { name: "Inspectiv", priority: normal, ats: ashby, ats_key: "inspectiv" }
+  - { name: "Instrument", priority: normal, ats: lever, ats_key: "instrument" }
+  - { name: "Iron Bow Technologies", priority: normal, ats: greenhouse, ats_key: "ironbowtechnologies" }
+  - { name: "Ironclad", priority: normal, ats: ashby, ats_key: "ironcladhq" }
+  - { name: "Isaac Operations", priority: normal, ats: ashby, ats_key: "isaacoperations" }
+  - { name: "Island", priority: normal, ats: greenhouse, ats_key: "island" }
+  - { name: "Iterable", priority: normal, ats: ashby, ats_key: "iterable" }
+  - { name: "JD Sports Canada", priority: normal, ats: greenhouse, ats_key: "jdsports" }
+  - { name: "Jellyfish", priority: normal, ats: ashby, ats_key: "jellyfish" }
+  - { name: "JetBrains", priority: normal, ats: greenhouse, ats_key: "jetbrains" }
+  - { name: "Jobandtalent", priority: normal, ats: lever, ats_key: "jobandtalent" }
+  - { name: "JobTeaser", priority: normal, ats: smartrecruiters, ats_key: "jobteaser" }
+  - { name: "Jump", priority: normal, ats: ashby, ats_key: "jump" }
+  - { name: "Kaiko", priority: normal, ats: lever, ats_key: "eu:kaiko" }
+  - { name: "Kairos Power", priority: normal, ats: greenhouse, ats_key: "kairospower" }
+  - { name: "Keywords Studios", priority: normal, ats: smartrecruiters, ats_key: "keywordsstudios" }
+  - { name: "Kit (ConvertKit)", priority: normal, ats: ashby, ats_key: "kit" }
+  - { name: "Klaviyo", priority: normal, ats: greenhouse, ats_key: "klaviyo" }
+  - { name: "Klaxoon", priority: normal, ats: smartrecruiters, ats_key: "klaxoon" }
+  - { name: "Knock", priority: normal, ats: greenhouse, ats_key: "knock" }
+  - { name: "Komodo Health", priority: normal, ats: greenhouse, ats_key: "komodohealth" }
+  - { name: "Labelbox", priority: normal, ats: greenhouse, ats_key: "labelbox" }
+  - { name: "Land O'Lakes", priority: normal, ats: smartrecruiters, ats_key: "landolakes" }
+  - { name: "LangChain", priority: normal, ats: ashby, ats_key: "langchain" }
+  - { name: "LaunchDarkly", priority: normal, ats: greenhouse, ats_key: "launchdarkly" }
+  - { name: "LearnUpon", priority: normal, ats: greenhouse, ats_key: "learnupon" }
+  - { name: "Ledger", priority: normal, ats: ashby, ats_key: "ledger" }
+  - { name: "Lendable", priority: normal, ats: ashby, ats_key: "lendable" }
+  - { name: "Liberate", priority: normal, ats: greenhouse, ats_key: "liberate" }
+  - { name: "Lightdash", priority: normal, ats: ashby, ats_key: "lightdash" }
+  - { name: "Lincoln International", priority: normal, ats: greenhouse, ats_key: "lincolninternational" }
+  - { name: "Linear", priority: normal, ats: ashby, ats_key: "linear" }
+  - { name: "Linktree", priority: normal, ats: gem, ats_key: "linktree" }
+  - { name: "Liquid Death", priority: normal, ats: greenhouse, ats_key: "liquiddeath" }
+  - { name: "Lodgify", priority: normal, ats: lever, ats_key: "lodgify" }
+  - { name: "Longbridge Financial", priority: normal, ats: smartrecruiters, ats_key: "longbridgefinancial" }
+  - { name: "Loop Returns", priority: normal, ats: lever, ats_key: "loopreturns" }
+  - { name: "Lucid", priority: normal, ats: greenhouse, ats_key: "lucidsoftware" }
+  - { name: "Lunar", priority: normal, ats: ashby, ats_key: "lunar" }
+  - { name: "M Booth", priority: normal, ats: greenhouse, ats_key: "mbooth" }
+  - { name: "Malt", priority: normal, ats: lever, ats_key: "malt" }
+  - { name: "Mapbox", priority: normal, ats: ashby, ats_key: "mapbox" }
+  - { name: "Marshmallow", priority: normal, ats: ashby, ats_key: "marshmallow" }
+  - { name: "Material Security", priority: normal, ats: ashby, ats_key: "materialsecurity" }
+  - { name: "Matillion", priority: normal, ats: lever, ats_key: "matillion" }
+  - { name: "MatX", priority: normal, ats: ashby, ats_key: "matx" }
+  - { name: "Maven Clinic", priority: normal, ats: greenhouse, ats_key: "mavenclinic" }
+  - { name: "Medium", priority: normal, ats: greenhouse, ats_key: "medium" }
+  - { name: "MEMX", priority: normal, ats: greenhouse, ats_key: "memx" }
+  - { name: "Mighty Networks", priority: normal, ats: greenhouse, ats_key: "mightynetworks" }
+  - { name: "Mindbody", priority: normal, ats: ashby, ats_key: "mindbody" }
+  - { name: "Mirakl", priority: normal, ats: greenhouse, ats_key: "mirakl" }
+  - { name: "Mixpanel", priority: normal, ats: greenhouse, ats_key: "mixpanel" }
+  - { name: "Modal", priority: normal, ats: ashby, ats_key: "modal" }
+  - { name: "Modern Health", priority: normal, ats: greenhouse, ats_key: "modernhealth" }
+  - { name: "Mollie", priority: normal, ats: ashby, ats_key: "mollie" }
+  - { name: "Monte Carlo", priority: normal, ats: ashby, ats_key: "montecarlodata" }
+  - { name: "Monzo", priority: normal, ats: greenhouse, ats_key: "monzo" }
+  - { name: "Morning Consult", priority: normal, ats: ashby, ats_key: "morningconsult" }
+  - { name: "Moss", priority: normal, ats: ashby, ats_key: "moss" }
+  - { name: "MotherDuck", priority: normal, ats: ashby, ats_key: "motherduck" }
+  - { name: "Muck Rack", priority: normal, ats: greenhouse, ats_key: "muckrack" }
+  - { name: "Multiverse", priority: normal, ats: ashby, ats_key: "multiverse" }
+  - { name: "Musixmatch", priority: normal, ats: lever, ats_key: "musixmatch" }
+  - { name: "Mux", priority: normal, ats: ashby, ats_key: "mux" }
+  - { name: "Myriad360", priority: normal, ats: greenhouse, ats_key: "myriad360" }
+  - { name: "N26", priority: normal, ats: greenhouse, ats_key: "n26" }
+  - { name: "Neo4j", priority: normal, ats: greenhouse, ats_key: "neo4j" }
+  - { name: "Neon", priority: normal, ats: lever, ats_key: "neon" }
+  - { name: "NetBox Labs", priority: normal, ats: ashby, ats_key: "netboxlabs" }
+  - { name: "Netlify", priority: normal, ats: greenhouse, ats_key: "netlify" }
+  - { name: "New Relic", priority: normal, ats: greenhouse, ats_key: "newrelic" }
+  - { name: "Newsela", priority: normal, ats: greenhouse, ats_key: "newsela" }
+  - { name: "Nextdoor", priority: normal, ats: greenhouse, ats_key: "nextdoor" }
+  - { name: "NextRoll", priority: normal, ats: greenhouse, ats_key: "nextroll" }
+  - { name: "Notion", priority: normal, ats: ashby, ats_key: "notion" }
+  - { name: "Octo Technology", priority: normal, ats: smartrecruiters, ats_key: "octotechnology" }
+  - { name: "Ogury", priority: normal, ats: ashby, ats_key: "ogury" }
+  - { name: "Okendo", priority: normal, ats: lever, ats_key: "okendo" }
+  - { name: "Olipop", priority: normal, ats: greenhouse, ats_key: "olipop" }
+  - { name: "Olo", priority: normal, ats: lever, ats_key: "olo" }
+  - { name: "Omada Health", priority: normal, ats: greenhouse, ats_key: "omadahealth" }
+  - { name: "Omni Analytics", priority: normal, ats: ashby, ats_key: "omni" }
+  - { name: "OneSignal", priority: normal, ats: gem, ats_key: "onesignal" }
+  - { name: "Onestream", priority: normal, ats: greenhouse, ats_key: "onestream" }
+  - { name: "OpenSea", priority: normal, ats: ashby, ats_key: "opensea" }
+  - { name: "Optimizely", priority: normal, ats: smartrecruiters, ats_key: "optimizely" }
+  - { name: "Oscar Health", priority: normal, ats: greenhouse, ats_key: "oscar" }
+  - { name: "Oura", priority: normal, ats: greenhouse, ats_key: "oura" }
+  - { name: "Outreach", priority: normal, ats: lever, ats_key: "outreach" }
+  - { name: "Owkin", priority: normal, ats: ashby, ats_key: "owkin" }
+  - { name: "Owl Labs", priority: normal, ats: greenhouse, ats_key: "owllabs" }
+  - { name: "Pacvue", priority: normal, ats: greenhouse, ats_key: "pacvue" }
+  - { name: "PandaDoc", priority: normal, ats: greenhouse, ats_key: "pandadoc" }
+  - { name: "Panopto", priority: normal, ats: lever, ats_key: "panopto" }
+  - { name: "Parachute Health", priority: normal, ats: greenhouse, ats_key: "parachutehealth" }
+  - { name: "Partnerize", priority: normal, ats: greenhouse, ats_key: "partnerize" }
+  - { name: "PathAI", priority: normal, ats: greenhouse, ats_key: "pathai" }
+  - { name: "PatientPoint®", priority: normal, ats: greenhouse, ats_key: "patientpoint" }
+  - { name: "Patreon", priority: normal, ats: ashby, ats_key: "patreon" }
+  - { name: "Pattern", priority: normal, ats: lever, ats_key: "pattern" }
+  - { name: "Paxos", priority: normal, ats: ashby, ats_key: "paxos" }
+  - { name: "PeakMetrics", priority: normal, ats: ashby, ats_key: "peakmetrics" }
+  - { name: "Peloton", priority: normal, ats: greenhouse, ats_key: "peloton" }
+  - { name: "Pendo", priority: normal, ats: greenhouse, ats_key: "pendo" }
+  - { name: "Photoroom", priority: normal, ats: ashby, ats_key: "photoroom" }
+  - { name: "Picnic", priority: normal, ats: smartrecruiters, ats_key: "picnic" }
+  - { name: "Pinecone", priority: normal, ats: ashby, ats_key: "pinecone" }
+  - { name: "PingWind", priority: normal, ats: lever, ats_key: "pingwind" }
+  - { name: "Plaid", priority: normal, ats: ashby, ats_key: "plaid" }
+  - { name: "PlanetScale", priority: normal, ats: greenhouse, ats_key: "planetscale" }
+  - { name: "Pleo", priority: normal, ats: ashby, ats_key: "pleo" }
+  - { name: "Pliant", priority: normal, ats: ashby, ats_key: "pliant" }
+  - { name: "Poshmark", priority: normal, ats: ashby, ats_key: "poshmark" }
+  - { name: "PostHog", priority: normal, ats: ashby, ats_key: "posthog" }
+  - { name: "Postscript", priority: normal, ats: greenhouse, ats_key: "postscript" }
+  - { name: "Prefect", priority: normal, ats: ashby, ats_key: "prefect" }
+  - { name: "Preply", priority: normal, ats: ashby, ats_key: "preply" }
+  - { name: "Prima", priority: normal, ats: lever, ats_key: "eu:prima" }
+  - { name: "Productboard", priority: normal, ats: gem, ats_key: "productboard" }
+  - { name: "Progressive Insurance", priority: normal, ats: smartrecruiters, ats_key: "progressiveinsurance" }
+  - { name: "Project Healthy Minds", priority: normal, ats: lever, ats_key: "project-healthy-minds" }
+  - { name: "project44", priority: normal, ats: greenhouse, ats_key: "project44" }
+  - { name: "Prolific", priority: normal, ats: greenhouse, ats_key: "prolific" }
+  - { name: "Pushpay", priority: normal, ats: greenhouse, ats_key: "pushpay" }
+  - { name: "Qonto", priority: normal, ats: ashby, ats_key: "qonto" }
+  - { name: "Quorum", priority: normal, ats: ashby, ats_key: "quorum" }
+  - { name: "R/GA", priority: normal, ats: greenhouse, ats_key: "rga" }
+  - { name: "Railway", priority: normal, ats: ashby, ats_key: "railway" }
+  - { name: "Raisin", priority: normal, ats: greenhouse, ats_key: "raisin" }
+  - { name: "Recast", priority: normal, ats: greenhouse, ats_key: "recast" }
+  - { name: "Relay", priority: normal, ats: ashby, ats_key: "relay" }
+  - { name: "Replit", priority: normal, ats: ashby, ats_key: "replit" }
+  - { name: "Resend", priority: normal, ats: ashby, ats_key: "resend" }
+  - { name: "Retool", priority: normal, ats: gem, ats_key: "retool" }
+  - { name: "Riot Games", priority: normal, ats: greenhouse, ats_key: "riotgames" }
+  - { name: "Rithum", priority: normal, ats: greenhouse, ats_key: "rithum" }
+  - { name: "Ritual", priority: normal, ats: greenhouse, ats_key: "ritual" }
+  - { name: "Ro", priority: normal, ats: lever, ats_key: "ro" }
+  - { name: "Roland Berger", priority: normal, ats: smartrecruiters, ats_key: "rolandberger" }
+  - { name: "Route", priority: normal, ats: greenhouse, ats_key: "route" }
+  - { name: "Runway", priority: normal, ats: ashby, ats_key: "runway" }
+  - { name: "RVO Health", priority: normal, ats: greenhouse, ats_key: "rvohealth" }
+  - { name: "Salesloft", priority: normal, ats: greenhouse, ats_key: "salesloft" }
+  - { name: "Salsify", priority: normal, ats: greenhouse, ats_key: "salsify" }
+  - { name: "Sanctuary AI", priority: normal, ats: ashby, ats_key: "sanctuary" }
+  - { name: "SBS Comms", priority: normal, ats: ashby, ats_key: "sbs-comms" }
+  - { name: "SeatGeek", priority: normal, ats: greenhouse, ats_key: "seatgeek" }
+  - { name: "Secureframe", priority: normal, ats: ashby, ats_key: "secureframe" }
+  - { name: "Seed Health", priority: normal, ats: greenhouse, ats_key: "seed" }
+  - { name: "Seer Interactive", priority: normal, ats: lever, ats_key: "seerinteractive" }
+  - { name: "Semgrep", priority: normal, ats: ashby, ats_key: "semgrep" }
+  - { name: "ServiceTitan", priority: normal, ats: smartrecruiters, ats_key: "servicetitan" }
+  - { name: "Siege Media", priority: normal, ats: ashby, ats_key: "siegemedia" }
+  - { name: "Sigma Computing", priority: normal, ats: greenhouse, ats_key: "sigmacomputing" }
+  - { name: "Similarweb", priority: normal, ats: greenhouse, ats_key: "similarweb" }
+  - { name: "Simon Data", priority: normal, ats: ashby, ats_key: "simondata" }
+  - { name: "SingleStore", priority: normal, ats: greenhouse, ats_key: "singlestore" }
+  - { name: "Singular", priority: normal, ats: ashby, ats_key: "singular" }
+  - { name: "Sisense", priority: normal, ats: ashby, ats_key: "sisense" }
+  - { name: "SIXT", priority: normal, ats: smartrecruiters, ats_key: "sixt" }
+  - { name: "Smartling", priority: normal, ats: greenhouse, ats_key: "smartling" }
+  - { name: "Smartly.io", priority: normal, ats: greenhouse, ats_key: "smartlyio" }
+  - { name: "Smartsheet", priority: normal, ats: greenhouse, ats_key: "smartsheet" }
+  - { name: "Snorkel AI", priority: normal, ats: greenhouse, ats_key: "snorkelai" }
+  - { name: "Sorare", priority: normal, ats: ashby, ats_key: "sorare" }
+  - { name: "SpaceX", priority: normal, ats: greenhouse, ats_key: "spacex" }
+  - { name: "Spins", priority: normal, ats: greenhouse, ats_key: "spins" }
+  - { name: "Sportradar", priority: normal, ats: smartrecruiters, ats_key: "sportradar" }
+  - { name: "SPRCHRGR", priority: normal, ats: greenhouse, ats_key: "sprchrgr" }
+  - { name: "SpyCloud", priority: normal, ats: greenhouse, ats_key: "spycloud" }
+  - { name: "Squarespace", priority: normal, ats: greenhouse, ats_key: "squarespace" }
+  - { name: "Starburst", priority: normal, ats: greenhouse, ats_key: "starburst" }
+  - { name: "StarRez", priority: normal, ats: greenhouse, ats_key: "starrez" }
+  - { name: "Stellar Health", priority: normal, ats: ashby, ats_key: "stellar-health" }
+  - { name: "Storyblok", priority: normal, ats: greenhouse, ats_key: "storyblok" }
+  - { name: "Strava", priority: normal, ats: ashby, ats_key: "strava" }
+  - { name: "Sumo Logic", priority: normal, ats: greenhouse, ats_key: "sumologic" }
+  - { name: "SumUp", priority: normal, ats: greenhouse, ats_key: "sumup" }
+  - { name: "Sunday", priority: normal, ats: ashby, ats_key: "sunday" }
+  - { name: "Supabase", priority: normal, ats: ashby, ats_key: "supabase" }
+  - { name: "Swan", priority: normal, ats: ashby, ats_key: "swan" }
+  - { name: "Swapcard", priority: normal, ats: lever, ats_key: "swapcard" }
+  - { name: "Swile", priority: normal, ats: lever, ats_key: "swile" }
+  - { name: "Syndigo", priority: normal, ats: greenhouse, ats_key: "syndigo" }
+  - { name: "Synthesia", priority: normal, ats: ashby, ats_key: "synthesia" }
+  - { name: "Taboola", priority: normal, ats: greenhouse, ats_key: "taboola" }
+  - { name: "Talkspace", priority: normal, ats: greenhouse, ats_key: "talkspace" }
+  - { name: "Tebra", priority: normal, ats: greenhouse, ats_key: "tebra" }
+  - { name: "Teikametrics", priority: normal, ats: greenhouse, ats_key: "teikametrics" }
+  - { name: "Teladoc Health Canada", priority: normal, ats: smartrecruiters, ats_key: "teladochealth" }
+  - { name: "Thales", priority: normal, ats: smartrecruiters, ats_key: "thales" }
+  - { name: "Theodo", priority: normal, ats: lever, ats_key: "theodo" }
+  - { name: "Thoughtworks", priority: normal, ats: ashby, ats_key: "thoughtworks" }
+  - { name: "Thrive Market", priority: normal, ats: greenhouse, ats_key: "thrivemarket" }
+  - { name: "Tide", priority: normal, ats: greenhouse, ats_key: "tide" }
+  - { name: "Torq", priority: normal, ats: greenhouse, ats_key: "torq" }
+  - { name: "Trainline", priority: normal, ats: ashby, ats_key: "trainline" }
+  - { name: "TravelPerk", priority: normal, ats: ashby, ats_key: "perk" }
+  - { name: "Triple Whale", priority: normal, ats: greenhouse, ats_key: "triplewhale" }
+  - { name: "Trustly", priority: normal, ats: ashby, ats_key: "trustly" }
+  - { name: "Trustpilot", priority: normal, ats: greenhouse, ats_key: "trustpilot" }
+  - { name: "Tulip Retail", priority: normal, ats: greenhouse, ats_key: "tulip" }
+  - { name: "Typeform", priority: normal, ats: greenhouse, ats_key: "typeform" }
+  - { name: "Uniswap Labs", priority: normal, ats: ashby, ats_key: "uniswap" }
+  - { name: "Unlock Health", priority: normal, ats: greenhouse, ats_key: "unlockhealth" }
+  - { name: "UpGuard", priority: normal, ats: ashby, ats_key: "upguard" }
+  - { name: "Upstart", priority: normal, ats: greenhouse, ats_key: "upstart" }
+  - { name: "Vector Solutions", priority: normal, ats: ashby, ats_key: "vectorsolutions" }
+  - { name: "Veepee", priority: normal, ats: lever, ats_key: "veepee" }
+  - { name: "Veracyte", priority: normal, ats: greenhouse, ats_key: "veracyte" }
+  - { name: "Vercel", priority: normal, ats: greenhouse, ats_key: "vercel" }
+  - { name: "Vidmob", priority: normal, ats: ashby, ats_key: "vidmob" }
+  - { name: "Vitally", priority: normal, ats: ashby, ats_key: "vitally" }
+  - { name: "Voodoo", priority: normal, ats: ashby, ats_key: "voodoo" }
+  - { name: "Walker Sands", priority: normal, ats: greenhouse, ats_key: "walkersands" }
+  - { name: "WalkMe", priority: normal, ats: lever, ats_key: "walkme" }
+  - { name: "Wallapop", priority: normal, ats: greenhouse, ats_key: "wallapop" }
+  - { name: "Weaviate", priority: normal, ats: ashby, ats_key: "weaviate" }
+  - { name: "Weber Shandwick", priority: normal, ats: greenhouse, ats_key: "webershandwick" }
+  - { name: "WeWork", priority: normal, ats: smartrecruiters, ats_key: "wework" }
+  - { name: "Wheelhouse", priority: normal, ats: greenhouse, ats_key: "wheelhouse" }
+  - { name: "Wieden+Kennedy", priority: normal, ats: greenhouse, ats_key: "wk" }
+  - { name: "Wikimedia", priority: normal, ats: greenhouse, ats_key: "wikimedia" }
+  - { name: "Wistia", priority: normal, ats: ashby, ats_key: "wistia" }
+  - { name: "Wiz", priority: normal, ats: greenhouse, ats_key: "wizinc" }
+  - { name: "Wolt", priority: normal, ats: greenhouse, ats_key: "wolt" }
+  - { name: "Wpromote", priority: normal, ats: lever, ats_key: "wpromote" }
+  - { name: "Wrike", priority: normal, ats: greenhouse, ats_key: "wrike" }
+  - { name: "Wursta", priority: normal, ats: ashby, ats_key: "wursta" }
+  - { name: "Xpanner", priority: normal, ats: greenhouse, ats_key: "xpanner" }
+  - { name: "Yext", priority: normal, ats: greenhouse, ats_key: "yext" }
+  - { name: "Younited", priority: normal, ats: lever, ats_key: "younited" }
+  - { name: "Yugabyte", priority: normal, ats: greenhouse, ats_key: "yugabyte" }
+  - { name: "Zapier", priority: normal, ats: ashby, ats_key: "zapier" }
+  - { name: "ZipRecruiter", priority: normal, ats: greenhouse, ats_key: "ziprecruiter" }
+  - { name: "Zocdoc", priority: normal, ats: greenhouse, ats_key: "zocdoc" }
+  - { name: "Zopa", priority: normal, ats: lever, ats_key: "zopa" }
+
+  # Autres régions (priority: low : balayés après les autres) : 19 boards
+  - { name: "1-800-GOT-JUNK?", priority: low, ats: greenhouse, ats_key: "1800gotjunk" }
+  - { name: "Accenture Federal Services", priority: low, ats: greenhouse, ats_key: "accenturefederalservices" }
+  - { name: "Attentive", priority: low, ats: greenhouse, ats_key: "attentive" }
+  - { name: "Bitvavo", priority: low, ats: ashby, ats_key: "bitvavo" }
+  - { name: "Cabify", priority: low, ats: greenhouse, ats_key: "cabify" }
+  - { name: "Culture Amp", priority: low, ats: greenhouse, ats_key: "cultureamp" }
+  - { name: "Everlane", priority: low, ats: greenhouse, ats_key: "everlane" }
+  - { name: "Flink", priority: low, ats: ashby, ats_key: "flink" }
+  - { name: "Huge", priority: low, ats: greenhouse, ats_key: "hugeinc" }
+  - { name: "Ippon", priority: low, ats: lever, ats_key: "ippon" }
+  - { name: "Linqia", priority: low, ats: greenhouse, ats_key: "linqia" }
+  - { name: "Miro", priority: low, ats: ashby, ats_key: "miro" }
+  - { name: "Misfits Market", priority: low, ats: greenhouse, ats_key: "misfitsmarket" }
+  - { name: "Moloco", priority: low, ats: greenhouse, ats_key: "moloco" }
+  - { name: "NeuroPace", priority: low, ats: greenhouse, ats_key: "neuropace" }
+  - { name: "Northwestern Mutual", priority: low, ats: smartrecruiters, ats_key: "northwesternmutual" }
+  - { name: "SoFi", priority: low, ats: greenhouse, ats_key: "sofi" }
+  - { name: "Twitch", priority: low, ats: greenhouse, ats_key: "twitch" }
+  - { name: "Warp", priority: low, ats: ashby, ats_key: "warp" }
