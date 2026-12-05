@@ -7,9 +7,28 @@ import {
   remoteok,
   remotive,
   weworkremotely,
+  workingnomads,
+  JOBICY_INDUSTRIES,
+  WWR_CATEGORIES,
 } from "../src/connectors/feeds";
+import {
+  githubJobright,
+  JOBRIGHT_FIELDS,
+  jobrightDate,
+  parseJobrightTable,
+} from "../src/connectors/jobright";
+import {
+  WORKABLE_MAX_PAGES,
+  workableDayRange,
+  workableSearch,
+  workableSearches,
+} from "../src/connectors/workableSearch";
 import { findwork } from "../src/connectors/findwork";
-import { githubSimplifyNewgrad, githubVanshNewgrad } from "../src/connectors/github";
+import {
+  githubSimplifyNewgrad,
+  githubVanshNewgrad,
+  githubVanshNewgrad2026,
+} from "../src/connectors/github";
 import { hnWhoIsHiring, parseHnHeader } from "../src/connectors/hn";
 import { jooble, joobleId, joobleQueries } from "../src/connectors/jooble";
 import { jsearch, jsearchQueries } from "../src/connectors/jsearch";
@@ -307,17 +326,25 @@ describe("remote feeds", () => {
     expect(jobs[0]!.salaryMin).toBeUndefined();
   });
 
-  it("jobicy", async () => {
-    const { client } = fakeHttp(() => fixture("jobicy/remote-jobs.json"));
+  it("jobicy: every industry plus the unfiltered feed, deduplicated", async () => {
+    const { client, calls } = fakeHttp(() => fixture("jobicy/remote-jobs.json"));
     const jobs = await collect(jobicy.fetch(makeCtx(client)));
+    expect(calls).toHaveLength(JOBICY_INDUSTRIES.length);
+    expect(calls[0]!.url).toBe("https://jobicy.com/api/v2/remote-jobs?count=100");
+    expect(calls.map((c) => new URL(c.url).searchParams.get("industry"))).toContain("marketing");
+    expect(calls.map((c) => new URL(c.url).searchParams.get("industry"))).toContain("data-science");
+    // Same fixture for every call: each job once.
     expect(jobs).toHaveLength(3);
     expect(jobs[2]).toMatchObject({ companyName: "Varicent", locationRaw: "Remote - Canada" });
   });
 
-  it("weworkremotely: parses the RSS feed", async () => {
+  it("weworkremotely: parses every category feed, each job once", async () => {
     const { client, calls } = fakeHttp(() => textFixture("weworkremotely/programming.rss"));
     const jobs = await collect(weworkremotely.fetch(makeCtx(client)));
+    expect(calls).toHaveLength(WWR_CATEGORIES.length);
+    expect(calls[0]!.url).toBe("https://weworkremotely.com/categories/remote-programming-jobs.rss");
     expect(calls[0]!.opts.cacheKey).toBe("weworkremotely:programming");
+    expect(calls.map((c) => c.opts.cacheKey)).toContain("weworkremotely:sales-and-marketing");
     expect(jobs).toHaveLength(3);
     expect(jobs[0]).toMatchObject({
       companyName: "Growth Minded",
@@ -327,6 +354,141 @@ describe("remote feeds", () => {
     });
     expect(jobs[0]!.descriptionHtml).toContain("<p>");
     expect(jobs[0]!.postedAt?.toISOString()).toBe("2026-10-19T12:47:58.000Z");
+  });
+});
+
+describe("more feeds", () => {
+  it("weworkremotely: all categories unchanged marks the run unchanged", async () => {
+    const { client } = fakeHttp(() => "304");
+    const ctx = makeCtx(client);
+    expect(await collect(weworkremotely.fetch(ctx))).toHaveLength(0);
+    expect(ctx.unchanged).toBe(true);
+  });
+
+  it("workingnomads", async () => {
+    const { client, calls } = fakeHttp(() => fixture("workingnomads/exposed_jobs.json"));
+    const jobs = await collect(workingnomads.fetch(makeCtx(client)));
+    expect(calls[0]!.url).toBe("https://www.workingnomads.com/api/exposed_jobs/");
+    expect(jobs).toHaveLength(3);
+    expect(jobs[0]).toMatchObject({
+      sourceJobId: "2068767",
+      companyName: "Lemon.io",
+      locationRaw: "Remote - Europe, LATAM, APAC, the U.S., Canada",
+      remoteHint: "remote",
+    });
+    expect(jobs[0]!.postedAt?.toISOString()).toBe("2026-12-03T12:15:02.000Z");
+  });
+
+  it("github: vanshb03 2026 list (SimplifyJobs format)", async () => {
+    const { client, calls } = fakeHttp(() => fixture("github/vansh.listings.json"));
+    const jobs = await collect(githubVanshNewgrad2026.fetch(makeCtx(client)));
+    expect(calls[0]!.url).toBe(
+      "https://raw.githubusercontent.com/vanshb03/New-Grad-2026/dev/.github/scripts/listings.json",
+    );
+    expect(jobs.every((j) => j.source === "github_vansh_newgrad_2026")).toBe(true);
+  });
+});
+
+describe("jobright new grad tables", () => {
+  const md = textFixture("jobright/marketing.md");
+  const now = new Date("2026-12-05T12:00:00Z");
+
+  it("dates without a year resolve to the latest past date", () => {
+    expect(jobrightDate("Dec 04", now)?.toISOString().slice(0, 10)).toBe("2026-12-04");
+    expect(jobrightDate("Dec 31", now)?.toISOString().slice(0, 10)).toBe("2025-12-31");
+    expect(jobrightDate("Jan 03", now)?.toISOString().slice(0, 10)).toBe("2026-01-03");
+    expect(jobrightDate("soon", now)).toBeUndefined();
+  });
+
+  it("parses rows, carries the company over ↳ rows, strips tracking parameters", () => {
+    const jobs = parseJobrightTable(md, now);
+    expect(jobs).toHaveLength(6);
+    expect(jobs[0]).toMatchObject({
+      source: "github_jobright",
+      sourceJobId: "6b134da91d0a5ca530b42f07",
+      companyName: "Integration International Inc.",
+      title: "Healthcare Marketing Specialist",
+      url: "https://jobright.ai/jobs/info/6b134da91d0a5ca530b42f07",
+      locationRaw: "Newark, NJ, United States",
+      remoteHint: "hybrid",
+      seniorityHint: "entry",
+    });
+    expect(jobs[2]).toMatchObject({ companyName: "Leaf Home", remoteHint: "onsite" });
+    expect(jobs[3]!.remoteHint).toBe("remote");
+  });
+
+  it("skips rows older than the age limit", () => {
+    const later = new Date("2027-03-01T12:00:00Z");
+    expect(parseJobrightTable(md, later)).toHaveLength(0);
+  });
+
+  it("reads every field's README once and deduplicates across them", async () => {
+    const { client, calls } = fakeHttp(() => md);
+    const jobs = await collect(githubJobright.fetch(makeCtx(client)));
+    expect(calls).toHaveLength(JOBRIGHT_FIELDS.length);
+    expect(calls[0]!.url).toBe(
+      "https://raw.githubusercontent.com/jobright-ai/2026-Marketing-New-Grad/master/README.md",
+    );
+    expect(calls[0]!.opts.headers?.authorization).toBeUndefined();
+    expect(jobs).toHaveLength(6);
+  });
+});
+
+describe("workable job search", () => {
+  it("day_range covers the time since the last run", () => {
+    const now = new Date("2026-12-05T12:00:00Z");
+    expect(workableDayRange(undefined, now)).toBe(7);
+    expect(workableDayRange(new Date("2026-12-05T06:00:00Z"), now)).toBe(2);
+    expect(workableDayRange(new Date("2026-12-01T06:00:00Z"), now)).toBe(7);
+    expect(workableDayRange(new Date("2026-09-01T06:00:00Z"), now)).toBe(30);
+  });
+
+  it("searches each profile country, then remote search titles", () => {
+    const p = parseProfile({
+      locations: [
+        { country: "CA", weight: 30 },
+        { country: "FR", weight: 20 },
+        { remote: true, weight: 10 },
+      ],
+      search_titles: ["junior data analyst"],
+    });
+    const s = workableSearches({ profile: p, since: undefined });
+    expect(s.map((x) => x.params)).toEqual([
+      { location: "Canada", day_range: "7" },
+      { location: "France", day_range: "7" },
+      { query: "junior data analyst", workplace: "remote", day_range: "7" },
+    ]);
+    expect(s[0]!.maxPages).toBe(WORKABLE_MAX_PAGES);
+  });
+
+  it("maps the real payload and follows nextPageToken", async () => {
+    const page = fixture<{ jobs: unknown[]; nextPageToken: string }>("workable_search/canada.json");
+    const { client, calls } = fakeHttp((url) => {
+      const token = new URL(url).searchParams.get("pageToken");
+      return token ? { jobs: [], nextPageToken: null } : page;
+    });
+    const p = parseProfile({ locations: [{ country: "CA", weight: 30 }] });
+    const jobs = await collect(workableSearch.fetch(makeCtx(client, { profile: p })));
+    expect(calls).toHaveLength(2);
+    expect(new URL(calls[0]!.url).searchParams.get("location")).toBe("Canada");
+    expect(new URL(calls[1]!.url).searchParams.get("pageToken")).toBe(page.nextPageToken);
+    expect(jobs).toHaveLength(3);
+    expect(jobs[0]).toMatchObject({
+      source: "workable_search",
+      sourceJobId: "4e87135a-c172-4c90-a9bd-dacdd38c966f",
+      companyName: "Community Sports Partners",
+      locationRaw: "Milton, Ontario, Canada",
+      remoteHint: "onsite",
+    });
+    expect(jobs[0]!.postedAt?.toISOString()).toBe("2026-12-05T00:31:12.098Z");
+  });
+
+  it("rejects an unexpected payload", async () => {
+    const { client } = fakeHttp(() => ({ error: "nope" }));
+    const p = parseProfile({ locations: [{ country: "CA", weight: 30 }] });
+    await expect(collect(workableSearch.fetch(makeCtx(client, { profile: p })))).rejects.toThrow(
+      /unexpected payload/,
+    );
   });
 });
 

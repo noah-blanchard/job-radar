@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { amazon, amazonCountries } from "../src/connectors/amazon";
 import { bamboohr } from "../src/connectors/bamboohr";
 import { breezy } from "../src/connectors/breezy";
+import { gem } from "../src/connectors/gem";
 import { oracleRc, parseOracleKey } from "../src/connectors/oracle";
 import { personio } from "../src/connectors/personio";
 import { pinpoint } from "../src/connectors/pinpoint";
@@ -258,5 +259,39 @@ describe("amazon", () => {
     expect(jobs[0]!.url).toMatch(/^https:\/\/www\.amazon\.jobs\/en\/jobs\/10603343\//);
     expect(jobs[0]!.descriptionHtml).toContain("Basic qualifications");
     expect(jobs[2]!.postedAt?.toISOString().slice(0, 10)).toBe("2026-11-09");
+  });
+});
+
+describe("gem", () => {
+  it("maps the real payload", async () => {
+    const { client, calls } = fakeHttp(() => fixture("gem/job_posts.json"));
+    const ctx = makeCtx(client);
+    const jobs = await collect(gem.fetch(ctx, company({ name: "Gem", atsKey: "gem" })));
+    expect(calls[0]!.url).toBe("https://api.gem.com/job_board/v0/gem/job_posts/");
+    expect(calls[0]!.opts.cacheKey).toBe("gem:gem");
+    expect(jobs).toHaveLength(1);
+    expect(jobs[0]).toMatchObject({
+      source: "gem",
+      sourceJobId: "am9icG9zdDoxt66pB6mvVDH0kCIS4bLF",
+      companyName: "Gem",
+      title: "Engineering Manager (AI Products)",
+      url: "https://jobs.gem.com/gem/am9icG9zdDoxt66pB6mvVDH0kCIS4bLF",
+      locationRaw: "San Francisco, United States",
+      remoteHint: "hybrid",
+      employmentType: "full time",
+    });
+    expect(jobs[0]!.postedAt?.toISOString()).toBe("2026-03-05T00:36:12.573Z");
+    expect(jobs[0]!.descriptionHtml).toContain("<h2>");
+  });
+
+  it("treats 304 as unchanged and rejects a non-array payload", async () => {
+    const notModified = fakeHttp(() => "304");
+    const ctx = makeCtx(notModified.client);
+    expect(await collect(gem.fetch(ctx, company({ atsKey: "gem" })))).toHaveLength(0);
+    expect(ctx.unchanged).toBe(true);
+    const bad = fakeHttp(() => ({ jobs: [] }));
+    await expect(
+      collect(gem.fetch(makeCtx(bad.client), company({ atsKey: "gem" }))),
+    ).rejects.toThrow(/unexpected payload/);
   });
 });

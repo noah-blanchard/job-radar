@@ -19,6 +19,7 @@ ats:
   pinpoint: { enabled: true, status: verified, schedule: ats }
   rippling: { enabled: true, status: verified, schedule: ats }
   oracle_rc: { enabled: true, status: verified, schedule: ats }
+  gem: { enabled: true, status: verified, schedule: ats } # api.gem.com/job_board/v0/{board}/job_posts/
   amazon: { enabled: true, status: verified, schedule: ats } # API maison amazon.jobs
   eightfold: { enabled: false, status: disabled, schedule: ats } # 403 « Not authorized for PCSX »
 
@@ -36,6 +37,8 @@ aggregators:
 feeds:
   github_simplify_newgrad: { enabled: true, status: verified, schedule: feeds }
   github_vansh_newgrad: { enabled: true, status: verified, schedule: feeds }
+  github_vansh_newgrad_2026: { enabled: true, status: verified, schedule: feeds }
+  github_jobright: { enabled: true, status: verified, schedule: feeds } # marketing, data analysis, BA, conseil, PM, SWE
   arbeitnow: { enabled: true, status: verified, schedule: feeds }
   remotive: { enabled: true, status: verified, schedule: feeds }
   remoteok: { enabled: true, status: verified, schedule: feeds }
@@ -43,3 +46,5 @@ feeds:
   jobicy: { enabled: true, status: verified, schedule: feeds }
   weworkremotely: { enabled: true, status: verified, schedule: feeds }
   hn_whoishiring: { enabled: true, status: verified, schedule: feeds }
+  workingnomads: { enabled: true, status: verified, schedule: feeds }
+  workable_search: { enabled: true, status: verified, schedule: feeds } # jobs.workable.com, tous les comptes Workable

@@ -35,7 +35,7 @@ describe("probeCareersUrl", () => {
     expect(r.detected).toBeNull();
     expect(r.hits).toEqual([{ ats: "greenhouse", atsKey: "stripe", jobs: 3 }]);
     // Every probed API is hit once for the single slug.
-    expect(calls.length).toBe(11);
+    expect(calls.length).toBe(12);
   });
 });
 

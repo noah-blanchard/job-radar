@@ -222,7 +222,10 @@ export const himalayas: Connector = {
 };
 
 // ---------- Jobicy ----------
-// GET jobicy.com/api/v2/remote-jobs?count=50&industry=engineering -> {jobCount, jobs}.
+// GET jobicy.com/api/v2/remote-jobs?count=100[&industry=X] -> {jobCount, jobs}. Verified
+// 2026-12-05: count=100 is honoured, `industry` filters (engineering, marketing, data-science,
+// business). The unfiltered call mixes every industry; the filtered ones dig deeper in the
+// domains the profiles care about. Jobs seen twice are emitted once.
 const JobicyJob = z.object({
   id: z.union([z.string(), z.number()]).transform(String),
   url: z.string(),
@@ -238,72 +241,143 @@ const JobicyJob = z.object({
   salaryPeriod: z.string().nullish(),
 });
 
+export const JOBICY_INDUSTRIES = ["", "engineering", "marketing", "data-science", "business"];
+
 export const jobicy: Connector = {
   id: "jobicy",
   kind: "feed",
   needsCompany: false,
   async *fetch(ctx) {
-    const res = await ctx.http.json(
-      "https://jobicy.com/api/v2/remote-jobs?count=50&industry=engineering",
-    );
-    if (res.notModified) return;
-    const body = z.object({ jobs: z.array(z.unknown()) }).safeParse(res.data);
-    if (!body.success) throw new ConnectorError("jobicy: unexpected payload");
-    for (const j of parseItems(JobicyJob, body.data.jobs, ctx.log, "jobicy")) {
-      const yearly = j.salaryPeriod === "yearly";
-      yield {
-        source: "jobicy",
-        sourceJobId: j.id,
-        companyName: decodeEntities(j.companyName).trim(),
-        title: decodeEntities(j.jobTitle).trim(),
-        url: j.url,
-        locationRaw: j.jobGeo ? `Remote - ${j.jobGeo}` : "Remote",
-        remoteHint: "remote",
-        employmentType: j.jobType?.join(", ") || undefined,
-        postedAt: j.pubDate ? new Date(j.pubDate) : undefined,
-        descriptionHtml: j.jobDescription ?? undefined,
-        salaryMin: yearly ? (j.salaryMin ?? undefined) : undefined,
-        salaryMax: yearly ? (j.salaryMax ?? undefined) : undefined,
-        salaryCurrency: yearly && j.salaryMin ? (j.salaryCurrency ?? undefined) : undefined,
-      };
+    const seen = new Set<string>();
+    for (const industry of JOBICY_INDUSTRIES) {
+      const params = new URLSearchParams({ count: "100" });
+      if (industry) params.set("industry", industry);
+      const res = await ctx.http.json(`https://jobicy.com/api/v2/remote-jobs?${params}`);
+      if (res.notModified) continue;
+      const body = z.object({ jobs: z.array(z.unknown()) }).safeParse(res.data);
+      if (!body.success) throw new ConnectorError("jobicy: unexpected payload");
+      for (const j of parseItems(JobicyJob, body.data.jobs, ctx.log, "jobicy")) {
+        if (seen.has(j.id)) continue;
+        seen.add(j.id);
+        const yearly = j.salaryPeriod === "yearly";
+        yield {
+          source: "jobicy",
+          sourceJobId: j.id,
+          companyName: decodeEntities(j.companyName).trim(),
+          title: decodeEntities(j.jobTitle).trim(),
+          url: j.url,
+          locationRaw: j.jobGeo ? `Remote - ${j.jobGeo}` : "Remote",
+          remoteHint: "remote",
+          employmentType: j.jobType?.join(", ") || undefined,
+          postedAt: j.pubDate ? new Date(j.pubDate) : undefined,
+          descriptionHtml: j.jobDescription ?? undefined,
+          salaryMin: yearly ? (j.salaryMin ?? undefined) : undefined,
+          salaryMax: yearly ? (j.salaryMax ?? undefined) : undefined,
+          salaryCurrency: yearly && j.salaryMin ? (j.salaryCurrency ?? undefined) : undefined,
+        };
+      }
     }
   },
 };
 
 // ---------- We Work Remotely (RSS) ----------
-// GET weworkremotely.com/categories/remote-programming-jobs.rss -> RSS 2.0, title
-// "Company: Role", <region>, entity-escaped HTML description. Weak ETag (If-None-Match ignored).
+// GET weworkremotely.com/categories/{category}.rss -> RSS 2.0, title "Company: Role", <region>,
+// entity-escaped HTML description. Weak ETag (If-None-Match ignored). Verified 2026-12-05 for
+// every category below (item counts 35 to 509); a job listed in two categories is emitted once.
+export const WWR_CATEGORIES = [
+  "remote-programming-jobs",
+  "remote-full-stack-programming-jobs",
+  "remote-back-end-programming-jobs",
+  "remote-front-end-programming-jobs",
+  "remote-devops-sysadmin-jobs",
+  "remote-sales-and-marketing-jobs",
+  "remote-product-jobs",
+  "remote-management-and-finance-jobs",
+  "remote-design-jobs",
+  "all-other-remote-jobs",
+];
+
 export const weworkremotely: Connector = {
   id: "weworkremotely",
   kind: "feed",
   needsCompany: false,
   async *fetch(ctx) {
-    const res = await ctx.http.text(
-      "https://weworkremotely.com/categories/remote-programming-jobs.rss",
-      { cacheKey: "weworkremotely:programming" },
-    );
+    const seen = new Set<string>();
+    let unchanged = 0;
+    for (const category of WWR_CATEGORIES) {
+      const key = category.replace(/^remote-|-jobs$/g, "");
+      const res = await ctx.http.text(`https://weworkremotely.com/categories/${category}.rss`, {
+        cacheKey: `weworkremotely:${key}`,
+      });
+      if (res.notModified) {
+        unchanged++;
+        continue;
+      }
+      const items = rssItems(res.data);
+      if (!items) throw new ConnectorError(`weworkremotely: ${category} is not an RSS feed`);
+      for (const it of items) {
+        const full = xmlText(it.title);
+        const link = xmlText(it.link) ?? xmlText(it.guid);
+        if (!full || !link) continue;
+        const sep = full.indexOf(": ");
+        const company = sep > 0 ? full.slice(0, sep) : undefined;
+        if (!company) continue;
+        const id = xmlText(it.guid) ?? link;
+        if (seen.has(id)) continue;
+        seen.add(id);
+        const region = xmlText(it.region);
+        yield {
+          source: "weworkremotely",
+          sourceJobId: id,
+          companyName: company.trim(),
+          title: full.slice(sep + 2).trim(),
+          url: link,
+          locationRaw: region ? `Remote - ${region}` : "Remote",
+          remoteHint: "remote",
+          employmentType: xmlText(it.type),
+          postedAt: parseDate(xmlText(it.pubDate)),
+          descriptionHtml: xmlText(it.description),
+        };
+      }
+    }
+    if (unchanged === WWR_CATEGORIES.length) ctx.markUnchanged();
+  },
+};
+
+// ---------- Working Nomads ----------
+// GET www.workingnomads.com/api/exposed_jobs/ -> [{url, title, description, company_name,
+// category_name, tags, location, pub_date}], every category (development, marketing, sales,
+// administration...). Verified 2026-12-05 (38 jobs). Link back to the Working Nomads URL.
+const WorkingNomadsJob = z.object({
+  url: z.string(),
+  title: z.string(),
+  description: z.string().nullish(),
+  company_name: z.string(),
+  category_name: z.string().nullish(),
+  location: z.string().nullish(),
+  pub_date: z.string().nullish(),
+});
+
+export const workingnomads: Connector = {
+  id: "workingnomads",
+  kind: "feed",
+  needsCompany: false,
+  async *fetch(ctx) {
+    const res = await ctx.http.json("https://www.workingnomads.com/api/exposed_jobs/");
     if (res.notModified) return ctx.markUnchanged();
-    const items = rssItems(res.data);
-    if (!items) throw new ConnectorError("weworkremotely: not an RSS feed");
-    for (const it of items) {
-      const full = xmlText(it.title);
-      const link = xmlText(it.link) ?? xmlText(it.guid);
-      if (!full || !link) continue;
-      const sep = full.indexOf(": ");
-      const company = sep > 0 ? full.slice(0, sep) : undefined;
-      if (!company) continue;
-      const region = xmlText(it.region);
+    if (!Array.isArray(res.data)) throw new ConnectorError("workingnomads: unexpected payload");
+    for (const j of parseItems(WorkingNomadsJob, res.data, ctx.log, "workingnomads")) {
+      const where = j.location?.trim();
       yield {
-        source: "weworkremotely",
-        sourceJobId: xmlText(it.guid) ?? link,
-        companyName: company.trim(),
-        title: full.slice(sep + 2).trim(),
-        url: link,
-        locationRaw: region ? `Remote - ${region}` : "Remote",
+        source: "workingnomads",
+        sourceJobId: j.url.match(/\/job\/go\/(\d+)/)?.[1] ?? j.url,
+        companyName: j.company_name.trim(),
+        title: j.title.trim(),
+        url: j.url,
+        locationRaw: where ? `Remote - ${where}` : "Remote",
         remoteHint: "remote",
-        employmentType: xmlText(it.type),
-        postedAt: parseDate(xmlText(it.pubDate)),
-        descriptionHtml: xmlText(it.description),
+        postedAt: j.pub_date ? new Date(j.pub_date) : undefined,
+        descriptionHtml: j.description ?? undefined,
       };
     }
   },

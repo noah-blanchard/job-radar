@@ -67,6 +67,8 @@ export function createRuntime(service: string) {
     return loaded;
   }
   const workdayGap = env.WORKDAY_MIN_INTERVAL_MS;
+  // Workable job search: polite pacing (dozens of pages per run).
+  const WORKABLE_SEARCH_MIN_INTERVAL_MS = 500;
 
   const http = new HttpShared({
     userAgent: USER_AGENT(env.CONTACT_EMAIL),
@@ -78,7 +80,9 @@ export function createRuntime(service: string) {
         ? workdayGap
         : host === "findwork.dev"
           ? FINDWORK_MIN_INTERVAL_MS
-          : 0,
+          : host === "jobs.workable.com"
+            ? WORKABLE_SEARCH_MIN_INTERVAL_MS
+            : 0,
     validators: kvValidatorStore(db),
     secrets: SECRET_KEYS.map((k) => env[k]).filter((v): v is string => !!v),
   });

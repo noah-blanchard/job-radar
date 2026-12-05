@@ -75,6 +75,10 @@ const PROBES: Record<string, Probe> = {
       { data?: unknown[] } | undefined;
     return d?.data ? { ats: "pinpoint", atsKey: s, jobs: len(d.data) } : null;
   },
+  gem: async (http, s) => {
+    const d = await getJson(http, `https://api.gem.com/job_board/v0/${s}/job_posts/`);
+    return Array.isArray(d) ? { ats: "gem", atsKey: s, jobs: d.length } : null;
+  },
   rippling: async (http, s) => {
     const d = await getJson(http, `https://api.rippling.com/platform/api/ats/v1/board/${s}/jobs`);
     return Array.isArray(d) ? { ats: "rippling", atsKey: s, jobs: d.length } : null;

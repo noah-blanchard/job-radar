@@ -3,11 +3,21 @@ import { amazon } from "./amazon";
 import { ashby } from "./ashby";
 import { bamboohr } from "./bamboohr";
 import { breezy } from "./breezy";
-import { arbeitnow, himalayas, jobicy, remoteok, remotive, weworkremotely } from "./feeds";
+import {
+  arbeitnow,
+  himalayas,
+  jobicy,
+  remoteok,
+  remotive,
+  weworkremotely,
+  workingnomads,
+} from "./feeds";
 import { findwork } from "./findwork";
-import { githubSimplifyNewgrad, githubVanshNewgrad } from "./github";
+import { gem } from "./gem";
+import { githubSimplifyNewgrad, githubVanshNewgrad, githubVanshNewgrad2026 } from "./github";
 import { greenhouse } from "./greenhouse";
 import { hnWhoIsHiring } from "./hn";
+import { githubJobright } from "./jobright";
 import { jooble } from "./jooble";
 import { jsearch } from "./jsearch";
 import { lever } from "./lever";
@@ -20,6 +30,7 @@ import { smartrecruiters } from "./smartrecruiters";
 import { teamtailor } from "./teamtailor";
 import type { Connector } from "./types";
 import { workable } from "./workable";
+import { workableSearch } from "./workableSearch";
 import { workday } from "./workday";
 
 /** Every implemented connector. Enabled/disabled state lives in config/sources.yaml. */
@@ -39,6 +50,7 @@ export const CONNECTORS: readonly Connector[] = [
   pinpoint,
   rippling,
   oracleRc,
+  gem,
   amazon,
   // Tier B: keyword aggregators (daily quota)
   adzuna,
@@ -48,6 +60,8 @@ export const CONNECTORS: readonly Connector[] = [
   // Tier B: lists and feeds
   githubSimplifyNewgrad,
   githubVanshNewgrad,
+  githubVanshNewgrad2026,
+  githubJobright,
   arbeitnow,
   remotive,
   remoteok,
@@ -55,6 +69,8 @@ export const CONNECTORS: readonly Connector[] = [
   jobicy,
   weworkremotely,
   hnWhoIsHiring,
+  workingnomads,
+  workableSearch,
 ];
 
 const byId = new Map(CONNECTORS.map((c) => [c.id, c]));

@@ -123,6 +123,12 @@ const MATCHERS: Matcher[] = [
     const s = seg(parts, 0, ["api"]);
     return s ? { ats: "rippling", atsKey: s } : null;
   },
+  // Gem: jobs.gem.com/{board}/{postId}
+  (_u, host, parts) => {
+    if (host !== "jobs.gem.com") return null;
+    const s = seg(parts, 0, ["api", "static"]);
+    return s ? { ats: "gem", atsKey: s.toLowerCase() } : null;
+  },
   // Oracle Recruiting Cloud: {host}.oraclecloud.com/hcmUI/CandidateExperience/{lang}/sites/{site}
   (_u, host, parts) => {
     if (!host.endsWith(".oraclecloud.com")) return null;

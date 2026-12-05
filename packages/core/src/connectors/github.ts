@@ -64,3 +64,10 @@ export const githubVanshNewgrad = githubListings(
   "github_vansh_newgrad",
   "https://raw.githubusercontent.com/vanshb03/New-Grad-2027/dev/.github/scripts/listings.json",
 );
+
+// Verified 2026-12-05: same format, 2 416 entries, 886 active (the 2026 class; the 2027 list
+// above keeps going). Overlaps are merged by fingerprint.
+export const githubVanshNewgrad2026 = githubListings(
+  "github_vansh_newgrad_2026",
+  "https://raw.githubusercontent.com/vanshb03/New-Grad-2026/dev/.github/scripts/listings.json",
+);

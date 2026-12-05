@@ -13,6 +13,9 @@ const CASES: Array<[string, string | null, string | null]> = [
   ["https://jobs.lever.co/ivo/3ce9dc16-90fd-4b99-b4b9-dfd48ec1a50d", "lever", "ivo"],
   ["https://jobs.lever.co/voltus/c8e44a4d-f53f-495d-835e-749f1d55d109/apply", "lever", "voltus"],
   ["https://jobs.eu.lever.co/acme/123", "lever", "eu:acme"],
+  // Gem
+  ["https://jobs.gem.com/gem/am9icG9zdDoxt66pB6mvVDH0kCIS4bLF", "gem", "gem"],
+  ["https://jobs.gem.com/Acme-Co", "gem", "acme-co"],
   // Ashby
   [
     "https://jobs.ashbyhq.com/openai/4476b271-4987-4bd4-aa1e-0e68ea683b10/application",
