@@ -175,14 +175,12 @@ export const jobs = pgTable(
     index("jobs_canonical_url_idx").on(t.canonicalUrl),
     index("jobs_tsv_idx").using("gin", t.tsv),
     index("jobs_first_seen_idx").on(t.firstSeenAt.desc()),
-    index("jobs_score_idx").on(t.score.desc()),
     index("jobs_country_idx").on(t.country),
     index("jobs_company_idx").on(t.companyId),
     index("jobs_domains_idx").using("gin", t.domains),
-    // Inbox default view: open jobs by score then freshness.
-    index("jobs_open_score_idx")
-      .on(t.score.desc().nullsLast(), t.firstSeenAt.desc())
-      .where(sql`${t.closedAt} is null`),
+    // Inbox "company" and "city" filters (ilike '%...%'): trigram indexes (pg_trgm).
+    index("jobs_company_name_trgm_idx").using("gin", sql`${t.companyName} gin_trgm_ops`),
+    index("jobs_city_trgm_idx").using("gin", sql`${t.city} gin_trgm_ops`),
     index("jobs_open_first_seen_idx")
       .on(t.firstSeenAt.desc())
       .where(sql`${t.closedAt} is null`),

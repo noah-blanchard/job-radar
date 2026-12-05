@@ -109,8 +109,25 @@ export interface FilterOptions {
   sources: { value: string; n: number }[];
 }
 
-/** Values for the Inbox selects (open jobs only). */
-export async function loadFilterOptions(): Promise<FilterOptions> {
+/** Filter options only change when the worker runs: computed at most every 10 minutes. */
+const OPTIONS_TTL_MS = 10 * 60_000;
+let optionsCache: { at: number; value: Promise<FilterOptions> } | undefined;
+
+/** Values for the Inbox selects (open jobs only), cached in memory (two full aggregations). */
+export function loadFilterOptions(): Promise<FilterOptions> {
+  const now = Date.now();
+  if (!optionsCache || now - optionsCache.at > OPTIONS_TTL_MS) {
+    const value = computeFilterOptions();
+    optionsCache = { at: now, value };
+    // A failed query is not cached.
+    value.catch(() => {
+      if (optionsCache?.value === value) optionsCache = undefined;
+    });
+  }
+  return optionsCache.value;
+}
+
+async function computeFilterOptions(): Promise<FilterOptions> {
   const db = getDb();
   const [countries, sources] = await Promise.all([
     queryRows<{ value: string; n: number }>(

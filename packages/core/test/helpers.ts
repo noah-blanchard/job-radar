@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { PGlite } from "@electric-sql/pglite";
+import { pg_trgm } from "@electric-sql/pglite/contrib/pg_trgm";
 import * as schema from "@jobradar/db/schema";
 import type { AnyDb } from "@jobradar/db";
 import { drizzle } from "drizzle-orm/pglite";
@@ -112,7 +113,8 @@ const MIGRATIONS = fileURLToPath(new URL("../../db/migrations", import.meta.url)
 
 /** In-process Postgres (PGlite) with all migrations applied. */
 export async function testDb(): Promise<{ db: AnyDb; close: () => Promise<void> }> {
-  const client = new PGlite();
+  // pg_trgm: Inbox trigram indexes (migration 0006).
+  const client = new PGlite({ extensions: { pg_trgm } });
   const db = drizzle(client, { schema });
   await migrate(db, { migrationsFolder: MIGRATIONS });
   return { db: db as unknown as AnyDb, close: () => client.close() };
