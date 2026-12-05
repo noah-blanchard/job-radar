@@ -59,8 +59,8 @@ export const loadToday = cache(async (): Promise<Today> => {
             count(*) filter (where j.first_seen_at >= now() - interval '24 hours')::int as fresh
           from jobs j
           join job_scores sc on sc.job_id = j.id and sc.user_id = ${user.id}
-          left join job_status s on s.job_id = j.id and s.user_id = ${user.id}
-          where j.closed_at is null and (s.status is null or s.status = 'new')
+          where sc.open and not exists (select 1 from job_status x where x.user_id = sc.user_id
+            and x.job_id = sc.job_id and x.status <> 'new')
             and sc.score >= ${minScore}`,
     ),
     queryRows<{ status: JobStatus; n: number; due: number }>(

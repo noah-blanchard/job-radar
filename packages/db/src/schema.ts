@@ -223,10 +223,23 @@ export const jobScores = pgTable(
       .array()
       .notNull()
       .default(sql`'{}'::text[]`),
+    /**
+     * Copies of `jobs.closed_at is null` and `jobs.first_seen_at`, kept in sync by triggers
+     * (migration 0007): the Inbox sorts and filters on them through one index.
+     */
+    open: boolean("open").notNull().default(true),
+    firstSeenAt: tstz("first_seen_at"),
   },
   (t) => [
     primaryKey({ columns: [t.userId, t.jobId] }),
     index("job_scores_user_score_idx").on(t.userId, t.score.desc(), t.jobId),
+    // Inbox default views: open jobs of one user, by score or by freshness.
+    index("job_scores_open_score_idx")
+      .on(t.userId, t.score.desc(), t.firstSeenAt.desc(), t.jobId.desc())
+      .where(sql`${t.open}`),
+    index("job_scores_open_recent_idx")
+      .on(t.userId, t.firstSeenAt.desc(), t.jobId.desc())
+      .where(sql`${t.open}`),
     index("job_scores_job_idx").on(t.jobId),
     index("job_scores_domains_idx").using("gin", t.domains),
   ],

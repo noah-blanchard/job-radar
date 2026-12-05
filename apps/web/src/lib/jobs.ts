@@ -32,7 +32,8 @@ const scoped = (userId: number) => sql`jobs j
 /** WHERE clause of the Inbox, built only from bound parameters. */
 function where(f: InboxFilters): SQL {
   const c: SQL[] = [];
-  if (!f.closed) c.push(sql`j.closed_at is null`);
+  // sc.open / sc.first_seen_at: copies of the job's (triggers), served by the partial indexes.
+  if (!f.closed) c.push(sql`sc.open`);
   if (f.q) c.push(sql`j.tsv @@ websearch_to_tsquery('simple', ${f.q})`);
   if (f.country) c.push(sql`j.country = ${f.country}`);
   if (f.city) c.push(sql`j.city ilike ${`%${f.city}%`}`);
@@ -48,18 +49,23 @@ function where(f: InboxFilters): SQL {
   if (f.company) c.push(sql`j.company_name ilike ${`%${f.company}%`}`);
   if (f.minScore > 0) c.push(sql`sc.score >= ${f.minScore}`);
   if (SINCE[f.since] > 0)
-    c.push(sql`j.first_seen_at >= now() - make_interval(hours => ${SINCE[f.since]})`);
-  if (f.status === "active") c.push(sql`(s.status is null or s.status <> 'ignored')`);
-  else if (f.status === "todo") c.push(sql`(s.status is null or s.status = 'new')`);
-  else if (f.status === "new") c.push(sql`(s.status is null or s.status = 'new')`);
+    c.push(sql`sc.first_seen_at >= now() - make_interval(hours => ${SINCE[f.since]})`);
+  // Anti-joins rather than conditions on the left-joined row: the planner estimates them well
+  // and walks the partial score index, stopping after PAGE_SIZE rows.
+  const statusIs = (cond: SQL) =>
+    sql`not exists (select 1 from job_status x where x.user_id = sc.user_id
+      and x.job_id = sc.job_id and ${cond})`;
+  if (f.status === "active") c.push(statusIs(sql`x.status = 'ignored'`));
+  else if (f.status === "todo" || f.status === "new") c.push(statusIs(sql`x.status <> 'new'`));
   else if (f.status !== "all") c.push(sql`s.status = ${f.status}::job_status_kind`);
   return c.length ? sql.join(c, sql` and `) : sql`true`;
 }
 
 function orderBy(f: InboxFilters): SQL {
+  // Same column order and NULLS LAST as job_scores_open_{recent,score}_idx (index-ordered scan).
   return f.sort === "recent"
-    ? sql`j.first_seen_at desc, j.id desc`
-    : sql`sc.score desc, j.first_seen_at desc, j.id desc`;
+    ? sql`sc.first_seen_at desc nulls last, sc.job_id desc nulls last`
+    : sql`sc.score desc nulls last, sc.first_seen_at desc nulls last, sc.job_id desc nulls last`;
 }
 
 /** One slice of the Inbox (infinite scroll): `offset` rows in, at most PAGE_SIZE rows. */
