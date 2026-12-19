@@ -1,0 +1,284 @@
+# Europe du Sud : Portugal, Italie, Grèce, Malte, Chypre.
+# --- Portugal ---
+Outsystems | outsystems
+OutSystems
+Feedzai
+Talkdesk
+Unbabel
+Sword Health | swordhealth
+Remote
+Remote.com | remote, remotecom
+Anchorage Digital | anchorage
+Jumia
+Farfetch Portugal | farfetch
+Critical Software | criticalsoftware
+Critical TechWorks | criticaltechworks
+Mindera
+Blip
+Kevel
+Siemens Portugal
+Bosch Portugal
+Volkswagen Digital Solutions | volkswagen
+Mercedes-Benz.io | mercedesbenzio
+BMW TechWorks Portugal | bmw
+Natixis Portugal
+BNP Paribas Portugal
+Euronext Technology Solutions | euronext
+Revolut Portugal
+Cleverly
+Coverflex
+Sensei
+Smartex
+Barkyn
+Defined.ai | definedai
+Probably Genetic | probablygenetic
+Hypelabs
+Prodsmart
+Seedrs
+Zharta
+Utrust
+Bitcoin.com
+Vizzuality
+Codacy
+Pipedrive Lisbon | pipedrive
+Glintt
+Novabase
+Altice Portugal | altice
+NOS
+MEO
+Vodafone Portugal
+EDP
+EDP Renováveis | edpr
+Galp
+REN
+Sonae
+Jerónimo Martins | jeronimomartins
+Continente
+Pingo Doce | pingodoce
+Millennium BCP | millenniumbcp
+Caixa Geral de Depósitos | cgd
+Novo Banco | novobanco
+Banco BPI | bpi
+Fidelidade
+TAP Air Portugal | tap
+CTT
+Hovione
+Bial
+Logoplaste
+Corticeira Amorim | amorim
+Navigator Company | navigator
+Delta Cafés | delta
+Super Bock | superbock
+Miniclip Portugal | miniclip
+Nerd Monkeys
+Redcatpig
+# --- Italie ---
+Satispay
+Scalapay
+Bending Spoons | bendingspoons
+Prima
+Prima Assicurazioni | prima
+Casavo
+Everli
+Musement
+Moneyfarm
+Soldo
+Docebo
+Yoox Net-a-Porter | ynap
+YNAP
+Subito
+Immobiliare.it | immobiliare
+Facile.it | facile
+MutuiOnline | mutuionline
+Treedom
+Cortilia
+Milkman
+Tannico
+Vitesy
+Wenda
+Translated
+iGenius
+Datrix
+Brain Technologies
+Neosperience
+Almawave
+Reply
+Engineering Ingegneria Informatica | engineering
+Accenture Italy
+Deloitte Italy
+PwC Italy
+KPMG Italy
+EY Italy
+BIP | bip
+Bip Consulting | bip
+Avanade Italy | avanade
+NTT Data Italia | nttdata
+Capgemini Italy
+Sopra Steria Italy
+Exprivia
+Var Group | vargroup
+Sesa
+Tinexta
+Nexi
+Fabrick
+Banca Sella | sella
+Hype
+Illimity
+Fineco
+Mediobanca
+Intesa Sanpaolo | intesasanpaolo
+UniCredit
+Banco BPM | bancobpm
+BPER
+Generali
+Unipol
+Poste Italiane | posteitaliane
+Leonardo
+Fincantieri
+Thales Alenia Space Italia | thalesaleniaspace
+D-Orbit
+Avio
+Argotec
+Ferrari
+Lamborghini
+Maserati
+Ducati
+Pirelli
+Brembo
+Stellantis Italy
+Iveco
+CNH
+Prysmian
+Enel
+Eni
+Snam
+Terna
+A2A
+Edison
+Saipem
+Webuild
+Luxottica
+EssilorLuxottica | essilorluxottica
+Prada
+Gucci
+Armani
+Moncler
+Valentino
+Versace
+Dolce & Gabbana | dolcegabbana
+Bottega Veneta | bottegaveneta
+Ferragamo
+Zegna
+OTB
+Diesel
+Benetton
+Calzedonia
+Geox
+Barilla
+Ferrero Italy
+Lavazza
+Illy
+Campari
+Mutti
+Granarolo
+Esselunga
+Coop Italia
+Conad
+Chiesi
+Menarini
+Angelini
+Recordati
+Zambon
+Dompé | dompe
+Diasorin
+Bracco
+Philogen
+Telecom Italia | tim
+TIM
+Vodafone Italy
+WindTre
+Iliad Italy
+Fastweb
+Mediaset
+RAI
+GEDI
+RCS MediaGroup | rcs
+Milestone
+Ubisoft Milan
+Kunos Simulazioni | kunos
+Stormind Games | stormind
+Digital Bros | digitalbros
+505 Games | 505games
+Spotify Italy
+Amazon Italy
+Musixmatch Italy
+Elk Audio | elk
+IK Multimedia | ikmultimedia
+Arturia Italy
+# --- Grèce, Chypre, Malte ---
+Workable
+Skroutz
+Blueground
+Viva Wallet | vivawallet
+Beat
+Efood
+Persado
+Hellas Direct | hellasdirect
+Accusonus
+Kaizen Gaming | kaizengaming
+Novibet
+Stoiximan
+Intelligencia
+Instashop
+Netdata
+Taxibeat
+Pobuca
+Plum Fintech | plum
+Epignosis
+TalentLMS
+EFA Ventures
+Pfizer Thessaloniki | pfizer
+Cosmote
+OTE
+Vodafone Greece
+Piraeus Bank | piraeus
+Alpha Bank | alphabank
+Eurobank
+National Bank of Greece | nbg
+Aegean
+Mytilineos
+Metlen
+Titan
+Jumbo Greece | jumbo
+Libra
+Wargaming Cyprus | wargaming
+Exness
+XM
+Admiral Markets | admirals
+Plus500
+eToro
+Tickmill
+Freedom Finance | freedom
+Bank of Cyprus | bankofcyprus
+Hellenic Bank | hellenicbank
+Kape
+Tototheo
+Malta Gaming Authority
+Betsson
+Kindred
+Tipico
+Gaming Innovation Group | gig
+Evolution
+Evolution Gaming | evolution
+Playtech
+Bede Gaming | bede
+Relax Gaming | relaxgaming
+Yggdrasil
+Hacksaw Gaming | hacksaw
+Pragmatic Play | pragmaticplay
+Play'n GO | playngo
+Leovegas
+LeoVegas | leovegas
+Mr Green | mrgreen
+Catena Media | catenamedia
+Gentoo Media | gentoo

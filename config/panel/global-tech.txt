@@ -1,0 +1,394 @@
+# Tech mondiale avec bureaux en Europe (Dublin, Londres, Amsterdam, Berlin, Barcelone, Zurich, Paris).
+OpenAI
+Anthropic
+Cohere
+Scale AI | scaleai
+Databricks
+Snowflake
+Confluent
+MongoDB
+Elastic
+Grafana Labs | grafanalabs
+Datadog
+New Relic | newrelic
+Dynatrace
+Splunk
+HashiCorp
+GitLab
+GitHub
+Atlassian
+Canva
+Figma
+Notion
+Airtable
+Asana
+Monday.com | mondaycom, monday
+Wrike
+ClickUp
+Smartsheet
+Dropbox
+Box
+Slack
+Zoom
+Twilio
+Vonage
+Sinch
+Bandwidth
+Intercom
+Zendesk
+Freshworks
+HubSpot
+Salesforce
+ServiceNow
+Workday
+SAP Concur | concur
+Coupa
+Zuora
+Chargebee
+Recurly
+Paddle
+Stripe
+Adyen
+Checkout.com | checkout
+Rapyd
+Nuvei
+Payoneer
+Airwallex
+Wise
+Remitly
+Marqeta
+Plaid
+Brex
+Ramp
+Rippling
+Deel
+Remote
+Oyster
+Papaya Global | papayaglobal
+Personio
+HiBob | hibob
+Lattice
+Culture Amp | cultureamp
+Gong
+Outreach
+Salesloft
+Seismic
+Highspot
+Showpad
+6sense
+Demandbase
+ZoomInfo
+Similarweb
+Semrush
+Ahrefs
+Sprinklr
+Sprout Social | sproutsocial
+Hootsuite
+Brandwatch
+Meltwater
+Talkwalker
+Qualtrics
+Medallia
+Contentsquare
+Hotjar
+FullStory
+Amplitude
+Mixpanel
+Heap
+Pendo
+Braze
+Iterable
+Klaviyo
+Attentive
+Bloomreach
+Optimizely
+VWO
+Algolia
+Contentful
+Sanity
+Storyblok
+Webflow
+Wix
+Squarespace
+Shopify
+BigCommerce
+Commercetools
+Vercel
+Netlify
+Cloudflare
+Fastly
+Akamai
+DigitalOcean
+Vultr
+Hetzner
+OVHcloud
+Scaleway
+Linode
+Render
+Fly.io | flyio
+Railway
+Supabase
+PlanetScale
+Neon
+Cockroach Labs | cockroachlabs
+Yugabyte
+SingleStore | singlestore
+ClickHouse
+Timescale
+InfluxData
+Redis
+Couchbase
+Aiven
+Starburst
+Dremio
+Fivetran
+dbt Labs | dbtlabs
+Airbyte
+Census
+Hightouch
+Segment
+Rudderstack
+Collibra
+Alation
+Atlan
+Monte Carlo | montecarlodata
+Hex
+Mode
+ThoughtSpot
+Sigma Computing | sigmacomputing
+Looker
+Tableau
+Qlik
+Domo
+Alteryx
+Dataiku
+DataRobot
+H2O.ai | h2oai
+Weights & Biases | wandb
+Hugging Face
+Mistral AI | mistral
+Perplexity
+Character.AI | characterai
+Runway
+Midjourney
+Synthesia
+ElevenLabs
+DeepL
+Speechmatics
+AssemblyAI | assemblyai
+Deepgram
+Pinecone
+Weaviate
+Qdrant
+Chroma
+LangChain
+LlamaIndex
+Cursor | anysphere
+Anysphere
+Replit
+Sourcegraph
+JetBrains
+Postman
+Kong
+Apollo GraphQL | apollographql
+Temporal
+Pulumi
+Snyk
+Wiz
+Lacework
+CrowdStrike
+SentinelOne
+Palo Alto Networks | paloaltonetworks
+Okta
+Auth0
+1Password
+Bitwarden
+Tailscale
+Cloudsmith
+JFrog
+Sonar
+SonarSource | sonarsource
+Mend
+Checkmarx
+Veracode
+Rapid7
+Tenable
+Darktrace
+Recorded Future | recordedfuture
+Vanta
+Drata
+OneTrust
+Didomi
+Usercentrics
+Unity
+Roblox
+Epic Games | epicgames
+Riot Games | riotgames
+Valve
+Niantic
+Scopely
+Playtika
+Zynga
+Miniclip
+Rovio
+Supercell
+King
+Moon Active | moonactive
+Plarium
+Product Madness | productmadness
+Kwalee
+Hutch
+Netflix
+Spotify
+SoundCloud
+Deezer
+Audible
+Discord
+Reddit
+Pinterest
+Snap
+TikTok
+ByteDance
+Duolingo
+Coursera
+Udemy
+Babbel
+Busuu
+Preply
+Quizlet
+Chegg
+Airbnb
+Booking.com
+Expedia
+Uber
+Lyft
+DoorDash
+Instacart
+Bolt
+Wolt
+Glovo
+Getir
+Gopuff
+Tesla
+Rivian
+Lucid Motors | lucidmotors
+Waymo
+Cruise
+Aurora
+Nuro
+Zoox
+Wayve
+Mobileye
+Nvidia
+AMD
+Intel
+Qualcomm
+Arm
+Broadcom
+Marvell
+Analog Devices
+Texas Instruments
+STMicroelectronics | st
+Infineon
+NXP
+Bosch
+Garmin
+Logitech
+Sonos
+GoPro
+Peloton
+Whoop
+Oura
+Fitbit
+Strava
+Komoot
+Garmin Europe
+Palantir
+Anduril
+Helsing
+Shield AI | shieldai
+Saronic
+Skydio
+Planet
+Planet Labs | planet
+Rocket Lab | rocketlab
+SpaceX
+Relativity Space | relativity
+Axiom Space | axiomspace
+Isar Aerospace
+Coinbase
+Kraken
+Binance
+Gemini
+Circle
+Chainalysis
+Fireblocks
+Ledger
+Consensys
+Uniswap
+OpenSea
+Alchemy
+Paxos
+Bitpanda
+Blockchain.com | blockchain
+Crypto.com | cryptocom
+Robinhood
+eToro
+Interactive Brokers | interactivebrokers
+Trading 212 | trading212
+IG Group | ig
+Saxo
+Degiro
+Flatex
+Lemon.markets | lemonmarkets
+Bloomberg
+Refinitiv
+FactSet
+MSCI
+S&P Global | spglobal
+Moody's | moodys
+Morningstar
+Jane Street
+Citadel
+Two Sigma
+Hudson River Trading
+Jump Trading
+Optiver
+IMC
+Flow Traders
+DRW
+Virtu
+Akuna Capital
+SIG
+Tower Research
+XTX Markets
+G-Research
+Squarepoint
+Qube Research
+Man Group
+Millennium
+Point72
+Bridgewater
+D. E. Shaw | deshaw
+Renaissance
+AQR
+Goldman Sachs | goldmansachs
+Morgan Stanley | morganstanley
+JPMorgan
+Citi
+Bank of America | bankofamerica
+Barclays
+Deutsche Bank
+UBS
+BNP Paribas
+HSBC
+Mastercard
+Visa
+American Express | americanexpress
+PayPal
+Klarna
+Affirm
+Afterpay
+Zip
+Scalapay
+Alma

@@ -21,6 +21,7 @@ export * from "./connectors/queries";
 export * from "./discovery/detectAts";
 export * from "./discovery/companies";
 export * from "./discovery/probe";
+export * from "./discovery/panel";
 export { FINDWORK_MIN_INTERVAL_MS } from "./connectors/findwork";
 export * from "./alerts";
 export * from "./users";

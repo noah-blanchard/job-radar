@@ -66,6 +66,7 @@ docker compose exec worker node dist/cli.js run ats --max-minutes 30     # balay
 docker compose exec worker node dist/cli.js run tier-b                   # agrégateurs + listes/flux (alias : aggregators, feeds)
 docker compose exec worker node dist/cli.js run greenhouse --company stripe
 docker compose exec worker node dist/cli.js detect-ats https://jobs.lever.co/acme [--name Acme] [--dry-run]
+docker compose exec worker node dist/cli.js panel [--limit 800] [--dry-run]  # sonde le lot suivant du panel (config/panel/*.txt)
 docker compose exec worker node dist/cli.js stats                        # compteurs, doublons, entreprises par origine
 docker compose exec worker node dist/cli.js rescore                      # reclasse et rescore toutes les offres, tous les comptes
 docker compose exec worker node dist/cli.js rescore --if-changed         # seulement les comptes dont le profil a changé
@@ -84,8 +85,10 @@ Hors Docker : `pnpm --filter @jobradar/worker cli run all`, et `pnpm detect-ats 
 Planification (heure de Toronto) :
 
 - `ATS_CRON` (toutes les 6 h) : balayage des ATS, jitter de 0 à 10 min par connecteur, budget `ATS_SWEEP_MAX_MINUTES`. Les entreprises sont prises par priorité puis de la moins récemment à jour à la plus récente : celles non atteintes passent en tête au balayage suivant.
-- `AGGREGATORS_CRON` (05:30) : Adzuna, Jooble, JSearch, Findwork, avec leurs quotas journaliers (`*_DAILY_MAX_CALLS`, table `api_usage`). Les recherches viennent des profils de tous les comptes, alternés pour partager les quotas (champ `search_titles` du profil pour les recherches libres).
+- `AGGREGATORS_CRON` (05:30) : Adzuna (pays d'`ADZUNA_COUNTRIES` plus ceux des profils qu'Adzuna couvre : Allemagne, Pays-Bas, Belgique, Espagne, Suisse, Italie, Autriche, Pologne ; pays alternés et point de départ décalé chaque jour pour partager le quota), Jooble, JSearch, Findwork, avec leurs quotas journaliers (`*_DAILY_MAX_CALLS`, table `api_usage`). Les recherches viennent des profils de tous les comptes, alternés pour partager les quotas (champ `search_titles` du profil pour les recherches libres).
 - `FEEDS_CRON` (toutes les 6 h) : listes GitHub new grad (SimplifyJobs, vanshb03 2026 et 2027, Jobright marketing / data analysis / business analyst / conseil / PM / SWE), recherche globale Workable (tous les comptes Workable, par pays du profil + recherches remote), flux remote (Remotive, Remote OK, Himalayas, Jobicy toutes industries, We Work Remotely toutes catégories, Working Nomads, Arbeitnow), HN « Who is hiring? ».
+
+- `PANEL_CRON` (01:40) : **panel d'employeurs**. Les noms de `config/panel/*.txt` (~4 000 entreprises européennes, par pays et par secteur) sont sondés par lots de `PANEL_BATCH` (800, premier passage complet en 5 nuits) sur les API publiques de tous les ATS (Greenhouse, Lever US et EU, Ashby, SmartRecruiters, Gem, Recruitee, Personio, Teamtailor, Breezy, Pinpoint ; Workable est couvert par sa recherche globale). Un board n'est gardé que si son nom est vérifié (nom renvoyé par l'API, sinon le nom au moins deux fois dans les descriptions) ; il devient une entreprise « découverte », balayée au run ATS suivant. Chaque nom est ressondé tous les `PANEL_REPROBE_DAYS` (60) jours. Ajouter des entreprises : une ligne `Nom` ou `Nom | slug1, slug2` dans un fichier du dossier, puis push ; le lot suivant les prend en premier.
 
 Chaque run passe toutes les URLs vues dans `detectAts` : les boards inconnus deviennent des entreprises « découvertes », visibles dans `/companies` et balayées au run ATS suivant.
 

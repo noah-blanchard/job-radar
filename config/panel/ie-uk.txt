@@ -1,0 +1,352 @@
+# Irlande et Royaume-Uni.
+# --- Irlande ---
+Intercom
+Stripe Dublin
+Workhuman
+Wayflyer
+Tines
+Flipdish
+LetsGetChecked | letsgetchecked
+Fenergo
+Kitman Labs | kitmanlabs
+Manna Drone Delivery | manna
+Evervault
+Cubic Telecom | cubictelecom
+Nuritas
+Teamwork
+Teamwork.com | teamwork
+Hostelworld
+Version 1 | version1
+Fexco
+Glanbia
+Kerry Group | kerry
+Kingspan
+CRH
+Smurfit Westrock | smurfitwestrock
+Ryanair
+Aer Lingus | aerlingus
+AIB
+Bank of Ireland | bankofireland
+PTSB
+Davy
+Irish Life | irishlife
+Zurich Ireland
+Allianz Ireland
+FBD
+ESB
+Bord Gáis Energy | bordgais
+SSE Airtricity | sse
+Eir
+Three Ireland | three
+Vodafone Ireland
+Accenture Ireland
+Deloitte Ireland
+PwC Ireland
+KPMG Ireland
+EY Ireland
+Grant Thornton Ireland
+Mazars Ireland
+Analog Devices | analogdevices
+Intel Ireland
+Medtronic Ireland
+Boston Scientific | bostonscientific
+Stryker
+Abbott Ireland
+Pfizer Ireland
+Regeneron
+Alkermes
+Jazz Pharmaceuticals | jazz
+Horizon Therapeutics
+ICON plc | icon
+Indeed Dublin
+HubSpot Dublin
+Salesforce Dublin
+Google Dublin
+Meta Dublin
+TikTok Dublin
+LinkedIn Dublin
+Microsoft Dublin
+Workday Dublin
+Zendesk Dublin
+Squarespace Dublin
+Etsy Dublin
+Dropbox Dublin
+Slack Dublin
+Twitter Dublin
+Pinterest Dublin
+Airbnb Dublin
+Shopify Dublin
+Mastercard Dublin
+Fidelity Investments | fidelity
+State Street Ireland
+Citi Ireland
+BNY Mellon | bnymellon
+Susquehanna Ireland | sig
+Wolfe Research
+Personio Dublin
+Payslip
+Clarivate Dublin
+Xero Ireland
+Fiserv
+Global Payments
+Paypal Dublin
+Coinbase Dublin
+Kraken Ireland
+Riot Games
+Blizzard Cork
+EA Galway
+Activision Blizzard | activisionblizzard
+Romero Games | romerogames
+Black Shamrock | blackshamrock
+# --- Royaume-Uni ---
+Revolut
+Monzo
+Starling Bank | starling
+Wise
+Checkout.com | checkoutcom, checkout
+GoCardless
+Truelayer
+TrueLayer | truelayer
+Thought Machine | thoughtmachine
+Zopa
+OakNorth
+Tide
+Curve
+Paddle
+Primer
+Yapily
+Plum
+Moneybox
+Nutmeg
+Freetrade
+Lightyear UK | lightyear
+Chip
+Ebury
+Clear Score | clearscore
+ClearScore
+Funding Circle | fundingcircle
+Marshmallow
+Cuvva
+Zego
+Lemonade UK
+Bought By Many | boughtbymany
+ManyPets | manypets
+Deliveroo
+Ocado
+Ocado Technology | ocado
+Just Eat
+Gousto
+Hungryroot
+Farmdrop
+Zapp
+Getir UK
+Babylon
+Cera
+Healthily
+Huma
+Kheiron
+Lindus Health | lindushealth
+Accurx
+Patchwork Health | patchwork
+Quit Genius | quitgenius
+Ada UK
+DeepMind
+Google DeepMind | deepmind
+Synthesia
+ElevenLabs | elevenlabs
+Stability AI | stabilityai
+Wayve
+Faculty
+Tractable
+Cleo
+PolyAI
+Speechmatics
+Graphcore
+Arm
+Raspberry Pi | raspberrypi
+Darktrace
+Snyk
+Onfido
+Featurespace
+Quantexa
+Signal AI | signalai
+Peak AI | peak
+Ravelin
+Paddle UK | paddle
+Hopin
+Multiverse
+Cityblock
+Skyscanner
+Trainline
+Citymapper
+Bolt UK
+Zoopla
+Rightmove
+Purplebricks
+Habito
+Mojo Mortgages | mojo
+Octopus Energy | octopusenergy
+Kraken
+Kraken Technologies | kraken
+Bulb
+Ovo
+Ovo Energy | ovo
+Good Energy | goodenergy
+Ecotricity
+Pod Point | podpoint
+Bboxx
+Ceres Power | ceres
+Oxford Nanopore | nanoporetech
+Exscientia
+BenevolentAI | benevolentai
+Isomorphic Labs | isomorphiclabs
+Bicycle Therapeutics | bicycletherapeutics
+Abcam
+AstraZeneca UK
+GSK
+Haleon
+Unilever UK
+Reckitt
+Diageo
+BAT
+Tesco
+Sainsbury's | sainsburys
+Asda
+Marks & Spencer | marksandspencer
+John Lewis | johnlewis
+Boots
+ASOS
+Boohoo
+THG
+Farfetch
+Matchesfashion
+Depop
+Lyst
+Gymshark
+Burberry
+Dyson
+JCB
+Rolls-Royce | rollsroyce
+BAE Systems | baesystems
+Jaguar Land Rover | jlr
+McLaren
+Aston Martin | astonmartin
+Arrival
+Oxa
+Ocean Infinity | oceaninfinity
+Babcock
+QinetiQ
+BT
+Sky
+Vodafone UK
+Virgin Media O2 | virginmediao2
+EE
+BBC
+ITV
+Channel 4 | channel4
+Guardian | guardian
+Financial Times | ft
+The Economist | economist
+Reuters
+Bloomberg
+Pearson
+RELX
+Informa
+Sage
+Experian
+Equifax
+LSEG
+London Stock Exchange Group | lseg
+Barclays
+HSBC
+Lloyds Banking Group | lloydsbankinggroup
+NatWest
+Santander UK
+Standard Chartered | standardchartered
+Nationwide
+Aviva
+Legal & General | legalandgeneral
+Prudential
+Admiral
+Direct Line | directline
+Hiscox
+Beazley
+Lloyd's | lloyds
+Schroders
+abrdn
+M&G | mandg
+Jupiter
+Man Group | mangroup
+Winton
+G-Research | gresearch
+XTX Markets | xtxmarkets
+Jump Trading | jumptrading
+DRW
+Optiver London
+Squarepoint
+Qube Research & Technologies | qube, qrt
+Marshall Wace | marshallwace
+Brevan Howard | brevanhoward
+Millennium
+Point72
+Two Sigma | twosigma
+Citadel
+Balyasny
+Thoughtworks UK
+Accenture UK
+Deloitte UK
+PwC UK
+KPMG UK
+EY UK
+BCG UK
+McKinsey UK
+Bain UK
+Oliver Wyman UK
+LEK Consulting | lek
+Capco
+Baringa
+PA Consulting | paconsulting
+Kin + Carta | kincarta
+Made Tech | madetech
+Equal Experts | equalexperts
+Infinum
+AND Digital | anddigital
+Netcompany UK
+Rockstar North | rockstar
+Rockstar Games | rockstargames
+Playground Games | playground
+Rare
+Creative Assembly | creativeassembly
+Sumo Digital | sumodigital
+Frontier Developments | frontier
+Codemasters
+Splash Damage | splashdamage
+Media Molecule | mediamolecule
+Jagex
+King London | king
+Supercell London | supercell
+Improbable
+Unity UK
+Roblox UK
+Mediatonic
+Hutch Games | hutch
+Space Ape | spaceape
+Natural Motion | naturalmotion
+NaturalMotion
+Focusrite
+Novation
+Audiotonix UK | audiotonix
+Solid State Logic | ssl
+ROLI
+Spitfire Audio | spitfireaudio
+Native Instruments UK
+Sonos
+Bowers & Wilkins | bowerswilkins
+Cambridge Audio | cambridgeaudio
+Abbey Road Studios | abbeyroad
+Musixmatch
+Audioboom
+Global
+Bauer Media | bauermedia
+Spotify UK
+Shazam

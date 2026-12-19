@@ -1,0 +1,483 @@
+# Allemagne : startups, scale-ups, Mittelstand, grands groupes, deeptech.
+N26
+Trade Republic | traderepublic
+Scalable Capital | scalablecapital
+Solaris
+Raisin
+Mambu
+Penta
+Qonto
+Kontist
+Finom
+Vivid Money | vivid
+Tomorrow Bank | tomorrow
+C24 Bank | c24
+Upvest
+Moss
+Pliant
+Billie
+Mondu
+Unzer
+Ratepay
+Payone
+Wefox
+Clark
+Getsafe
+Friday
+Ottonova
+Element Insurance | element
+Coya
+Lemonade
+Alan
+Personio
+Celonis
+Contentful
+Staffbase
+Pitch
+Miro
+Deepl | deepl
+DeepL
+Aleph Alpha | alephalpha
+Black Forest Labs | blackforestlabs
+Helsing
+Quantum Systems | quantumsystems
+Isar Aerospace | isaraerospace
+Rocket Factory Augsburg | rfa
+The Exploration Company | theexplorationcompany
+Lilium
+Volocopter
+Tado
+Enpal
+1Komma5 | 1komma5grad
+Sonnen
+Zolar
+Thermondo
+Octopus Energy
+Ostrom
+Tibber
+Senec
+Ampere
+Next Kraftwerke | nextkraftwerke
+Northvolt
+Sunfire
+Enapter
+Hy2gen
+Sono Motors | sonomotors
+Flix | flix, flixbus
+FlixBus | flix
+GetYourGuide
+Omio
+Holidu
+Hometogo
+HomeToGo | hometogo
+Trivago
+Tourlane
+Zalando
+About You | aboutyou
+Mytheresa
+Otto
+Otto Group | ottogroup
+Delivery Hero | deliveryhero
+Foodpanda
+Hello Fresh | hellofresh
+HelloFresh | hellofresh
+Gorillas
+Flink
+Knuspr
+Picnic
+Choco
+Wolt
+Lieferando
+Rewe Digital | rewedigital
+Metro
+Auto1 | auto1
+Auto1 Group | auto1
+Wirkaufendeinauto
+Carwow
+Heycar
+Mobile.de | mobilede
+eBay Kleinanzeigen | kleinanzeigen
+Kleinanzeigen
+Immowelt
+ImmoScout24 | immoscout24, scout24
+Scout24
+Idealo
+Check24
+Verivox
+Smava
+Finanzcheck
+Kreditech
+Auxmoney
+Tier
+Tier Dott | tier
+Miles
+Share Now | sharenow
+Free Now | freenow
+Bolt
+Uber
+Wunder Mobility | wundermobility
+Moia
+Trufi
+Taxfix
+Sumup | sumup
+SumUp
+Smallpdf
+Babbel
+GoStudent
+Simpleclub
+Sofatutor
+Brainly
+Ada Health | ada
+Kaia Health | kaiahealth
+Doctolib
+Avi Medical | avimedical
+Kry
+Thryve
+Mika
+Caspar Health | caspar
+Clue
+Nia Health | nia
+Vara
+Merantix
+Konux
+Twaice
+Magazino
+Agile Robots | agilerobots
+Franka Emika | franka
+Neura Robotics | neurarobotics
+Wandelbots
+Sereact
+Nuro
+Navvis
+Arculus
+Instagrid
+Parloa
+Langfuse
+n8n
+Make
+Rasa
+Cognigy
+Pitch Software
+Productsup
+Commercetools
+Spryker
+Shopware
+Plentymarkets
+Billbee
+JTL Software | jtl
+Sevdesk
+Lexoffice
+Candis
+Agicap
+Pennylane
+Circula
+Factorial
+Workpath
+Leapsome
+Zavvy
+Kenjo
+Join | join
+Heyjobs
+HeyJobs | heyjobs
+Stepstone
+StepStone | stepstone
+Xing
+New Work | newwork
+Kununu
+Indeed
+Jobware
+Talentspace
+Cobrainer
+Hive
+Ninox
+Fieldcode
+Tradebyte
+Mediaire
+Parcel Lab | parcellab
+parcelLab | parcellab
+Sennder
+Forto
+Freighthub
+Cargo.one | cargoone
+Instafreight
+Zeitgold
+Westwing
+Home24
+Mister Spex | misterspex
+Frontline
+Jodel
+Freeletics
+Gymondo
+Urban Sports Club | urbansportsclub
+Egym
+EGYM | egym
+Runtastic
+Komoot
+Outfittery
+Lovoo
+Parship
+Elitepartner
+Wooga
+InnoGames
+Goodgame Studios | goodgamestudios
+Bigpoint
+Travian Games | travian
+Kolibri Games | kolibrigames
+Crytek
+Yager
+Blue Byte | bluebyte
+Ubisoft Blue Byte | ubisoft
+Mimimi
+Daedalic
+Deck13
+Klang Games | klang
+Fairplay
+Native Instruments | nativeinstruments
+Ableton
+Bitwig
+Steinberg
+Sennheiser
+Beyerdynamic
+Teufel
+Soundcloud | soundcloud
+SoundCloud
+Spotify Berlin
+Deezer
+Universal Music | universalmusic
+Sony Music
+Warner Music
+BMG
+Believe
+Splice
+LANDR
+Audiotonix
+Neumann
+Ebay
+Amazon Germany
+Google Germany
+Microsoft Germany
+Apple Germany
+Meta Germany
+IBM Germany
+SAP
+Siemens
+Siemens Energy | siemensenergy
+Siemens Healthineers | siemenshealthineers
+Bosch
+BSH
+Continental
+Schaeffler
+ZF
+Mahle
+Webasto
+Infineon
+Bosch Rexroth | boschrexroth
+Festo
+Trumpf
+Zeiss
+Carl Zeiss | zeiss
+Kuka
+Dürr
+Heidelberger Druckmaschinen | heidelberg
+Jenoptik
+Sartorius
+Merck
+Bayer
+BASF
+Covestro
+Evonik
+Henkel
+Beiersdorf
+Boehringer Ingelheim | boehringeringelheim
+Fresenius
+Fresenius Medical Care | freseniusmedicalcare
+B. Braun | bbraun
+Biontech | biontech
+BioNTech
+CureVac
+Evotec
+Qiagen
+MorphoSys
+Medigene
+Immunic
+Atai Life Sciences | atai
+Volkswagen
+Audi
+Porsche
+BMW
+Mercedes-Benz | mercedesbenz
+Daimler Truck | daimlertruck
+MAN
+Traton
+Cariad
+Elektrobit
+Vector
+Etas
+Hella
+Forvia
+Valeo
+Brose
+Airbus
+MTU Aero Engines | mtu
+OHB
+Hensoldt
+Rheinmetall
+Diehl
+Thales Germany
+Lufthansa
+Lufthansa Systems | lufthansasystems
+Lufthansa Technik | lufthansatechnik
+Condor
+Eurowings
+TUI
+DB | deutschebahn
+Deutsche Bahn | deutschebahn
+DB Systel | dbsystel
+Deutsche Post DHL | dhl
+DHL
+Hermes
+DPD
+Hapag-Lloyd | hapaglloyd
+Kühne+Nagel | kuehnenagel
+Schenker
+Deutsche Telekom | telekom
+T-Systems | tsystems
+Telefónica Germany | telefonica
+Vodafone Germany | vodafone
+1&1 | 1und1
+United Internet | unitedinternet
+Ionos
+IONOS | ionos
+Strato
+Hetzner
+Deutsche Bank | deutschebank
+Commerzbank
+DZ Bank | dzbank
+KfW
+ING Germany | ing
+Comdirect
+Consorsbank
+DKB
+Sparkasse
+Allianz
+Munich Re | munichre
+Hannover Re | hannoverre
+Talanx
+Ergo
+Generali Germany
+HUK-Coburg | huk
+Signal Iduna | signaliduna
+Debeka
+Deutsche Börse | deutscheboerse
+Union Investment | unioninvestment
+DWS
+Allianz Global Investors | allianzgi
+Rocket Internet | rocketinternet
+Project A | projecta
+Earlybird
+HV Capital | hvcapital
+Point Nine | pointnine
+Cherry Ventures | cherry
+Lakestar
+Axel Springer | axelspringer
+Bertelsmann
+RTL
+ProSiebenSat.1 | prosiebensat1
+Burda
+Hubert Burda Media | burda
+Spiegel
+Zeit Online | zeit
+Statista
+Springer Nature | springernature
+Dentsu Germany
+Scholz & Friends | scholzandfriends
+Jung von Matt | jungvonmatt
+Serviceplan
+Publicis Sapient | publicissapient
+Accenture Song | accenture
+Thoughtworks Germany | thoughtworks
+MaibornWolff
+Codecentric
+TNG Technology Consulting | tng
+Netlight
+Inovex
+Adesso
+Allgeier
+Bechtle
+Cancom
+Atos
+Capgemini Germany
+msg
+Sopra Steria Germany
+Exxeta
+Valantic
+Diconium
+Mhp | mhp
+Porsche Consulting | porscheconsulting
+Roland Berger
+Simon-Kucher | simonkucher
+Horváth | horvath
+Ebner Stolz | ebnerstolz
+Rödl | roedl
+McKinsey Germany
+Boston Consulting Group Germany
+Bain Germany
+Oliver Wyman Germany
+Kearney Germany
+Deloitte Germany
+PwC Germany
+KPMG Germany
+EY Germany
+Grant Thornton | grantthornton
+BDO
+Mazars
+Forvis Mazars | forvismazars
+Lidl
+Kaufland
+Schwarz Group | schwarz
+Schwarz IT | schwarzit
+Aldi
+Aldi Süd | aldisued
+Rewe
+Edeka
+dm
+Rossmann
+MediaMarkt
+Ceconomy
+Douglas
+Tchibo
+Adidas
+Puma
+Hugo Boss | hugoboss
+Birkenstock
+Vaude
+Jack Wolfskin | jackwolfskin
+Deuter
+Würth | wuerth
+Ottobock
+Miele
+Vorwerk
+Stihl
+Kärcher | kaercher
+Viessmann
+Vaillant
+Bosch Thermotechnik
+E.ON | eon
+RWE
+EnBW
+Uniper
+Vattenfall Germany
+50Hertz
+Amprion
+TenneT Germany
+Nordex
+Enercon
+Siemens Gamesa Germany
+Max Planck Society | maxplanck
+Fraunhofer
+Helmholtz
+DLR
+Charité
+TU Munich
+KIT
+Bundesagentur für Arbeit | arbeitsagentur

@@ -1,0 +1,33 @@
+# Boards rejetés à la main (homonymes : le board appartient à une autre entreprise du même nom).
+# Fusionnés avec la ligne du même nom des autres fichiers. Format : Nom | !ats:clé
+Bridge | !gem:bridge
+Change | !ashby:change
+Clark | !ashby:clark
+Condor | !gem:condor
+Focal | !ashby:focal
+Genesis | !ashby:genesis
+Gravity | !ashby:gravity
+Lightspeed | !ashby:lightspeed
+Netic | !ashby:netic
+Nuvo | !gem:nuvo
+Patch | !lever:patch
+Polar | !gem:polar
+Primer | !ashby:primer
+Reply | !lever:reply
+Span | !ashby:span
+Sparkle | !ashby:sparkle
+Sunrise | !ashby:sunrise
+Titan | !ashby:titan
+Vector | !ashby:vector
+Vinci | !ashby:vinci
+Diligent | !greenhouse:diligent
+Luminus | !greenhouse:luminus
+Gong | !smartrecruiters:gong
+# Déjà écartés lors des panels précédents (voir DECISIONS.md et companies.seed.yaml)
+Xiaomi | !smartrecruiters:xiaomi
+Splice | !smartrecruiters:splice
+Hootsuite | !smartrecruiters:hootsuite
+Metro | !greenhouse:metro
+EA | !bamboohr:ea
+KPMG | !pinpoint:kpmg
+Bell | !workable:bce

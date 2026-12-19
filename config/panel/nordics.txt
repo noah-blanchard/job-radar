@@ -1,0 +1,545 @@
+# Pays nordiques et baltes : Suède, Danemark, Norvège, Finlande, Islande, Estonie, Lettonie, Lituanie.
+# --- Suède ---
+Spotify
+Klarna
+Ericsson
+King
+Mojang
+Paradox Interactive | paradox, paradoxinteractive
+Embark Studios | embark
+Avalanche Studios | avalanchestudios
+Massive Entertainment | massive
+DICE
+Starbreeze
+Thunderful
+Embracer
+Hazelight
+Machine Games | machinegames
+Sharkmob
+Fatshark
+Tarsier
+Arrowhead Game Studios | arrowhead
+Coffee Stain | coffeestain
+Toca Boca | tocaboca
+Remedy
+Northvolt
+H2 Green Steel | h2greensteel
+Stegra
+Einride
+Polestar
+Volvo Cars | volvocars
+Volvo Group | volvogroup
+Scania
+Zenseact
+Veoneer
+Magna Electronics
+Autoliv
+Epiroc
+Atlas Copco | atlascopco
+Sandvik
+SKF
+Alfa Laval | alfalaval
+ABB Sweden
+Saab
+Hexagon
+Husqvarna
+Electrolux
+IKEA
+Ingka Group | ingka
+H&M | hm
+Lindex
+Kappahl
+Arket
+Cos
+Nudie Jeans | nudiejeans
+Acne Studios | acnestudios
+Daniel Wellington | danielwellington
+Oatly
+Truecaller
+Tink
+Trustly
+Zettle
+iZettle | izettle
+Sinch
+Kry
+Livi
+Voi
+Bolt
+Epidemic Sound | epidemicsound
+Soundtrap
+Teenage Engineering | teenageengineering
+Elektron
+Mentimeter
+Storytel
+Bokio
+Fortnox
+Visma
+Hemnet
+Booli
+Qasa
+Anyfin
+Lunar
+Juni
+Northmill
+Lendo
+Lysa
+Avanza
+Nordnet
+Swedbank
+SEB
+Handelsbanken
+Nordea
+Folksam
+Länsförsäkringar | lansforsakringar
+If Insurance | if
+Hedvig
+Instabox
+Budbee
+Airmee
+Mathem
+Matsmart
+Karma
+Tibber
+Greenely
+Normative
+Doconomy
+Planetly
+Legora
+Sana Labs | sanalabs
+Lovable
+Depict
+Neko Health | nekohealth
+Peltarion
+Modulai
+Silo AI | siloai
+Detectify
+Castellum.AI | castellumai
+Fingerprint Cards | fingerprints
+Axis Communications | axis
+Sony Mobile
+Tobii
+Mycronic
+Sectra
+Elekta
+Getinge
+Mölnlycke | molnlycke
+Astrazeneca
+AstraZeneca
+Sobi
+BioArctic
+Camurus
+Vitrolife
+Cellink
+Bico
+Truecaller AB | truecaller
+Tradera
+Blocket
+Schibsted Sweden
+Bonnier
+Telia
+Tele2
+Telenor
+Tre
+Vattenfall
+Fortum
+Ellevio
+Sweco
+WSP
+Afry
+Skanska
+NCC
+Peab
+Wallenius Wilhelmsen | walleniuswilhelmsen
+Stena
+SJ
+SL
+Postnord
+Scandinavian Airlines | sas
+SAS
+Accenture Sweden
+Capgemini Sweden
+Netlight
+Knowit
+Tietoevry
+Cybercom
+HiQ
+Sigma
+Afconsult
+Combitech
+Bontouch
+Valtech
+Columbus
+Mynewsdesk
+Meltwater
+Planday
+Teamtailor
+Tengbom
+White Arkitekter | white
+# --- Danemark ---
+Novo Nordisk | novonordisk
+Novozymes
+Novonesis
+Lundbeck
+Leo Pharma | leopharma
+Genmab
+Coloplast
+Ambu
+GN Store Nord | gn
+GN Audio | jabra
+Jabra
+Demant
+Oticon
+WS Audiology | wsaudiology
+Bang & Olufsen | bangolufsen
+Lego
+LEGO
+Carlsberg
+Arla
+Danish Crown | danishcrown
+Pandora
+Maersk
+A.P. Moller - Maersk | maersk
+DSV
+DFDS
+Ørsted | orsted
+Vestas
+Siemens Gamesa Denmark
+Danfoss
+Grundfos
+Rockwool
+Velux
+Ecco
+Bestseller
+Normal
+Matas
+Salling Group | salling
+Coop Denmark
+Danske Bank | danskebank
+Nykredit
+Jyske Bank | jyskebank
+Saxo Bank | saxobank
+Nordea Denmark
+Tryg
+Topdanmark
+Alm. Brand | almbrand
+Lunar Bank | lunar
+Pleo
+Trustpilot
+Zendesk
+Unity
+Unity Technologies | unity
+Too Good To Go | toogoodtogo
+Vivino
+Templafy
+Planday
+Dixa
+Peakon
+Issuu
+Tradeshift
+Corti
+Pleo Technologies | pleo
+Penneo
+Factbird
+Hempel
+Universal Robots | universalrobots
+Mobile Industrial Robots | mir
+Blue Ocean Robotics | blueoceanrobotics
+Netcompany
+Systematic
+KMD
+Netic
+Twoday
+Trifork
+Visma Denmark
+IO Interactive | ioi, iointeractive
+Playdead
+Hello Monday | hellomonday
+Unity Copenhagen
+Sybo
+SYBO | sybo
+Tactile Games | tactilegames
+Ørsted Wind | orsted
+Copenhagen Infrastructure Partners | cip
+European Energy | europeanenergy
+Better Energy | betterenergy
+Nuuday
+TDC
+Telia Denmark
+3 Denmark
+Falck
+ISS
+Bavarian Nordic | bavariannordic
+Zealand Pharma | zealandpharma
+Ascendis Pharma | ascendis
+Chr. Hansen | chrhansen
+Fertin Pharma | fertin
+Radiometer
+FLSmidth
+NKT
+Terma
+Weibel
+LEGO Group | lego
+# --- Norvège ---
+Kahoot
+Vipps
+Vipps MobilePay | vipps
+Schibsted
+Finn.no | finn
+Adevinta
+Opera
+Cognite
+Aker BP | akerbp
+Aker Solutions | akersolutions
+Aker Horizons | akerhorizons
+Equinor
+Statkraft
+Hydro
+Norsk Hydro | hydro
+Yara
+Orkla
+Telenor
+Telia Norway
+Ice
+DNB
+SpareBank 1 | sparebank1
+Storebrand
+Gjensidige
+Kongsberg
+Kongsberg Digital | kongsbergdigital
+Nordic Semiconductor | nordicsemi
+Autostore
+AutoStore
+Tomra
+Elkem
+REC Silicon | recsilicon
+Scatec
+Hexagon Purus | hexagonpurus
+Nel Hydrogen | nel
+Freyr
+Morrow Batteries | morrow
+Oda
+Tibber Norway
+Unacast
+Huddly
+Remarkable | remarkable
+reMarkable
+Airthings
+Xeneta
+Sanity
+Confirmit
+Visma Norway
+Bekk
+Knowit Norway
+Sopra Steria Norway
+Capra
+Iterate
+Kodeworks
+Variant
+Netlife
+Funcom
+Snowcastle Games | snowcastle
+Rock Pocket Games | rockpocket
+DNV
+Veidekke
+Norwegian
+Widerøe | wideroe
+Vy
+NRK
+Amedia
+Strawberry
+Nordic Choice Hotels | strawberry
+Norsk Tipping | norsktipping
+# --- Finlande ---
+Supercell
+Rovio
+Remedy Entertainment | remedy
+Housemarque
+Small Giant Games | smallgiant
+Metacore
+Next Games | nextgames
+Seriously
+Frogmind
+Unity Finland
+Wolt
+Oura
+Relex | relex
+RELEX Solutions | relex
+Smartly | smartly
+Smartly.io | smartly
+Aiven
+Supermetrics
+Vincit
+Futurice
+Reaktor
+Nitor
+Gofore
+Solita
+Siili
+Tietoevry Finland
+Vaadin
+Swappie
+Varjo
+IQM
+IQM Quantum Computers | iqm
+Iceye
+ICEYE | iceye
+Kempower
+Wärtsilä | wartsila
+Kone
+Konecranes
+Valmet
+Metso
+Outokumpu
+Stora Enso | storaenso
+UPM
+Neste
+Fortum Finland
+Nokia
+Elisa
+Telia Finland
+DNA
+Nordea Finland
+OP Financial Group | op
+Aktia
+S-Bank | sbank
+Holvi
+Enfuce
+Zervant
+Paytrail
+Klarna Finland
+Fennia
+Sampo
+Mandatum
+Kesko
+S Group | sgroup
+Marimekko
+Fiskars
+Iittala
+Polar
+Suunto
+Amer Sports | amersports
+Finnair
+VR Group | vr
+Posti
+Yle
+Sanoma
+Alma Media | almamedia
+Unity Helsinki
+Silo AI
+Kaiko
+Doctrin
+Mehiläinen | mehilainen
+Terveystalo
+Orion
+Bayer Finland
+# --- Islande ---
+CCP Games | ccpgames, ccp
+Marel
+Össur | ossur
+Controlant
+Sidekick Health | sidekickhealth
+Meniga
+Kerecis
+Alvotech
+Icelandair
+Landsbankinn
+Arion Banki | arionbanki
+Íslandsbanki | islandsbanki
+# --- Estonie ---
+Bolt
+Wise
+Skype
+Pipedrive
+Veriff
+Starship
+Starship Technologies | starship
+Glia
+Monese
+Lightyear Estonia | lightyear
+Ready Player Me | readyplayerme
+Wolf3D | wolf3d
+Testlio
+Katana MRP | katana
+Fortumo
+Zego
+Inbank
+LHV
+Swedbank Estonia
+Twilio Estonia
+Skeleton Technologies | skeletontech
+Cleveron
+Milrem Robotics | milrem
+Elcogen
+Salv
+Sixfold
+Cleveron AS
+Mooncascade
+Nortal
+Helmes
+Fujitsu Estonia
+Telia Estonia
+Elisa Estonia
+Zone Media
+Cybernetica
+Guardtime
+Planet42
+Montonio
+Modash
+Toggl
+Outfunnel
+Scoro
+Pactum
+Tuum
+Productory
+Clanbeat
+Brainrocket
+Paxful
+Coinmetro
+Change
+Xolo
+Lift99
+# --- Lettonie et Lituanie ---
+Printful
+Lokalise
+Sonarworks
+Mintos
+Twino
+4Finance
+Airbaltic
+airBaltic | airbaltic
+Accenture Latvia
+Tet
+LMT
+Bite
+Vinted
+Nord Security | nordsecurity
+NordVPN | nordsecurity
+Surfshark
+Oxylabs
+Revolut Lithuania
+Paysera
+Kevin | kevin
+TransferGo | transfergo
+Paysend
+Tesonet
+Baltic Amadeus | balticamadeus
+Telesoftas
+Devbridge
+Hostinger
+Omnisend
+Pipedrive Lithuania
+Wix Lithuania
+Adform
+Cast AI | castai
+CAST AI | castai
+Turing College | turingcollege
+Eneba
+Kilo Health | kilohealth
+Trafi
+Interlux
+Visma Lithuania
+Danske Bank Lithuania
+SEB Lithuania
+Swedbank Lithuania
+Luminor
+Siauliu Bankas | sb

@@ -1,0 +1,364 @@
+# Espagne : tech, startups, scale-ups, conseil, banque, industrie, énergie, médias.
+# Format : un nom par ligne, ou « Nom | slug1, slug2 ». Sondé par le job panel (PANEL_CRON).
+Glovo | glovo, glovoapp
+Cabify
+Wallapop
+Typeform
+TravelPerk | travelperk
+Factorial | factorial, factorialhr
+Jobandtalent
+Idealista
+Fever | fever, feverup
+Seedtag
+Clarity AI | clarityai
+Red Points | redpoints
+Holded
+Paack
+Lodgify
+Ironhack
+Codere
+Letgo
+Badi
+Devo
+Kantox
+Freepik
+Social Point | socialpoint
+King
+Ulabox
+Housfy
+Capchase
+Payflow
+Bnext
+Wefox
+Revolut
+Tiendanimal
+Trucksters
+Bipi
+Zeleros
+Jeff
+Spotahome
+Uniplaces
+Homeit
+Mirai
+Signaturit
+Docline
+Mediktor
+Doctoralia
+Aplazame
+Fintonic
+Kiwoko
+Barkibu
+Mosaic Factor
+Sngular
+Ackstorm
+Stratio
+Gigas
+Flywire
+Endava
+Glamping Hub
+Exoticca
+Civitatis
+Destinia
+Atrápalo | atrapalo
+eDreams ODIGEO | edreams, edreamsodigeo
+Logitravel
+Amadeus
+Hotelbeds
+Iberia
+Vueling
+Air Europa
+Renfe
+Telefónica | telefonica
+Telefónica Tech | telefonicatech
+MásMóvil | masmovil
+Orange Spain
+Vodafone Spain
+Indra
+Minsait
+Everis
+NTT DATA Europe & Latam | nttdata
+Sopra Steria
+GFT
+Inetum
+Ayesa
+Viewnext
+Seidor
+Altia
+Plain Concepts | plainconcepts
+Paradigma Digital | paradigmadigital
+Kairós DS | kairosds
+Mercadona
+Inditex
+Mango
+Desigual
+Tendam
+El Corte Inglés
+Carrefour
+DIA
+Lidl
+Decathlon
+Zalando
+BBVA
+Santander
+CaixaBank
+Banco Sabadell | sabadell
+Bankinter
+Openbank
+ING
+Mapfre
+Mutua Madrileña
+Repsol
+Iberdrola
+Naturgy
+Endesa
+Acciona
+Ferrovial
+Siemens Gamesa
+Holaluz
+Factor Energia
+Solarpack
+Grifols
+Almirall
+Esteve
+Ferrer
+Rovi
+Puig
+Chupa Chups
+Mahou San Miguel | mahou
+Damm
+Nestlé
+Prisa
+Atresmedia
+Mediaset España
+Globant
+Accenture
+Deloitte
+PwC
+EY
+KPMG
+Capgemini
+Ernst & Young
+Boston Consulting Group
+McKinsey
+Bain
+Kearney
+Hiberus
+NTT Data
+Talentia
+Cornerstone
+Packlink
+Sendcloud
+Ontruck
+Stuart
+Deliveroo
+Just Eat
+Uber
+Bolt
+Freenow
+Lime
+Acciona Mobility
+Seat
+Cupra
+Ficosa
+Gestamp
+CAF
+Talgo
+Airbus
+GMV
+Hisdesat
+PLD Space
+Satlantis
+Open Cosmos
+Sateliot
+Alén Space
+Multiverse Computing | multiversecomputing
+Qilimanjaro
+Ziur
+Barcelona Supercomputing Center
+Eurecat
+Tecnalia
+Ikerlan
+Basque Culinary Center
+Mondragon
+Fagor
+Orona
+Irizar
+CIE Automotive
+Lantania
+Ebury
+Lingokids
+Odilo
+Smowltech
+Genially
+Voicemod
+Kenmei
+Belvo
+Bitpanda
+Bit2Me
+Criptan
+Lemon Cash
+Qonto
+Pleo
+Spendesk
+Payhawk
+Sesame HR | sesamehr
+Personio
+Bizneo
+Cobee
+Pluxee
+Alan
+Heura
+Mimo
+Ametller Origen
+Cuideo
+Quipu
+Billin
+Declarando
+TaxDown | taxdown
+Coverfy
+Getsafe
+Wakalua
+Bdeo
+Asisa
+Sanitas
+Quirónsalud | quironsalud
+HM Hospitales
+Top Doctors | topdoctors
+Psious
+Oviva
+Tucuvi
+Idoven
+Methinks
+Quibim
+Mitiga
+Anaconda
+Datadog
+Workday
+Salesforce
+HubSpot
+Adevinta
+Schibsted
+Ocado
+Nuvemshop
+Mercado Libre
+Skyscanner
+Booking.com | bookingcom
+Expedia
+Trip.com
+Tripadvisor
+Lastminute.com | lastminute
+Ryanair
+Wizz Air
+Clarivate
+Elsevier
+Thoughtworks
+New Relic
+Dynatrace
+Celonis
+Zurich
+Allianz
+AXA
+Generali
+Swiss Re
+Munich Re
+Avature
+Cornerstone OnDemand
+Talkdesk
+Feedzai
+Outsystems
+Unbabel
+Sword Health | swordhealth
+Kymeta
+Applus+ | applus
+Bureau Veritas
+SGS
+Tecnicas Reunidas
+Sener
+Idom
+Typsa
+Ineco
+Aena
+Abertis
+Prosegur
+Securitas Direct | securitasdirect
+Verisure
+Ilunion
+Adecco
+Randstad
+Hays
+Michael Page
+Page Group | pagegroup
+Manpower
+Glovo Tech
+Nalanda
+Sherpa.ai | sherpaai
+Lleida.net | lleidanet
+Ilusiona
+Mobile World Capital | mobileworldcapital
+Ticketea
+Eventbrite
+Fintech Barcelona
+Ulpik
+Bound4blue
+Wallbox
+Silence
+Cooltra
+Acciona Energía | accionaenergia
+Gnera
+Clevergy
+Bia Energy | biaenergy
+Plenitude
+Ecoalf
+Hawkers
+Pompeii
+Scalpers
+Bimba y Lola | bimbaylola
+Camper
+Pikolinos
+Tous
+Pronovias
+Isdin
+Natura Bissé | naturabisse
+Uriach
+Laboratorios Cinfa | cinfa
+Reig Jofre | reigjofre
+PharmaMar
+Oryzon
+Minoryx
+Ona Therapeutics
+SpliceBio
+Nuage Therapeutics
+Gate2Brain
+Peptomyc
+Inbrain Neuroelectronics | inbrain
+Bioarray
+Biocat
+Moove-it
+Koa Health | koahealth
+Dribia
+Eigen
+Bitrock
+Zinkee
+Scytl
+Tiko
+Uvinum
+Delivery Hero
+Getir
+Gorillas
+Too Good To Go | toogoodtogo
+Vinted
+Miravia
+Shein
+Temu
+Alibaba
+Huawei
+Xiaomi
+Samsung
+Oracle
+SAP
+IBM
+Microsoft
+Google
+Amazon
+Meta
+Apple

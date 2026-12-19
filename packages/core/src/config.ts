@@ -1,6 +1,6 @@
 import { existsSync, readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
-import { and, asc, companies, eq, or, sql, type AnyDb } from "@jobradar/db";
+import { and, asc, companies, eq, isNull, or, sql, type AnyDb } from "@jobradar/db";
 import { parse } from "yaml";
 import { z } from "zod";
 import { companyKey } from "./normalize/text";
@@ -64,19 +64,21 @@ export async function syncCompanySeed(db: AnyDb, seed: SeedCompany[]) {
   let updated = 0;
   for (const s of seed) {
     const nameKey = companyKey(s.name);
-    // The seed's own board first, then a seed row of the same name: a discovered company with the
-    // same name (another board of the same employer) must never be given this board, which would
-    // break the (ats, ats_key) unique index.
+    // The seed's own board first, then a seed row of the same name, then a same-name company
+    // without ATS. A discovered company with the same name and a board of its own (another board
+    // of the same employer) is never given this board: it would lose the board it was found with
+    // (and could break the (ats, ats_key) unique index). The seed board gets its own row.
     const sameBoard =
       s.ats && s.ats_key
         ? and(eq(companies.ats, s.ats), eq(companies.atsKey, s.ats_key))
         : undefined;
+    const sameName = sameBoard
+      ? and(eq(companies.nameKey, nameKey), or(eq(companies.origin, "seed"), isNull(companies.ats)))
+      : eq(companies.nameKey, nameKey);
     const [existing] = await db
       .select()
       .from(companies)
-      .where(
-        sameBoard ? or(sameBoard, eq(companies.nameKey, nameKey)) : eq(companies.nameKey, nameKey),
-      )
+      .where(sameBoard ? or(sameBoard, sameName) : sameName)
       .orderBy(
         sql`case when ${sameBoard ?? sql`false`} then 0 when ${companies.origin} = 'seed' then 1 else 2 end`,
         asc(companies.id),

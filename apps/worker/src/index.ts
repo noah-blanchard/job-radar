@@ -5,6 +5,7 @@ import { Cron } from "croner";
 
 import { createAlerts } from "./alerts";
 import { createHealthHandler } from "./health";
+import { runPanel } from "./panel";
 import { processRequests } from "./requests";
 import { ensureProfileScores, refreshExpiredFreshness } from "./scoring";
 import { createRuntime } from "./runtime";
@@ -103,6 +104,15 @@ const jobs: Cron[] = [
     env.FEEDS_CRON,
     { name: "feeds", timezone: TZ, protect: true },
     guard("feeds", sweep("feeds")),
+  ),
+  // Employer panel: a batch of candidate names probed on every ATS, verified boards added.
+  new Cron(
+    env.PANEL_CRON,
+    { name: "panel", timezone: TZ, protect: true },
+    guard("panel", async () => {
+      if (env.PANEL_BATCH <= 0) return;
+      log.info(await runPanel(rt), "panel done");
+    }),
   ),
 ];
 

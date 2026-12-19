@@ -105,3 +105,9 @@ Méthode M1 : appels directs aux API publiques sur des variantes de slug, puis v
 ## Panel élargi (2026-12-05)
 
 659 boards ajoutés à `config/companies.seed.yaml` après sondage des API publiques (Greenhouse 328, Ashby 202, Lever 70, SmartRecruiters 49, Gem 7, Workable 2) sur ~2 400 noms candidats tech, marketing, data, BI et conseil. Critères : board avec offres, nom vérifié (nom de l'API, ou nom exact au moins deux fois dans les descriptions pour Lever/Ashby/Gem), revue manuelle des noms génériques. 249 boards ont des postes au Canada au moment du sondage (`priority: high`). Détail de la méthode dans `DECISIONS.md`.
+
+## Panel Europe (2026-12-19)
+
+307 boards ajoutés à `config/companies.seed.yaml` (Ashby 95, SmartRecruiters 94, Greenhouse 83, Lever 35 dont EU) après sondage de ~4 000 noms d'employeurs européens et internationaux (`config/panel/*.txt`). Les ATS à sous-domaine (Personio, Recruitee, Teamtailor, Breezy, Pinpoint) sont sondés chaque nuit par le worker (`PANEL_CRON`, lots de `PANEL_BATCH`), avec la même vérification des noms. Méthode et chiffres dans `DECISIONS.md`.
+
+Adzuna interroge aussi les pays européens des profils qu'il couvre (Allemagne, Pays-Bas, Belgique, Espagne, Suisse, Italie, Autriche, Pologne), quota partagé par rotation quotidienne.

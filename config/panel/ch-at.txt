@@ -1,0 +1,398 @@
+# Suisse et Autriche.
+# --- Suisse : tech, fintech, crypto, deeptech ---
+Proton
+Scandit
+Nexthink
+Climeworks
+Wingtra
+ANYbotics
+Sensirion
+u-blox | ublox
+Logitech
+Kudelski
+Swissquote
+PostFinance
+Neon
+Yapeal
+Yokoy
+Beekeeper
+Frontify
+GetYourGuide
+Smallpdf
+Doodle
+Ricardo
+Tutti
+Homegate
+SMG Swiss Marketplace Group | smg
+Galaxus
+Digitec Galaxus | digitecgalaxus
+Zühlke | zuehlke
+Ergon
+Adnovum
+Elca
+Netcetera
+Ti&m | tim
+Avaloq
+Temenos
+Finnova
+Crealogix
+SIX Group | six
+Leonteq
+Taurus
+Sygnum
+SEBA Bank | seba
+Bitcoin Suisse | bitcoinsuisse
+Ledger
+Ethereum Foundation | ethereumfoundation
+Web3 Foundation | web3foundation
+Dfinity
+Tezos
+Cardano
+Aave
+Chainlink Labs | chainlinklabs
+Polkadot
+Parity
+Near Foundation
+Solana
+Cosmos
+Lightcurve
+Nym
+Oasis Labs
+Starkware
+Animoca
+Archax
+Unit 8 | unit8
+Visium
+Lakera
+Mila AI
+Decentriq
+Nanoflex Robotics | nanoflex
+Verity
+Dufour Aerospace | dufour
+Daedalean
+Astrocast
+ClearSpace
+Swissto12
+Arenaria
+Distalmotion
+Ava Women | ava
+Sophia Genetics | sophiagenetics
+Biognosys
+Molecular Partners | molecularpartners
+AC Immune | acimmune
+Idorsia
+Basilea
+Lonza
+Roche
+Novartis
+Sandoz
+Galderma
+Straumann
+Sonova
+Ypsomed
+Tecan
+Hamilton
+Bachem
+Siegfried
+Givaudan
+Firmenich
+Nestlé
+Lindt
+Emmi
+Barry Callebaut
+Migros
+Coop
+Manor
+On | on, onrunning
+Victorinox
+Swatch Group | swatch
+Richemont
+Rolex
+Omega
+Patek Philippe | patekphilippe
+TAG Heuer | tagheuer
+Breitling
+Audemars Piguet | audemarspiguet
+Hublot
+ABB
+Schindler
+Sika
+Holcim
+Geberit
+Bühler | buhler
+Georg Fischer | georgfischer
+Stadler
+SBB
+Swiss
+Swissport
+Kuehne+Nagel | kuehnenagel
+Panalpina
+MSC
+Glencore
+Trafigura
+Vitol
+Gunvor
+Mercuria
+Cargill
+Louis Dreyfus Company | ldc
+UBS
+Credit Suisse
+Julius Baer | juliusbaer
+Pictet
+Lombard Odier | lombardodier
+Vontobel
+EFG International | efg
+Union Bancaire Privée | ubp
+Zürcher Kantonalbank | zkb
+Raiffeisen
+Banque Cantonale Vaudoise | bcv
+Swiss Re
+Zurich Insurance | zurich
+Swiss Life | swisslife
+Helvetia
+Baloise
+Mobiliar
+Generali Switzerland
+AXA Switzerland
+Allianz Suisse
+CSS
+Helsana
+Sanitas Switzerland
+Visana
+Partners Group
+LGT
+GAM
+Pictet Asset Management
+Swisscom
+Sunrise
+Salt
+Swiss Post | post
+Ringier
+Tamedia
+TX Group | txgroup
+NZZ
+SRG SSR | srgssr
+Google Zurich
+Microsoft Switzerland
+IBM Research Zurich
+Disney Research
+Meta Zurich
+Apple Zurich
+Huawei Zurich
+Oracle Labs
+Magic Leap
+Sony
+Siemens Smart Infrastructure
+Hilti
+Bobst
+Mettler-Toledo | mettlertoledo
+Endress+Hauser | endresshauser
+Landis+Gyr | landisgyr
+Huber+Suhner | hubersuhner
+Comet
+VAT Group | vat
+Inficon
+Belimo
+Dormakaba
+Kistler
+Maxon
+Bystronic
+Rieter
+Oerlikon
+Ammann
+Liebherr
+Pilatus
+RUAG
+Beyond Gravity | beyondgravity
+Thales Alenia Space
+CERN
+EPFL
+ETH Zurich
+Paul Scherrer Institut | psi
+Empa
+CSEM
+Idiap
+SwissBorg
+Relai
+Pocket Bitcoin | pocket
+Bity
+21Shares
+Crypto Finance | cryptofinance
+Inacta
+Lykke
+Wecan
+Tradeplus24
+Loanboox
+Advanon
+Selma Finance | selma
+True Wealth | truewealth
+Viac
+Yova
+Descartes Finance | descartes
+Alpian
+Radicant
+Wealth Arc | wealtharc
+Kaspar&
+Simpego
+Wefox
+Smile
+Lemonade
+Teralytics
+Sherpany
+Abacus
+Bexio
+Klara
+Localsearch
+Comparis
+Moneyland
+Gaudenz
+Caterpillar
+Philip Morris International | pmi
+Japan Tobacco International | jti
+British American Tobacco | bat
+Procter & Gamble | pg
+Johnson & Johnson
+Medtronic
+Abbott
+Takeda
+Biogen
+Amgen
+Gilead
+BMS
+Incyte
+Vertex
+Celgene
+Alcon
+Coca-Cola HBC | cocacolahbc
+Mondelez
+Dow
+Syngenta
+Clariant
+DSM
+Bunge
+ADM
+PepsiCo
+Kraft Heinz | kraftheinz
+Unilever
+Accenture Switzerland
+Deloitte Switzerland
+PwC Switzerland
+KPMG Switzerland
+EY Switzerland
+McKinsey Zurich
+Boston Consulting Group Zurich
+Bain Zurich
+Roland Berger Zurich
+Kearney Zurich
+Oliver Wyman Zurich
+Capgemini Switzerland
+Elca Informatique
+Swiss TPH
+WHO
+UNHCR
+UNICEF
+ICRC
+World Economic Forum | weforum
+IOC
+UEFA
+FIFA
+# --- Autriche ---
+Bitpanda
+GoStudent
+Tractive
+Runtastic
+Adverity
+Storyblok
+Dynatrace
+Celonis
+Kaleido
+Refurbed
+Bergfürst
+N26 Vienna
+Anyline
+Frequentis
+Kapsch
+Tributech
+Fronius
+AVL
+Infineon
+AMS Osram | amsosram
+TTTech
+Plasser & Theurer | plassertheurer
+Rosenbauer
+KTM
+Pierer Mobility | pierer
+Magna
+Andritz
+Voestalpine
+Borealis
+OMV
+Verbund
+Wien Energie
+Erste Group | erste
+Raiffeisen Bank International | rbinternational
+Bank Austria
+BAWAG
+Uniqa
+Vienna Insurance Group | vig
+A1 Telekom | a1
+Magenta Telekom | magenta
+Drei
+Red Bull | redbull
+Swarovski
+Riedel
+Julius Meinl | juliusmeinl
+Manner
+Spar
+REWE International | rewe
+Billa
+Hofer
+dm
+Österreichische Post | post
+ÖBB | oebb
+Austrian Airlines | austrian
+Wiener Linien | wienerlinien
+Porr
+Strabag
+Wienerberger
+Doka
+Liebherr Austria
+Palfinger
+Engel
+Wacker Neuson | wackerneuson
+Lenzing
+Agrana
+Novomatic
+Greentube
+Bwin
+Entain
+Mobile Pioneers | mobilepioneers
+Shpock
+Willhaben
+Durchblicker
+Hokify
+Mostlyai | mostlyai
+MOSTLY AI | mostlyai
+Prewave
+Planradar
+PlanRadar | planradar
+Nuki
+Byrd
+Blockpit
+Hello Again | helloagain
+Wikifolio
+Robo Wunderkind | robowunderkind
+Iris
+Neuraforge
+Craftworks
+Symflower
+Usersnap
+Rapidmail
+Emarsys
+Up to Eleven | uptoeleven
+Fiverr
+Instahelp
+Kiweno
+Nuvo
+Mymuesli
+Kinderkiste

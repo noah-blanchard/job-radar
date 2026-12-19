@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { parseItems } from "./parse";
-import { domainTerms, SENIORITY_TERMS } from "./queries";
+import { domainTerms, profileCountries, SENIORITY_TERMS } from "./queries";
 import { ConnectorError, requireKeys, takeQuota, type Connector, type FetchCtx } from "./types";
 
 // Verified 2026-11-13: GET api.adzuna.com/v1/api/jobs/{cc}/search/{page}?app_id&app_key
@@ -28,7 +28,23 @@ const Job = z.object({
 });
 const Response = z.object({ count: z.number(), results: z.array(z.unknown()) });
 
-const CURRENCY: Record<string, string> = { ca: "CAD", us: "USD", gb: "GBP", fr: "EUR", de: "EUR" };
+const CURRENCY: Record<string, string> = {
+  ca: "CAD",
+  us: "USD",
+  gb: "GBP",
+  ch: "CHF",
+  pl: "PLN",
+  fr: "EUR",
+  de: "EUR",
+  nl: "EUR",
+  be: "EUR",
+  es: "EUR",
+  it: "EUR",
+  at: "EUR",
+};
+
+/** Adzuna country endpoints in Europe and North America (api.adzuna.com/v1/api/jobs/{cc}). */
+export const ADZUNA_SUPPORTED = new Set(Object.keys(CURRENCY));
 
 export interface AdzunaQuery {
   country: string;
@@ -36,16 +52,46 @@ export interface AdzunaQuery {
   whatOr: string;
 }
 
-/** Countries (ADZUNA_COUNTRIES) x seniority words x profile domains. */
+/** ADZUNA_COUNTRIES, then the profile countries Adzuna covers (Europe: de, nl, be, es, ch...). */
+export function adzunaCountries(ctx: Pick<FetchCtx, "env" | "profile">): string[] {
+  const out = ctx.env.ADZUNA_COUNTRIES.map((c) => c.toLowerCase());
+  for (const cc of profileCountries(ctx.profile).map((c) => c.toLowerCase()))
+    if (ADZUNA_SUPPORTED.has(cc) && !out.includes(cc)) out.push(cc);
+  return out;
+}
+
+/** Countries x seniority words x profile domains. */
 export function adzunaQueries(ctx: Pick<FetchCtx, "env" | "profile">): AdzunaQuery[] {
   const domains = domainTerms(ctx.profile).filter((d) => d.words.length > 0);
   const out: AdzunaQuery[] = [];
-  for (const country of ctx.env.ADZUNA_COUNTRIES.map((c) => c.toLowerCase())) {
+  for (const country of adzunaCountries(ctx)) {
     const terms = country === "fr" ? SENIORITY_TERMS.fr : SENIORITY_TERMS.en;
     for (const titleOnly of terms)
       for (const d of domains) out.push({ country, titleOnly, whatOr: d.words.join(" ") });
   }
   return out;
+}
+
+/**
+ * Order of the day: countries interleaved (one query per country in turn), starting at a point
+ * that moves every day by the daily quota. With more queries than the quota allows, every
+ * country gets calls each day and every query runs within a few days.
+ */
+export function adzunaPlan(
+  queries: AdzunaQuery[],
+  dailyCalls: number,
+  now = new Date(),
+): AdzunaQuery[] {
+  const byCountry = new Map<string, AdzunaQuery[]>();
+  for (const q of queries) byCountry.set(q.country, [...(byCountry.get(q.country) ?? []), q]);
+  const lists = [...byCountry.values()];
+  const mixed: AdzunaQuery[] = [];
+  for (let i = 0; mixed.length < queries.length; i++)
+    for (const l of lists) if (l[i]) mixed.push(l[i]!);
+  if (mixed.length <= dailyCalls || mixed.length === 0) return mixed;
+  const day = Math.floor(now.getTime() / 86_400_000);
+  const start = (day * dailyCalls) % mixed.length;
+  return [...mixed.slice(start), ...mixed.slice(0, start)];
 }
 
 /** max_days_old: days since the last successful run (+1), between 1 and 7; 2 on first run. */
@@ -66,7 +112,7 @@ export const adzuna: Connector = {
     const seen = new Set<string>();
     const days = maxDaysOld(ctx.since);
 
-    for (const q of adzunaQueries(ctx)) {
+    for (const q of adzunaPlan(adzunaQueries(ctx), ctx.env.ADZUNA_DAILY_MAX_CALLS)) {
       for (let page = 1; page <= MAX_PAGES; page++) {
         if (!(await takeQuota(ctx, "adzuna"))) return;
         const params = new URLSearchParams({

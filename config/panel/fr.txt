@@ -1,0 +1,406 @@
+# France : startups (French Tech 120 / Next40), scale-ups, ESN, conseil, grands groupes, jeu vidéo, audio.
+Doctolib
+Back Market | backmarket
+Alan
+Qonto
+Lydia
+Sumeria
+Swile
+Payfit
+PayFit | payfit
+Contentsquare
+Mirakl
+ManoMano
+Vestiaire Collective | vestiairecollective
+BlaBlaCar
+Deezer
+Dataiku
+Algolia
+Mistral AI | mistral, mistralai
+Hugging Face | huggingface
+Photoroom
+H Company | hcompany
+Poolside
+Dust
+Nabla
+Owkin
+Shift Technology | shifttechnology
+Ledger
+Sorare
+Spendesk
+Pennylane
+Agicap
+Libeo
+Malt
+Ornikar
+Lucca
+Zenchef
+Sunday
+Luko
+Leocare
+Wakam
+Seyna
+Shine
+Ankorstore
+Vinted France | vinted
+Leboncoin
+Adevinta France | adevinta
+Meero
+Frichti
+Cajoo
+Getaround
+Heetch
+Marcel
+Zity
+Cityscoot
+Ector
+Padam
+Hiflow
+Pop Valet | popvalet
+Ynsect
+Innovafeed
+Agriodor
+Verkor
+Hydrogène de France | hdf
+Lhyfe
+McPhy
+Genvia
+Sunfire France
+Exotec
+Balyo
+Wandercraft
+Pollen Robotics | pollen
+Aldebaran
+Shark Robotics | sharkrobotics
+Preligens
+Exail
+Eutelsat
+Unseenlabs
+Loft Orbital | loftorbital
+Kinéis | kineis
+Exotrail
+Aerospacelab
+Pasqal
+Alice & Bob | aliceandbob
+Quandela
+C12 Quantum
+Weezevent
+Shotgun
+Ticketac
+Yousign
+Docusign France
+Akeneo
+Sendinblue
+Brevo
+Mailjet
+Sinch Mailjet
+Talend
+Criteo
+Teads
+Ogury
+Adikteev
+Powerspace
+Mediarithmics
+Botify
+Semji
+Lemlist
+La Growth Machine | lagrowthmachine
+Livestorm
+Aircall
+Ringover
+Diabolocom
+Crisp
+Front
+Dashlane
+Ivalua
+Sidetrade
+Esker
+Cegid
+Sage France
+Talentsoft
+Welcome to the Jungle | welcometothejungle, wttj
+JobTeaser
+HelloWork
+Indy
+Tiime
+Dougs
+Keobiz
+Alma
+Younited
+Pledg
+Lemonway
+Treezor
+Swan
+Memo Bank | memobank
+Mangopay
+Fintecture
+Bridge
+Powens
+Budget Insight | budgetinsight
+Linxo
+Nalo
+Yomoni
+Ramify
+Goodvest
+Moonshot
+Coinhouse
+Paymium
+Kaiko
+Morpho
+Zama
+Cosmian
+Sekoia
+Sekoia.io | sekoia
+Vade
+Tehtris
+Ledger SAS | ledger
+Thales
+Airbus
+Safran
+Dassault Systèmes | 3ds, dassaultsystemes
+Dassault Aviation | dassaultaviation
+MBDA
+Naval Group | navalgroup
+Nexter
+KNDS
+Ariane Group | arianegroup
+ArianeGroup | arianegroup
+CNES
+ONERA
+CEA
+Inria
+Orange
+SFR
+Bouygues Telecom | bouyguestelecom
+Free
+Iliad
+OVHcloud | ovhcloud, ovh
+Scaleway
+Clever Cloud | clevercloud
+Outscale
+Atos
+Eviden
+Capgemini
+Sopra Steria
+CGI France
+Accenture France
+Alten
+Akkodis
+Altran
+Expleo
+Segula
+Assystem
+Onepoint
+Wavestone
+Octo Technology | octo
+Theodo
+Padok
+Ippon
+Zenika
+Sfeir
+Xebia France
+Publicis Sapient France
+BCG Gamma | bcg
+Artefact
+Ekimetrics
+Fifty-Five | fiftyfive
+Converteo
+Jellyfish
+Havas
+Publicis
+Publicis Groupe | publicisgroupe
+Dentsu France
+TBWA
+BETC
+Fred & Farid | fredandfarid
+Marcel Agency
+Ubisoft
+Ubisoft Paris
+Ubisoft Montpellier
+Ubisoft Annecy
+Ubisoft Bordeaux
+Quantic Dream | quanticdream
+Don't Nod | dontnod
+Dontnod
+Arkane Studios | arkane
+Amplitude Studios | amplitude
+Kylotonn
+Nacon
+Focus Entertainment | focus
+Gameloft
+Voodoo
+Homa
+Homa Games | homagames
+Kolibri
+Ankama
+Asmodee
+Spiders
+Shiro Games | shirogames
+Motion Twin | motiontwin
+Evil Empire | evilempire
+Sloclap
+Owlient
+Celsius Online | celsius
+Arturia
+Focal
+Devialet
+Parrot
+Withings
+Netatmo
+Legrand
+Schneider Electric
+Somfy
+Atlantic
+SEB
+Groupe SEB | seb
+Decathlon
+Leroy Merlin | leroymerlin
+Adeo
+Boulanger
+Fnac Darty | fnacdarty
+Carrefour
+Auchan
+Intermarché | intermarche
+E.Leclerc | leclerc
+Casino
+Monoprix
+Franprix
+Picard
+L'Oréal | loreal
+LVMH
+Kering
+Hermès | hermes
+Chanel
+Dior
+Louis Vuitton | louisvuitton
+Sephora
+Yves Rocher | yvesrocher
+Pierre Fabre | pierrefabre
+Sanofi
+Servier
+Ipsen
+bioMérieux | biomerieux
+Guerbet
+Stallergenes Greer | stallergenes
+Valneva
+Abivax
+Nanobiotix
+Cellectis
+Genfit
+DBV Technologies | dbv
+Innate Pharma | innatepharma
+Danone
+Pernod Ricard | pernodricard
+Lactalis
+Bonduelle
+Savencia
+Sodexo
+Accor
+Club Med | clubmed
+Pierre & Vacances | pierreetvacances
+Air France
+Air France-KLM | airfranceklm
+SNCF
+RATP
+Transdev
+Keolis
+Alstom
+Renault
+Stellantis
+Valeo
+Forvia
+Michelin
+Plastic Omnium | opmobility
+OPmobility
+TotalEnergies
+EDF
+Engie
+Veolia
+Suez
+Saint-Gobain | saintgobain
+Vinci
+Bouygues
+Eiffage
+Colas
+Spie
+Egis
+Setec
+Artelia
+Bureau Veritas | bureauveritas
+Air Liquide | airliquide
+Arkema
+Imerys
+Eramet
+Orano
+Framatome
+BNP Paribas | bnpparibas
+Société Générale | societegenerale
+Crédit Agricole | creditagricole
+Crédit Mutuel | creditmutuel
+BPCE
+Natixis
+La Banque Postale | labanquepostale
+Boursorama
+Fortuneo
+AXA
+Allianz France
+Generali France
+CNP Assurances | cnp
+Groupama
+Covéa | covea
+Malakoff Humanis | malakoffhumanis
+AG2R La Mondiale | ag2r
+Amundi
+Tikehau Capital | tikehau
+Eurazeo
+Ardian
+Wendel
+Euronext
+Worldline
+Ingenico
+Lyra
+Klépierre | klepierre
+Unibail-Rodamco-Westfield | urw
+Nexity
+Meilleurs Agents | meilleursagents
+SeLoger
+Bien'ici | bienici
+Hosman
+Masteos
+Homunity
+Lodgis
+Studapart
+Le Monde | lemonde
+Le Figaro | lefigaro
+TF1
+France Télévisions | francetelevisions
+M6
+Canal+ | canalplus
+Arte
+Radio France | radiofrance
+Webedia
+Konbini
+Brut
+Melty
+Mediapart
+Bayard
+Hachette
+Lagardère | lagardere
+Editis
+Vivendi
+Universal Music France | universalmusic
+Believe
+Sacem
+Qobuz
+Napster
+Spotify France
+Netflix France
+Amazon France
+Google France
+Meta France
+Microsoft France
+Salesforce France
+Datadog France
+Stripe France
+Uber France
+Airbnb France

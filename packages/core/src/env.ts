@@ -74,6 +74,12 @@ export const envSchema = z.object({
   WORKDAY_MIN_INTERVAL_MS: withDefault(int, 1000),
   /** Time budget of one ATS sweep; companies not reached run first next time. */
   ATS_SWEEP_MAX_MINUTES: withDefault(int.min(1), 330),
+  /** Employer panel: candidate names (config/panel/*.txt) probed on every ATS, daily. */
+  PANEL_CRON: withDefault(z.string(), "40 1 * * *"),
+  /** Candidates probed per panel run (never probed first, then the oldest probe). */
+  PANEL_BATCH: withDefault(int, 800),
+  /** A candidate is probed again after this many days (boards move, ATS change). */
+  PANEL_REPROBE_DAYS: withDefault(int.min(1), 60),
 
   // --- Alert thresholds ---
   DIGEST_MIN_SCORE: withDefault(int.max(100), 40),

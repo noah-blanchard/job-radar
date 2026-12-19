@@ -1,0 +1,548 @@
+# Autres domaines, employeurs paneuropéens : conseil, audit, agences, ONG, recherche, santé, industrie, luxe, sport.
+Accenture
+Deloitte
+PwC
+KPMG
+EY
+Capgemini
+Capgemini Invent | capgemini
+Cognizant
+Infosys
+TCS
+Tata Consultancy Services | tcs
+Wipro
+HCLTech | hcltech
+Tech Mahindra | techmahindra
+LTIMindtree | ltimindtree
+Endava
+EPAM
+Globant
+Thoughtworks
+Valtech
+Avanade
+Slalom
+Publicis Sapient
+Accenture Song
+IBM Consulting | ibm
+Kyndryl
+DXC Technology | dxc
+NTT DATA
+Fujitsu
+Atos
+Sopra Steria
+Indra
+CGI
+Tietoevry
+Netcompany
+Nagarro
+Zühlke
+Adesso
+Devoteam
+Davidson
+Keyrus
+Micropole
+Talan
+Inetum
+McKinsey & Company | mckinsey
+Boston Consulting Group | bcg
+Bain & Company | bain
+Oliver Wyman | oliverwyman
+Roland Berger | rolandberger
+Kearney
+Strategy&
+Arthur D. Little | arthurdlittle
+Simon-Kucher & Partners | simonkucher
+LEK
+Monitor Deloitte
+Alvarez & Marsal | alvarezmarsal
+FTI Consulting | fticonsulting
+AlixPartners
+Huron
+Guidehouse
+Gartner
+Forrester
+IDC
+Ipsos
+Kantar
+Nielsen
+NielsenIQ | nielseniq
+Circana
+GfK
+YouGov
+Dynata
+Toluna
+WPP
+Omnicom
+Publicis
+Interpublic | ipg
+Dentsu
+Havas
+Stagwell
+S4 Capital | s4capital
+Media.Monks
+Jellyfish
+Croud
+Brainlabs
+Incubeta
+Artefact
+Wavemaker
+Mindshare
+GroupM
+OMD
+PHD
+Starcom
+Zenith
+Initiative
+UM
+Mediacom
+Ogilvy
+BBDO
+DDB
+TBWA
+McCann
+VML
+Leo Burnett | leoburnett
+Saatchi & Saatchi | saatchi
+Grey
+Edelman
+Weber Shandwick | webershandwick
+FleishmanHillard | fleishmanhillard
+Hill & Knowlton | hillknowlton
+Burson
+Teneo
+Brunswick
+FGS Global | fgsglobal
+Finsbury Glover Hering | fgsglobal
+H/Advisors | hadvisors
+Linklaters
+Clifford Chance | cliffordchance
+Allen & Overy | allenovery
+A&O Shearman | aoshearman
+Freshfields
+Slaughter and May | slaughterandmay
+Baker McKenzie | bakermckenzie
+DLA Piper | dlapiper
+CMS
+Dentons
+Hogan Lovells | hoganlovells
+Norton Rose Fulbright | nortonrosefulbright
+White & Case | whitecase
+Latham & Watkins | lathamwatkins
+Garrigues
+Cuatrecasas
+Uría Menéndez | uria
+Gide
+Bredin Prat | bredinprat
+Loyens & Loeff | loyensloeff
+De Brauw | debrauw
+Stibbe
+NautaDutilh | nautadutilh
+Lenz & Staehelin | lenzstaehelin
+Homburger
+Wolf Theiss | wolftheiss
+Médecins Sans Frontières | msf
+Doctors Without Borders | msf
+Save the Children | savethechildren
+Oxfam
+WWF
+Greenpeace
+Amnesty International | amnesty
+Human Rights Watch | hrw
+IRC
+International Rescue Committee | rescue
+Norwegian Refugee Council | nrc
+Danish Refugee Council | drc
+Mercy Corps | mercycorps
+Plan International | planinternational
+World Vision | worldvision
+CARE
+ActionAid
+Wikimedia Foundation | wikimedia
+Mozilla
+Signal
+Proton AG | proton
+Tor Project | torproject
+Open Knowledge Foundation | okfn
+Linux Foundation | linuxfoundation
+Eclipse Foundation | eclipse
+Apache Software Foundation
+Python Software Foundation
+Ellen MacArthur Foundation | ellenmacarthurfoundation
+Climate Policy Initiative | climatepolicyinitiative
+Bellona
+European Climate Foundation | europeanclimate
+Carbon Trust | carbontrust
+South Pole | southpole
+ClimatePartner | climatepartner
+Sweep
+Greenly
+Normative
+Watershed
+Persefoni
+Pachama
+Patch
+Cloverly
+Climeworks
+Carbon Engineering
+Heirloom
+Ørsted
+Iberdrola
+Enel
+EDF Renewables | edfrenewables
+RWE Renewables | rwe
+Vattenfall
+Statkraft
+Fortum
+Lightsource bp | lightsourcebp
+Baywa r.e. | baywa
+BayWa r.e. | baywa
+Enpal
+Octopus Energy
+Sonnen
+Northvolt
+Verkor
+ACC
+Freyr
+InoBat
+Britishvolt
+Ionity
+Allego
+Fastned
+Electra
+Zunder
+Tesla Europe
+Vestas
+Nordex
+Siemens Gamesa
+GE Vernova | gevernova
+Schneider Electric
+ABB
+Siemens
+Hitachi Energy | hitachienergy
+Danfoss
+Wärtsilä
+Alfa Laval
+Atlas Copco
+Sandvik
+Epiroc
+SKF
+Bosch
+Continental
+ZF
+Valeo
+Forvia
+Michelin
+Pirelli
+Bridgestone
+Goodyear
+Airbus
+Safran
+Thales
+Leonardo
+Rolls-Royce
+BAE Systems
+Saab
+Rheinmetall
+Hensoldt
+Kongsberg
+MBDA
+Dassault
+Embraer
+Boeing
+Lockheed Martin | lockheedmartin
+Raytheon
+Honeywell
+GE Aerospace | geaerospace
+Pratt & Whitney | prattwhitney
+Novartis
+Roche
+Sanofi
+GSK
+AstraZeneca
+Novo Nordisk
+Bayer
+Boehringer Ingelheim
+Merck KGaA | merckgroup
+UCB
+Ipsen
+Servier
+Lundbeck
+Grifols
+Almirall
+Chiesi
+Menarini
+Pfizer
+MSD
+Johnson & Johnson
+AbbVie
+Eli Lilly | lilly
+Bristol Myers Squibb | bms
+Amgen
+Gilead
+Biogen
+Regeneron
+Moderna
+BioNTech
+CureVac
+Genmab
+argenx
+Galapagos
+Lonza
+Thermo Fisher Scientific | thermofisher
+Danaher
+Siemens Healthineers
+Philips
+GE HealthCare | gehealthcare
+Medtronic
+Abbott
+Stryker
+Boston Scientific
+Zimmer Biomet | zimmerbiomet
+Smith & Nephew | smithnephew
+Coloplast
+Ambu
+Straumann
+Sonova
+Demant
+Fresenius
+B. Braun
+Getinge
+Elekta
+Qiagen
+Illumina
+Oxford Nanopore
+10x Genomics | 10xgenomics
+Owkin
+Exscientia
+Recursion
+Insilico Medicine | insilico
+Isomorphic Labs
+Doctolib
+Kry
+Babylon
+Ada Health
+Alan
+Oviva
+Teladoc
+Livi
+Docplanner
+Cera
+Nestlé
+Unilever
+Danone
+Mondelez
+PepsiCo
+Coca-Cola | cocacola
+Coca-Cola Europacific Partners | ccep
+Heineken
+AB InBev
+Carlsberg
+Diageo
+Pernod Ricard
+Campari
+LVMH
+Kering
+Richemont
+Hermès
+Chanel
+L'Oréal
+Estée Lauder | esteelauder
+Coty
+Puig
+Beiersdorf
+Henkel
+Procter & Gamble
+Reckitt
+Colgate-Palmolive | colgate
+Kenvue
+Haleon
+Inditex
+H&M
+Primark
+Zalando
+ASOS
+About You
+Adidas
+Nike
+Puma
+On
+Decathlon
+Lululemon
+Patagonia
+The North Face | thenorthface
+VF Corporation | vf
+Levi's | levis
+Tapestry
+Capri
+Pandora
+Swatch
+IKEA
+Lidl
+Aldi
+Carrefour
+Tesco
+Ahold Delhaize
+Schwarz Gruppe | schwarz
+Metro AG | metro
+Amazon
+Mercadona
+Uber Freight | uberfreight
+Maersk
+DHL
+DSV
+Kuehne+Nagel
+DB Schenker | dbschenker
+CMA CGM | cmacgm
+MSC
+Hapag-Lloyd
+Flexport
+Forto
+Sennder
+Ryanair
+easyJet | easyjet
+Wizz Air
+Lufthansa Group | lufthansa
+Air France-KLM
+IAG
+British Airways | britishairways
+Iberia
+Vueling
+SAS
+Finnair
+TAP
+Swiss International Air Lines | swiss
+Austrian Airlines
+Brussels Airlines
+Eurowings
+Norwegian Air | norwegian
+Amadeus
+Sabre
+Travelport
+Booking Holdings
+Trivago
+Skyscanner
+Omio
+Trainline
+GetYourGuide
+Musement
+Tiqets
+Klook
+Hostelworld
+Accor
+Marriott
+Hilton
+IHG
+Hyatt
+Meliá | melia
+NH Hotels | nh
+Barceló | barcelo
+Iberostar
+Riu
+Minor Hotels | minor
+Club Med
+TUI
+Jet2
+UEFA
+FIFA
+IOC
+Formula 1 | formula1
+DAZN
+Eurosport
+Sky Sports | sky
+Canal+
+Netflix
+Disney
+Warner Bros. Discovery | wbd
+Paramount
+NBCUniversal | nbcuniversal
+Sony Pictures | sonypictures
+Fremantle
+Banijay
+Endemol Shine | endemolshine
+ITV Studios | itvstudios
+BBC Studios | bbcstudios
+Universal Music Group | umg
+Sony Music Entertainment | sonymusic
+Warner Music Group | warnermusic
+Believe
+Spotify
+Deezer
+SoundCloud
+Ableton
+Native Instruments
+Splice
+Epidemic Sound
+Musixmatch
+Bandcamp
+Songtradr
+Kobalt
+Downtown Music | downtown
+BMG
+Live Nation
+Eventim
+See Tickets | seetickets
+Dice
+DICE FM | dice
+Fever
+Ticketmaster
+CERN
+ESA
+European Space Agency | esa
+EUMETSAT
+ECMWF
+EMBL
+ESO
+ITER
+Max Planck
+Fraunhofer
+Helmholtz
+CNRS
+INRIA
+CSIC
+Wellcome Trust | wellcome
+Wellcome Sanger Institute | sanger
+Francis Crick Institute | crick
+Institut Pasteur | pasteur
+Karolinska Institutet | karolinska
+ETH Zürich | ethz
+EPFL
+TU Delft
+KU Leuven | kuleuven
+Imperial College London | imperial
+University of Oxford | oxford
+University of Cambridge | cambridge
+UCL
+European Central Bank | ecb
+European Investment Bank | eib
+EBRD
+OECD
+European Parliament | europarl
+European Commission
+Eurostat
+Europol
+Frontex
+EASA
+EMA
+EFSA
+EEA
+ENISA
+EU-LISA | eulisa
+United Nations | un
+UNESCO
+UNICEF
+UNHCR
+WHO
+ILO
+WTO
+WIPO
+ITU
+UNDP
+WFP
+FAO
+IFAD
+IAEA
+CERN Openlab | cern
+GAVI | gavi
+Global Fund | theglobalfund
+Bill & Melinda Gates Foundation | gatesfoundation
+Open Society Foundations | opensocietyfoundations

@@ -1,0 +1,315 @@
+# Europe centrale et de l'Est : Pologne, Tchéquie, Slovaquie, Hongrie, Roumanie, Bulgarie, Croatie, Slovénie, Serbie, Ukraine.
+# --- Pologne ---
+Allegro
+Booksy
+DocPlanner
+Docplanner | docplanner
+Brainly
+LiveChat | livechat
+Text | text
+Packhelp
+Ramp Network | ramp
+Zondacrypto
+Revolut Poland
+Netguru
+STX Next | stxnext
+10Clouds | 10clouds
+Software Mansion | softwaremansion
+Spyrosoft
+Future Processing | futureprocessing
+Billennium
+Sii
+Asseco
+Comarch
+CD Projekt | cdprojekt, cdprojektred
+CD PROJEKT RED | cdprojektred
+Techland
+11 bit studios | 11bitstudios
+People Can Fly | peoplecanfly
+Bloober Team | blooberteam
+Flying Wild Hog | flyingwildhog
+Ten Square Games | tensquaregames
+Huuuge | huuuge
+Huuuge Games | huuuge
+PlayWay
+Reality Games | realitygames
+Nomagic
+Infermedica
+Synerise
+Survicate
+Tidio
+UXPin
+Callstack
+Codete
+Divante
+Vue Storefront | vuestorefront
+Alokai
+ICEYE Poland | iceye
+SatRevolution
+Creotech
+PKO Bank Polski | pkobp
+mBank
+ING Bank Śląski | ing
+Santander Bank Polska | santander
+Pekao
+Millennium Bank | millennium
+Alior Bank | alior
+PZU
+Warta
+Orlen
+PGE
+Tauron
+Enea
+KGHM
+LPP
+CCC
+Żabka | zabka
+Biedronka
+Dino
+InPost
+Allegro Pay | allegro
+PayU
+Przelewy24
+Autopay
+Blik
+Kruk
+Grupa Pracuj | pracuj
+Pracuj.pl | pracuj
+OLX Poland | olx
+Otodom
+Tooploox
+Polcode
+Appsilon
+Ardigen
+Selvita
+Ryvu Therapeutics | ryvu
+Captor Therapeutics | captor
+Celon Pharma | celon
+Polpharma
+Adamed
+Medicover
+Luxmed
+Samsung R&D Poland | samsung
+Intel Poland | intel
+Nokia Poland | nokia
+Motorola Solutions | motorolasolutions
+Ericsson Poland | ericsson
+Google Warsaw | google
+Microsoft Poland | microsoft
+Amazon Poland | amazon
+Goldman Sachs Warsaw | goldmansachs
+Citi Poland | citi
+UBS Poland | ubs
+Credit Suisse Poland
+State Street Poland | statestreet
+Capgemini Poland | capgemini
+Accenture Poland | accenture
+Deloitte Poland | deloitte
+EY Poland | ey
+PwC Poland | pwc
+KPMG Poland | kpmg
+# --- Tchéquie, Slovaquie ---
+Avast
+Gen Digital | gendigital
+Kiwi.com | kiwi, kiwicom
+Productboard
+Rohlik
+Rohlik Group | rohlik
+Mews Systems | mews
+Pipedrive Prague | pipedrive
+Socialbakers
+Emplifi
+Apify
+Kentico
+JetBrains
+Bohemia Interactive | bohemiainteractive
+Warhorse Studios | warhorse
+Pixel Federation | pixelfederation
+2K Czech | 2k
+Keen Software House | keensoftwarehouse
+Madfinger Games | madfinger
+Amanita Design | amanita
+Livesport
+Seznam
+Alza
+Mall Group | mall
+Notino
+Twisto
+Air Bank | airbank
+Česká spořitelna | csas
+ČSOB | csob
+Komerční banka | kb
+Raiffeisenbank CZ | rb
+Moneta
+Home Credit | homecredit
+PPF
+ČEZ | cez
+Škoda Auto | skoda
+Skoda Auto
+Skoda Group | skodagroup
+Tatra
+Honeywell Brno | honeywell
+Red Hat | redhat
+Red Hat Czech | redhat
+Oracle Czech | oracle
+Thermo Fisher Brno | thermofisher
+Zentiva
+Sotio
+Eset
+ESET
+Sygic
+GymBeam
+Exponea
+Bloomreach
+Pricefx
+Photoneo
+Glami
+Slovnaft
+Tatra banka | tatrabanka
+Slovenská sporiteľňa | slsp
+VÚB | vub
+Volkswagen Slovakia | volkswagen
+Kia Slovakia | kia
+Jaguar Land Rover Slovakia | jlr
+# --- Hongrie ---
+Prezi
+LogMeIn
+GoTo | goto
+Shapr3D
+Bitrise
+Starschema
+Ustream
+Tresorit
+Gravity
+NNG
+Turbine
+OTP Bank | otp
+MOL
+Richter Gedeon | richter
+Gedeon Richter | richter
+Wizz Air | wizzair
+Magyar Telekom | telekom
+Yettel
+4iG
+Graphisoft
+Ericsson Hungary
+Nokia Hungary
+Morgan Stanley Budapest | morganstanley
+BlackRock Budapest | blackrock
+Diligent
+EPAM
+EPAM Systems | epam
+Evosoft
+Continental Budapest
+# --- Roumanie, Bulgarie ---
+UiPath
+Bitdefender
+Elefant
+eMAG
+Fashion Days | fashiondays
+FintechOS
+Druid AI | druid
+Typing DNA | typingdna
+TypingDNA | typingdna
+Flowx
+FlowX.AI | flowx
+Tremend
+Endava Romania | endava
+Ness Digital Engineering | ness
+Luxoft
+Globant Romania | globant
+Amber Studio | amber
+Ubisoft Bucharest
+Gameloft Bucharest
+Electronic Arts Bucharest | ea
+Banca Transilvania | bancatransilvania
+BRD
+BCR
+ING Romania
+Raiffeisen Romania
+OMV Petrom | petrom
+Dacia
+Renault Romania
+Romgaz
+Electrica
+Digi
+Orange Romania
+Telerik
+Progress Software | progress
+Payhawk Bulgaria | payhawk
+Gtmhub
+Quantive
+Dronamics
+Ocado Sofia | ocado
+VMware Sofia | vmware
+SiteGround
+Chaos Group | chaos
+Chaos
+Melon
+Imperia Online | imperiaonline
+Ubisoft Sofia
+Gameloft Sofia
+Telelink
+A1 Bulgaria | a1
+DSK Bank | dskbank
+UniCredit Bulbank | unicredit
+# --- Croatie, Slovénie, Serbie, Ukraine ---
+Infobip
+Rimac
+Rimac Automobili | rimac
+Bugatti Rimac | bugattirimac
+Photomath
+Nanobit
+Microblink
+Gideon Brothers | gideonbrothers
+Agrivi
+Span
+Croatia Airlines | croatiaairlines
+Hrvatski Telekom | hrvatskitelekom
+Zagrebačka banka | zaba
+Bitstamp
+Outfit7
+Celtra
+Zemanta
+Databox
+Toshl
+Krka
+Lek
+Gorenje
+Akrapovič | akrapovic
+Pipistrel
+Nordeus
+Seven Bridges | sevenbridges
+HTEC
+HTEC Group | htec
+Frame
+3Lateral
+Ubisoft Belgrade
+MadHead Games | madhead
+Wargaming Belgrade | wargaming
+Grammarly
+GitLab
+Preply
+MacPaw
+Readdle
+Ajax Systems | ajax
+People.ai | peopleai
+Petcube
+Reface
+Genesis
+Ciklum
+SoftServe
+Intellias
+DataArt
+GlobalLogic
+Lohika
+N-iX | nix
+Uklon
+Monobank
+Rozetka
+Prom.ua | prom
+Kyivstar
+4A Games | 4agames
+GSC Game World | gscgameworld
+Frogwares
+Room 8 Group | room8

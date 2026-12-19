@@ -3,6 +3,7 @@
  *   node dist/cli.js seed
  *   node dist/cli.js run <all|ats|tier-b|aggregators|feeds|<source>> [--company <name>] [--max-minutes N]
  *   node dist/cli.js detect-ats <careers-url> [--name <company>] [--dry-run]
+ *   node dist/cli.js panel [--limit N] [--ats greenhouse,lever,...] [--dry-run]
  *   node dist/cli.js stats
  *   node dist/cli.js rescore [--if-changed] [--user <email>]
  *   node dist/cli.js alerts <test|digest|instant|health>
@@ -25,6 +26,7 @@ import {
 } from "@jobradar/core";
 import { companies, count, isNull, jobs, jobSources, sql } from "@jobradar/db";
 import { createAlerts } from "./alerts";
+import { runPanel } from "./panel";
 import { createRuntime } from "./runtime";
 import { ensureProfileScores } from "./scoring";
 import { runSweep, type Schedule } from "./sweep";
@@ -38,6 +40,8 @@ const { positionals, values } = parseArgs({
     "dry-run": { type: "boolean" },
     "if-changed": { type: "boolean" },
     user: { type: "string" },
+    limit: { type: "string" },
+    ats: { type: "string" },
   },
 });
 const [cmd, target, arg] = positionals;
@@ -212,6 +216,16 @@ async function main() {
       await detect(target);
       break;
     }
+    case "panel": {
+      // Same job as PANEL_CRON, now: next batch of config/panel/*.txt candidates.
+      const r = await runPanel(rt, {
+        batch: values.limit ? Number(values.limit) : undefined,
+        ats: values.ats?.split(",").map((x) => x.trim()),
+        dryRun: values["dry-run"],
+      });
+      console.log(JSON.stringify(r, null, 2));
+      break;
+    }
     case "stats":
       await stats();
       break;
@@ -259,7 +273,7 @@ async function main() {
       break;
     default:
       throw new Error(
-        "usage: seed | run <all|ats|tier-b|aggregators|feeds|<source>> [--company <name>] [--max-minutes N] | detect-ats <url> [--name X] [--dry-run] | stats | rescore [--if-changed] [--user <email>] | alerts <test|digest|instant|health> | user <list|invite|reset|delete> [email]",
+        "usage: seed | run <all|ats|tier-b|aggregators|feeds|<source>> [--company <name>] [--max-minutes N] | detect-ats <url> [--name X] [--dry-run] | panel [--limit N] [--ats a,b] [--dry-run] | stats | rescore [--if-changed] [--user <email>] | alerts <test|digest|instant|health> | user <list|invite|reset|delete> [email]",
       );
   }
 }

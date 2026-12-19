@@ -73,6 +73,37 @@ describe("syncCompanySeed", () => {
     }
   });
 
+  it("adds a seed board next to a discovered company of the same name with another board", async () => {
+    const { db, close } = await testDb();
+    try {
+      await db.insert(companies).values([
+        {
+          name: "Wayve",
+          nameKey: "wayve",
+          ats: "greenhouse",
+          atsKey: "wayve",
+          origin: "discovered",
+        },
+        { name: "Atlas", nameKey: "atlas", origin: "discovered" },
+      ]);
+      const seed = [
+        { name: "Wayve", priority: "high" as const, ats: "ashby", ats_key: "wayve" },
+        { name: "Atlas", priority: "normal" as const, ats: "lever", ats_key: "atlas" },
+      ];
+      expect(await syncCompanySeed(db, seed)).toEqual({ inserted: 1, updated: 1 });
+      const rows = await db.select().from(companies).orderBy(companies.id);
+      expect(rows.map((r) => [r.name, r.ats, r.atsKey, r.origin])).toEqual([
+        ["Wayve", "greenhouse", "wayve", "discovered"],
+        // A same-name company without ATS still receives the seed board.
+        ["Atlas", "lever", "atlas", "discovered"],
+        ["Wayve", "ashby", "wayve", "seed"],
+      ]);
+      expect(await syncCompanySeed(db, seed)).toEqual({ inserted: 0, updated: 0 });
+    } finally {
+      await close();
+    }
+  });
+
   it("never moves a seed board onto a discovered company with the same name", async () => {
     const { db, close } = await testDb();
     try {
